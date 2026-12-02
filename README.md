@@ -57,7 +57,7 @@ Pytania są przechowywane w pliku CSV:
 pytania/dane/pytania.csv
 ```
 
-Format wiersza: `category;subcategory;level;question;correct;wrong1;wrong2;wrong3`
+Format wiersza: `category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added` (`added` = data dodania pytania, RRRR-MM-DD)
 
 Dostępne poziomy trudności: `łatwe`, `średnie`, `trudne`, `bardzo trudne`.
 

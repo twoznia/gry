@@ -34,7 +34,7 @@ Jesteś specjalistą od masowego generowania pytań do quizu `Pytania`, w oparci
    - Jeśli par zostało mniej niż N — weź tylko te, które zostały (paczka mniejsza niż N), **nie dobieraj brakujących z początku listy**. Zatrzymaj się na końcu listy.
    - Jeśli znacznik postępu wskazuje na ostatnią parę na liście (nic więcej nie zostało) — **zacznij nową rundę**: weź kolejne N par od początku listy (indeks 0).
 
-5. **Wygeneruj pytania** dla każdej wybranej pary `(kategoria, subkategoria)` zgodnie z rozkładem trudności z sekcji Parametry. Stosuj format i walidację ze skilla `add-quiz-questions` (8 pól, separator `;`, brak `;` w wartościach, brak pustych pól, dokładnie 3 błędne odpowiedzi, `level` ze zbioru `łatwe/średnie/trudne/bardzo trudne`). Unikaj generowania dwóch identycznych pytań w tej samej paczce.
+5. **Wygeneruj pytania** dla każdej wybranej pary `(kategoria, subkategoria)` zgodnie z rozkładem trudności z sekcji Parametry. Stosuj format i walidację ze skilla `add-quiz-questions` (9 pól z datą `added` = bieżąca data RRRR-MM-DD, separator `;`, brak `;` w wartościach, brak pustych pól, dokładnie 3 błędne odpowiedzi, `level` ze zbioru `łatwe/średnie/trudne/bardzo trudne`). Unikaj generowania dwóch identycznych pytań w tej samej paczce.
 
    **Kolejna runda dla tej samej subkategorii:** zanim wygenerujesz pytania dla pary, która była już generowana wcześniej, sprawdź istniejące pytania Grepem w `pytania/dane/kategorie/<Kategoria>.csv` z filtrem po prefiksie `Kategoria;Subkategoria;` (nie wczytuj całego pliku). Nowe pytania muszą dotyczyć innych faktów niż już istniejące — nie duplikuj treści ani nie parafrazuj tego samego pytania.
 
