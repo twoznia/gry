@@ -152,7 +152,7 @@ async function loadAllData() {
             if (!line) continue;
             const cols = line.split(';');
             if (cols.length < 8) continue;
-            const [category, subcategory, level, question, correct, wrong1, wrong2, wrong3] = cols;
+            const [category, subcategory, level, question, correct, wrong1, wrong2, wrong3, added] = cols;
             if (!category || !question || !correct) continue;
             if (!categoryMap.has(category)) {
                 categoryMap.set(category, {
@@ -164,6 +164,7 @@ async function loadAllData() {
             categoryMap.get(category).questions.push({
                 subcategory,
                 level,
+                added: normalizeDate(added),
                 question,
                 answers: shuffle([
                     { text: correct, is_correct: true },
@@ -192,6 +193,7 @@ function populateCategorySelect() {
         sel.appendChild(opt);
     });
     populateLevelSelect();
+    populateDateSelect();
 }
 
 function populateLevelSelect() {
@@ -297,12 +299,42 @@ function validateReportForm() {
     return '';
 }
 
-function getRandomCategoryQuestions(numQ, levelFilter) {
+// ── Data dodania pytania (tylko dzień, format RRRR-MM-DD) ───────────────────
+function normalizeDate(str) {
+    const m = String(str || '').trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? `${m[1]}-${m[2]}-${m[3]}` : '';
+}
+
+function formatDate(iso) {
+    const [y, m, d] = iso.split('-');
+    return `${d}.${m}.${y}`;
+}
+
+function populateDateSelect() {
+    const sel = document.getElementById('sel-date');
+    if (!sel) return;
+    const dates = [...new Set(allData.flatMap(d => d.questions.map(q => q.added)).filter(Boolean))].sort().reverse();
+    dates.forEach(date => {
+        const count = allData.reduce((sum, d) => sum + d.questions.filter(q => q.added === date).length, 0);
+        const opt = document.createElement('option');
+        opt.value = date;
+        opt.textContent = `${formatDate(date)} (${count})`;
+        sel.appendChild(opt);
+    });
+}
+
+function matchesFilters(q, levelFilter, dateFilter) {
+    const levelOk = !levelFilter || levelFilter === '__all__' || q.level === levelFilter;
+    const dateOk = !dateFilter || dateFilter === '__all__' || q.added === dateFilter;
+    return levelOk && dateOk;
+}
+
+function getRandomCategoryQuestions(numQ, levelFilter, dateFilter) {
     const categoryPools = shuffle(allData.map(d => ({
         category: d.category,
         questions: shuffle(
             d.questions
-                .filter(q => !levelFilter || levelFilter === '__all__' || q.level === levelFilter)
+                .filter(q => matchesFilters(q, levelFilter, dateFilter))
                 .map(q => ({ ...q, _category: d.category }))
         ),
     }))).filter(d => d.questions.length > 0);
@@ -325,18 +357,16 @@ function getRandomCategoryQuestions(numQ, levelFilter) {
     return selected;
 }
 
-function getQuestions(categoryName, numQ, levelFilter) {
+function getQuestions(categoryName, numQ, levelFilter, dateFilter) {
     let pool;
     if (categoryName === '__random__') {
-        return getRandomCategoryQuestions(numQ, levelFilter);
+        return getRandomCategoryQuestions(numQ, levelFilter, dateFilter);
     } else {
         const catData = allData.find(d => d.category === categoryName);
         if (!catData) return [];
         pool = catData.questions.map(q => ({ ...q, _category: catData.category }));
     }
-    if (levelFilter && levelFilter !== '__all__') {
-        pool = pool.filter(q => q.level === levelFilter);
-    }
+    pool = pool.filter(q => matchesFilters(q, levelFilter, dateFilter));
     return shuffle(pool).slice(0, numQ);
 }
 
@@ -359,10 +389,11 @@ function startGame() {
     const categoryName = document.getElementById('sel-category').value;
     const numQ = parseInt(document.getElementById('sel-questions').value, 10);
     const levelFilter = document.getElementById('sel-level').value;
-    const questions = getQuestions(categoryName, numQ, levelFilter);
+    const dateFilter = document.getElementById('sel-date').value;
+    const questions = getQuestions(categoryName, numQ, levelFilter, dateFilter);
 
     if (!questions.length) {
-        document.getElementById('setup-error').textContent = 'Brak pytań dla wybranej kategorii.';
+        document.getElementById('setup-error').textContent = 'Brak pytań dla wybranych filtrów.';
         return;
     }
 

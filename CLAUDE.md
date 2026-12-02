@@ -55,14 +55,15 @@ Ready-made classes: `.screen`/`.screen.active`, `.card`, `.btn.btn-primary`, `.b
 ### Pytania (`pytania/dane/kategorie/<Kategoria>.csv`, built into `pytania/dane/pytania.csv`)
 Source of truth is one CSV per category in `pytania/dane/kategorie/` (no header). Format (semicolon separator, UTF-8):
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;wrong3
+category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added
 ```
+`added` = date the question was added, `YYYY-MM-DD` (day only). Set it to the current date for new rows; the game filters by it.
 Levels: `łatwe` · `średnie` · `trudne` · `bardzo trudne`
 
 After editing category files, rebuild the runtime file with `node pytania/tools/merge_kategorie.mjs`. Never edit `pytania/dane/pytania.csv` directly — it's generated.
 
 ### Pytanka (`pytanka/dane/pytania.csv`)
-Same format but only 3 wrong answers (`wrong1;wrong2`, no `wrong3`).
+Same format but only 2 wrong answers (`wrong1;wrong2`, no `wrong3`), plus `added` (`YYYY-MM-DD`): `category;subcategory;level;question;correct;wrong1;wrong2;added`. File has a header row.
 
 ### Słówka (`słówka/data/`)
 - CSV files in `słówka/data/<Category>/<set>.csv`, format: `polskie słowo,angielskie słowo` (comma separator, no header)

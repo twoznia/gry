@@ -125,7 +125,7 @@ Gry mogą korzystać ze wspólnego arkusza stylów `shared/style.css`:
 
 Format wiersza:
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;wrong3
+category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added
 ```
 
 Dozwolone poziomy: `łatwe` · `średnie` · `trudne` · `bardzo trudne`
@@ -139,7 +139,7 @@ Film i Telewizja;Aktorzy;trudne;Kto zagrał Hana Solo?;Harrison Ford;Tom Hanks;B
 
 Format – 3 błędne odpowiedzi zamiast 4 (brak `wrong3`):
 ```
-category;subcategory;level;question;correct;wrong1;wrong2
+category;subcategory;level;question;correct;wrong1;wrong2;added
 ```
 
 ### Słówka (`słówka/data/`)

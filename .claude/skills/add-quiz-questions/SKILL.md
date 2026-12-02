@@ -9,20 +9,24 @@ Jesteś specjalistą od dopisywania pytań do quizów `Pytania` i `Pytanka`.
 
 ### `pytania` (quiz dla dorosłych) — pliki źródłowe per kategoria
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;wrong3
+category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added
 ```
-- **8 pól**, separator `;`, kodowanie UTF-8, **bez nagłówka**
+- **9 pól**, separator `;`, kodowanie UTF-8, **bez nagłówka**
 - Wymaga **3 błędnych odpowiedzi** (`wrong1`, `wrong2`, `wrong3`)
 - **Prawdziwym źródłem danych są pliki `pytania/dane/kategorie/<Kategoria>.csv`** (jeden plik na kategorię, bez nagłówka). Plik `pytania/dane/pytania.csv` (z nagłówkiem i BOM) to wygenerowany build, którego używa gra w przeglądarce — **nie edytuj go ręcznie**.
 - Po dopisaniu pytań uruchom `node pytania/tools/merge_kategorie.mjs`, żeby przebudować `pytania.csv` z plików kategorii.
 
 ### `pytanka/dane/pytania.csv` (quiz dla dzieci) — jeden plik
 ```
-category;subcategory;level;question;correct;wrong1;wrong2
+category;subcategory;level;question;correct;wrong1;wrong2;added
 ```
-- **7 pól**, separator `;`, kodowanie UTF-8
+- **8 pól**, separator `;`, kodowanie UTF-8
 - Wymaga **2 błędnych odpowiedzi** (`wrong1`, `wrong2`)
 - Plik jest mały — edytuj go bezpośrednio, bez pliku kategorii/mergowania.
+
+## Data dodania (`added`)
+
+Ostatnie pole każdego wiersza to data dodania pytania w formacie `RRRR-MM-DD` (tylko dzień). Dla nowych pytań wpisuj **bieżącą datę** (np. `date +%F` w strefie Europe/Warsaw). Gra pozwala filtrować pytania po tej dacie. Nie zmieniaj daty istniejących wierszy.
 
 ## Poziomy trudności
 
@@ -63,9 +67,10 @@ Nowe kategorie są dozwolone — stosuj spójną stylistykę (pierwsze litery wi
 - `pytania`: dokładnie 3 błędne odpowiedzi (wszystkie niepuste)
 - `pytanka`: dokładnie 2 błędne odpowiedzi (wszystkie niepuste)
 - Brak znaku `;` wewnątrz wartości pól
+- `added` w formacie `RRRR-MM-DD`
 
 ## Przykładowy wiersz (`pytania`)
 
 ```
-Historia;Polska Nowożytna;średnie;Kto był pierwszym królem elekcyjnym Polski?;Henryk Walezy;Stefan Batory;Zygmunt III Waza;Jan III Sobieski
+Historia;Polska Nowożytna;średnie;Kto był pierwszym królem elekcyjnym Polski?;Henryk Walezy;Stefan Batory;Zygmunt III Waza;Jan III Sobieski;2026-12-02
 ```

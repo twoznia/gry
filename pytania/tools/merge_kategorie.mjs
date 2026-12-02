@@ -9,7 +9,7 @@ const kategorieDir = join(__dirname, '..', 'dane', 'kategorie');
 const outputFile = join(__dirname, '..', 'dane', 'pytania.csv');
 const kategorieTxt = join(__dirname, 'kategorie.txt');
 
-const HEADER = 'category;subcategory;level;question;correct;wrong1;wrong2;wrong3';
+const HEADER = 'category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added';
 
 // Kolejność kategorii wg kategorie.txt, reszta (jeśli jakaś nie jest tam wymieniona) alfabetycznie na końcu.
 const order = [];
