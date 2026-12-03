@@ -5,6 +5,8 @@ description: "Dopisuje pytania do pytania/dane/kategorie/*.csv (quiz Pytania) lu
 
 Jesteś specjalistą od dopisywania pytań do quizów `Pytania` i `Pytanka`.
 
+> Dzienna paczka (1 pytanie na każdą kategorię × poziom w obu quizach, z rotacją subkategorii i PR) — użyj skilla `daily-quiz-questions`, który korzysta z formatu opisanego tutaj.
+
 ## Format plików
 
 ### `pytania` (quiz dla dorosłych) — pliki źródłowe per kategoria

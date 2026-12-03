@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Sprawdza kandydatów na pytania pod kątem powtórzeń faktów (bez wczytywania całych CSV).
+# Wejście: plik z liniami  slot|słowo1,słowo2|wiersz_csv
+#   slot      – dowolny identyfikator (np. 7a)
+#   słowa     – 1–3 charakterystyczne fragmenty (nazwa własna, termin, poprawna odpowiedź)
+#   wiersz_csv – gotowy wiersz pytania (Pytania 9 pól / Pytanka 8 pól)
+# Wyjście: "slot OK" albo "slot ✗" + trafienia (=ANS: ta sama poprawna odpowiedź w tej kategorii,
+# [słowo]: wiersze tej kategorii zawierające słowo). Trafienia ocenia się ręcznie — część to szum.
+# Użycie (z katalogu głównego repo): bash .claude/skills/daily-quiz-questions/sprawdz_duplikaty.sh kandydaci.txt
+set -u
+while IFS='|' read -r slot kws row; do
+  [ -z "$row" ] && continue
+  c=${row%%;*}; f="pytania/dane/kategorie/$c.csv"; [ -f "$f" ] || f=pytanka/dane/pytania.csv
+  a=$(echo "$row" | cut -d';' -f5)
+  out=$(awk -F';' -v c="$c" -v a="$a" 'tolower($1)==tolower(c) && tolower($5)==tolower(a){print "  =ANS: "$4}' "$f" | head -2)
+  IFS=',' read -ra K <<< "$kws"
+  for k in "${K[@]}"; do
+    out+=$'\n'$(grep -iF -- "$k" "$f" | grep "^$c;" | cut -d';' -f4,5 | sed "s/^/  [$k] /" | head -2)
+  done
+  out=$(echo "$out" | grep -v '^$' | cut -c1-160)
+  if [ -n "$out" ]; then echo "$slot ✗ $(echo "$row" | cut -d';' -f4 | cut -c1-70)"; echo "$out"; else echo "$slot OK"; fi
+done < "$1"
