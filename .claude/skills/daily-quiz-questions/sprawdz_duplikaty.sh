@@ -10,7 +10,9 @@
 set -u
 while IFS='|' read -r slot kws row; do
   [ -z "$row" ] && continue
-  c=${row%%;*}; f="pytania/dane/kategorie/$c.csv"; [ -f "$f" ] || f=pytanka/dane/pytania.csv
+  # Plik docelowy po liczbie pól (Pytanka 8, Pytania 9) — nazwy kategorii mogą się powtarzać (np. „Sport”)
+  c=${row%%;*}; nf=$(echo "$row" | awk -F';' '{print NF}')
+  if [ "$nf" -eq 8 ]; then f=pytanka/dane/pytania.csv; else f="pytania/dane/kategorie/$c.csv"; fi
   a=$(echo "$row" | cut -d';' -f5)
   out=$(awk -F';' -v c="$c" -v a="$a" 'tolower($1)==tolower(c) && tolower($5)==tolower(a){print "  =ANS: "$4}' "$f" | head -2)
   IFS=',' read -ra K <<< "$kws"
