@@ -1,6 +1,6 @@
 ---
 name: daily-quiz-questions
-description: "Dzienna paczka pytań: do quizu Pytania (pytania/dane/kategorie/*.csv) i Pytanka (pytanka/dane/pytania.csv) dodaje po 1 nowym pytaniu na każdą parę kategoria × istniejący poziom, z rotacją subkategorii, kontrolą duplikatów i walidacją, potem commit + PR + merge. Użyj przy zaplanowanym, dziennym dodawaniu pytań lub gdy użytkownik prosi o „dzienną paczkę pytań”."
+description: "Dzienna paczka pytań: do quizu Pytania (pytania/dane/kategorie/*.csv) i Pytanka (pytanka/dane/pytania.csv) dodaje po 1 nowym pytaniu na każdą parę kategoria × istniejący poziom, z rotacją subkategorii, kontrolą duplikatów, poprawianiem błędnych istniejących pytań i walidacją, potem commit + PR + merge. Użyj przy zaplanowanym, dziennym dodawaniu pytań lub gdy użytkownik prosi o „dzienną paczkę pytań”."
 ---
 
 Punkt wejścia dla codziennego (często nienadzorowanego) dopisywania pytań do obu quizów. Format pól i zasady ogólne: skill `add-quiz-questions`. Kalibracja trudności: skill `generate-quiz-batch` (sekcja „Kalibracja trudności”). Ten skill ich nie powiela — opisuje procedurę dzienną i narzędzia.
@@ -33,8 +33,16 @@ W przebiegu nienadzorowanym nie zadawaj pytań — decyduj sam i zapisz decyzje 
 
 4. **Duplikaty** — przepuść kandydatów przez `sprawdz_duplikaty.sh` (słowa kluczowe: nazwy własne, kluczowy termin, poprawna odpowiedź). Odrzuć kandydata, jeśli ten sam fakt jest już pytany — także w odwrotnym kierunku (np. istnieje „Jak nazywa się zbiór fraszek Potockiego? → Ogród fraszek”, więc nie dodawaj „Kto napisał Ogród fraszek?”). Odrzuconych zastąp kolejnym wariantem i sprawdź ponownie, aż każda pozycja planu ma zaakceptowane pytanie. Licz odrzucone jako „pominięte duplikaty” do raportu. Pilnuj też braku duplikatów w obrębie paczki.
 
+4a. **Poprawki błędów w istniejących pytaniach** — trafienia z `sprawdz_duplikaty.sh` (i inne wiersze, które zobaczysz przy okazji) czytaj też pod kątem poprawności. Jeśli jesteś **pewien**, że istniejący wiersz jest błędny (zła poprawna odpowiedź, poprawna odpowiedź powtórzona wśród błędnych, fałszywe stwierdzenie w treści, niejednoznaczne pytanie z kilkoma poprawnymi odpowiedziami, literówka w nazwie własnej), popraw go **w miejscu** w pliku kategorii / `pytanka/dane/pytania.csv`:
+   - zachowaj kolumny `category`, `subcategory`, `level` i datę `added` (nie zmieniaj dat istniejących wierszy); popraw tylko to, co błędne (treść, odpowiedź, błędne odpowiedzi),
+   - jeśli nie da się pytania sensownie naprawić — usuń wiersz,
+   - przy wątpliwościach nie zmieniaj — wypisz wiersz w raporcie jako „do sprawdzenia”,
+   - poprawiony wiersz musi dalej przejść `waliduj.mjs`, a poprawa nie może stworzyć duplikatu faktu,
+   - każdą poprawkę zapisz (stary → nowy, jednym zdaniem) do opisu PR i licz do raportu.
+   Tak samo: jeśli zauważysz błąd w tym skillu lub jego skryptach — popraw go w tym samym PR.
+
 5. **Zapis**
-   - Pytania: dopisz każdy wiersz na końcu `pytania/dane/kategorie/<Kategoria>.csv` (jeśli plik nie kończy się znakiem nowej linii — najpierw ją dodaj). Plików kategorii nie edytuj w innych miejscach, nie zmieniaj dat istniejących wierszy.
+   - Pytania: dopisz każdy wiersz na końcu `pytania/dane/kategorie/<Kategoria>.csv` (jeśli plik nie kończy się znakiem nowej linii — najpierw ją dodaj). Poza poprawkami z kroku 4a nie edytuj plików kategorii w innych miejscach i nie zmieniaj dat istniejących wierszy.
    - Pytanka: dopisz na końcu `pytanka/dane/pytania.csv` (nagłówek zostaje, BOM zostaje).
    - Przebuduj: `node pytania/tools/merge_kategorie.mjs` (musi przejść bez błędu). Nigdy nie edytuj `pytania/dane/pytania.csv` ręcznie.
    - `pytania/tools/postep.txt` dotyczy `generate-quiz-batch` — tego skilla nie zmieniaj.
@@ -42,9 +50,9 @@ W przebiegu nienadzorowanym nie zadawaj pytań — decyduj sam i zapisz decyzje 
 6. **Walidacja** — `node .claude/skills/daily-quiz-questions/waliduj.mjs <data>` musi zwrócić `OK`. Dodatkowo sprawdź liczby: `grep -c ';<data>$'` w plikach kategorii (suma = liczba pozycji planu dla Pytań; w `pytania/dane/pytania.csv` licz `grep -c '<data>'`, bo ma końce linii CRLF) i w `pytanka/dane/pytania.csv`. Upewnij się, że para kategoria;poziom z paczki pokrywa się 1:1 z planem. Bez testów przeglądarkowych.
 
 7. **Dostarczenie**
-   - Commit (po polsku): `Pytania: dzienna paczka RRRR-MM-DD` — pliki kategorii, `pytania/dane/pytania.csv`, `pytanka/dane/pytania.csv` (+ ewentualne poprawki tego skilla).
+   - Commit (po polsku): `Pytania: dzienna paczka RRRR-MM-DD` — pliki kategorii, `pytania/dane/pytania.csv`, `pytanka/dane/pytania.csv` (+ poprawki istniejących pytań z kroku 4a i ewentualne poprawki tego skilla).
    - `git -c push.negotiate=true push -u origin <gałąź>`.
    - PR przez REST (GraphQL/`gh pr` nie działa): `gh api repos/twoznia/gry/pulls -f title=... -f head=<gałąź> -f base=main -f body=...`, potem `gh api -X PUT repos/twoznia/gry/pulls/<numer>/merge -f merge_method=merge`.
    - Konflikt przy merge: `git fetch origin main && git rebase origin/main`; przy konflikcie w `pytania/dane/pytania.csv` weź wersję z main, dokończ rebase i przebuduj `merge_kategorie.mjs`, zwaliduj, `git push --force-with-lease`, spróbuj merge raz jeszcze. Jeśli nadal się nie da — zostaw PR otwarty i zgłoś to.
 
-8. **Raport** (krótko, po polsku): ile pytań dodano do Pytań i do Pytanek, czy PR zmergowany (link), ile kandydatów odrzucono jako duplikaty.
+8. **Raport** (krótko, po polsku): ile pytań dodano do Pytań i do Pytanek, czy PR zmergowany (link), ile kandydatów odrzucono jako duplikaty, ile istniejących pytań poprawiono/usunięto (krótko co) i ewentualne wiersze „do sprawdzenia”.
