@@ -62,6 +62,8 @@ Levels: `łatwe` · `średnie` · `trudne` · `bardzo trudne`
 
 After editing category files, rebuild the runtime file with `node pytania/tools/merge_kategorie.mjs`. Never edit `pytania/dane/pytania.csv` directly — it's generated.
 
+Daily quiz (`pytania/daily.html`): 15 questions per day stored in `pytania/dane/daily/<YYYY-MM>.json` (`{ "YYYY-MM-DD": [{category, subcategory, level, question, answers[4], correct (index), added}] }`), list of days in `pytania/dane/daily/index.json`. Generated daily by `.github/workflows/pytania-daily-quiz.yml` via `node pytania/tools/daily_quiz.mjs [YYYY-MM-DD]` (deterministic per date, never overwrites an existing day). Don't edit past days.
+
 ### Pytanka (`pytanka/dane/pytania.csv`)
 Same format but only 2 wrong answers (`wrong1;wrong2`, no `wrong3`), plus `added` (`YYYY-MM-DD`): `category;subcategory;level;question;correct;wrong1;wrong2;added`. File has a header row.
 
@@ -79,6 +81,9 @@ node słówka/tools/generate_manifest.mjs
 
 # Rebuild pytania/dane/pytania.csv from pytania/dane/kategorie/*.csv
 node pytania/tools/merge_kategorie.mjs
+
+# Add today's daily quiz (or a given day) to pytania/dane/daily/
+node pytania/tools/daily_quiz.mjs [YYYY-MM-DD]
 ```
 
 ## Adding a new game

@@ -61,6 +61,12 @@ Format wiersza: `category;subcategory;level;question;correct;wrong1;wrong2;wrong
 
 Dostępne poziomy trudności: `łatwe`, `średnie`, `trudne`, `bardzo trudne`.
 
+### Daily quiz
+
+[Daily quiz](./pytania/daily.html) to 15 pytań dnia (5 najnowszych i 10 losowych) z archiwum wszystkich dni, z filtrem rok, miesiąc i dzień. Domyślnie otwiera się ostatni dzień; link do konkretnego dnia: `pytania/daily.html?data=RRRR-MM-DD`.
+
+Zestawy są w `pytania/dane/daily/<RRRR-MM>.json`, a lista dni w `pytania/dane/daily/index.json`. Nowy dzień dopisuje codziennie GitHub Action (`.github/workflows/pytania-daily-quiz.yml`), ręcznie: `node pytania/tools/daily_quiz.mjs [RRRR-MM-DD]`.
+
 ---
 
 ## Dodawanie nowej gry

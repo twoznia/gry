@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily quiz | Pytania | @twoznia</title>
+    <link rel="stylesheet" href="../shared/style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="daily.css">
+</head>
+<body>
+
+<a class="back-link" href="./">← Wróć</a>
+
+<!-- ========== SETUP SCREEN ========== -->
+<section id="screen-setup" class="screen active">
+    <div class="game-title">📅 Daily quiz</div>
+    <p class="game-subtitle">15 pytań dziennie — 5 najnowszych i 10 losowych</p>
+
+    <div class="card">
+        <div class="daily-date" id="daily-date">Ładowanie…</div>
+        <div class="daily-filters">
+            <div class="form-group">
+                <label for="sel-year">Rok</label>
+                <select id="sel-year"></select>
+            </div>
+            <div class="form-group">
+                <label for="sel-month">Miesiąc</label>
+                <select id="sel-month"></select>
+            </div>
+            <div class="form-group">
+                <label for="sel-day">Dzień</label>
+                <select id="sel-day"></select>
+            </div>
+        </div>
+        <div class="daily-last" id="daily-last"></div>
+    </div>
+
+    <div class="error-msg" id="setup-error"></div>
+    <button class="btn btn-primary" id="btn-start" disabled>Ładowanie…</button>
+    <button class="btn btn-secondary" id="btn-latest" type="button">Najnowszy dzień</button>
+</section>
+
+<!-- ========== GAME SCREEN ========== -->
+<section id="screen-game" class="screen">
+    <div class="hud daily-hud">
+        <span id="q-counter">Pytanie 1 / 15</span>
+        <span>Wynik: <span class="score-val" id="score-display">0</span></span>
+    </div>
+    <div class="progress-bar daily-hud" id="progress-bar"></div>
+
+    <div class="card">
+        <div class="q-meta">
+            <div class="q-category-label" id="q-date-label">Daily quiz</div>
+            <div class="q-category-name" id="q-category-name"></div>
+            <div class="q-subcategory-name" id="q-subcategory-name"></div>
+        </div>
+        <div class="q-question" id="q-question"></div>
+    </div>
+
+    <div class="answers-grid" id="answers-grid"></div>
+
+    <div class="feedback" id="feedback"></div>
+    <button class="btn btn-primary" id="btn-next" style="display:none;">Następne pytanie →</button>
+</section>
+
+<!-- ========== RESULTS SCREEN ========== -->
+<section id="screen-results" class="screen">
+    <div class="game-title">🏆 Wyniki</div>
+    <div class="game-subtitle" id="result-date"></div>
+    <div class="result-score" id="result-score">0</div>
+    <div class="result-max" id="result-max">na 15 pytań</div>
+    <div class="result-comment" id="result-comment"></div>
+    <div class="daily-section" id="wrong-head">Do powtórki</div>
+    <div class="card result-list" id="wrong-list"></div>
+    <div class="daily-section">Wszystkie pytania</div>
+    <div class="card result-list" id="result-list"></div>
+    <div class="daily-actions">
+        <button class="btn btn-primary" id="btn-replay">Zagraj ponownie</button>
+        <button class="btn btn-secondary" id="btn-other">Inny dzień</button>
+    </div>
+</section>
+
+<footer>@twoznia | 2026</footer>
+
+<script src="daily.js"></script>
+</body>
+</html>
