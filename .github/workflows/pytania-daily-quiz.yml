@@ -1,0 +1,47 @@
+name: Pytania daily quiz
+
+on:
+  schedule:
+    # 05:05 UTC = 06:05 (zima) / 07:05 (lato) czasu polskiego
+    - cron: '5 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pytania-daily-quiz
+  cancel-in-progress: false
+
+jobs:
+  daily-quiz:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6.4.0
+        with:
+          node-version: '22'
+
+      - name: Generate today's daily quiz
+        run: node pytania/tools/daily_quiz.mjs
+
+      - name: Commit daily quiz
+        run: |
+          if [ -z "$(git status --porcelain -- pytania/dane/daily)" ]; then
+            echo "Daily quiz already exists."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pytania/dane/daily
+          git commit -m "Pytania: daily quiz $(TZ=Europe/Warsaw date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

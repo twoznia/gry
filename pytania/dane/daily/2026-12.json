@@ -1,0 +1,214 @@
+{
+ "2026-12-05": [
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Święta Bożego Narodzenia i Wielkanoc",
+   "level": "łatwe",
+   "question": "Co wkłada się w Wielką Sobotę do małych wiklinowych koszyczków, by ksiądz pobłogosławił to w kościele?",
+   "answers": [
+    "Święconkę",
+    "Hostię",
+    "Olej Krzyżma",
+    "Popiół"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Legendarni Sportowcy",
+   "level": "trudne",
+   "question": "Którą notę jako pierwsza w historii gimnastyki olimpijskiej otrzymała Nadia Comăneci w 1976 roku?",
+   "answers": [
+    "9,8",
+    "10,0",
+    "9,9",
+    "9,95"
+   ],
+   "correct": 1,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Wynalazki i Odkrycia",
+   "level": "bardzo trudne",
+   "question": "Kto opatentował pierwszy praktyczny system prądu przemiennego, rywalizując z Edisonem w tzw. \"wojnie prądów\"?",
+   "answers": [
+    "Nikola Tesla",
+    "Michael Faraday",
+    "George Westinghouse",
+    "Thomas Edison"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Gleby i Biosfera",
+   "level": "trudne",
+   "question": "Jak nazywa się zarośla wiecznie zielonych krzewów typowe dla klimatu śródziemnomorskiego?",
+   "answers": [
+    "Step",
+    "Sawanna",
+    "Makia",
+    "Tundra"
+   ],
+   "correct": 2,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Biologia i Ciało Człowieka",
+   "level": "łatwe",
+   "question": "Ile zębów stałych ma dorosły człowiek, licząc zęby mądrości?",
+   "answers": [
+    "36",
+    "32",
+    "28",
+    "30"
+   ],
+   "correct": 1,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Najdroższe Obrazy Świata",
+   "level": "średnie",
+   "question": "Który malarz jest autorem aktu „Nu couché”, sprzedanego w 2015 roku za ok. 170 mln dolarów?",
+   "answers": [
+    "Pablo Picasso",
+    "Amedeo Modigliani",
+    "Gustav Klimt",
+    "Egon Schiele"
+   ],
+   "correct": 1,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Słynni Szefowie Kuchni",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się hiszpański szef kuchni z restauracji El Bulli, pionier kuchni molekularnej?",
+   "answers": [
+    "Ferran Adrià",
+    "Juan Mari Arzak",
+    "José Andrés",
+    "Joan Roca"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Rynek Pracy",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się minimalne wynagrodzenie za pracę ustalane corocznie przez rząd, poniżej którego pracodawca nie może wynagradzać pracownika na pełnym etacie?",
+   "answers": [
+    "Płaca minimalna",
+    "Zasiłek dla bezrobotnych",
+    "Kwota wolna od podatku",
+    "Płaca godziwa"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Jazz i Blues",
+   "level": "trudne",
+   "question": "Kto nagrał album „Kind of Blue”, najlepiej sprzedający się album jazzowy?",
+   "answers": [
+    "Miles Davis",
+    "Dave Brubeck",
+    "Charlie Parker",
+    "John Coltrane"
+   ],
+   "correct": 0,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Literatura Dziecięca",
+   "level": "trudne",
+   "question": "Z jakiego skandynawskiego kraju pochodziła wybitna pisarka Tove Jansson, autorka kultowych i popularnych książek o Muminkach?",
+   "answers": [
+    "Z Danii",
+    "Z Finlandii",
+    "Z Norwegii",
+    "Ze Szwecji"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zasady i Przepisy Gier",
+   "level": "trudne",
+   "question": "Jak nazywa się przepis w piłce nożnej, uniemożliwiający napastnikowi otrzymanie podania, gdy jest bliżej bramki przeciwnika niż przedostatni obrońca?",
+   "answers": [
+    "Rzut rożny",
+    "Faul",
+    "Rzut wolny",
+    "Spalony"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Zbrodnia i Kara",
+   "level": "łatwe",
+   "question": "Kto jest autorem powieści \"Dżuma\"?",
+   "answers": [
+    "Jean-Paul Sartre",
+    "Albert Camus",
+    "Franz Kafka",
+    "Marcel Proust"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Wynalazki Codziennego Użytku",
+   "level": "łatwe",
+   "question": "Jaki napój gazowany wynaleziono w 1886 roku jako lek na ból głowy, a dziś jest najpopularniejszym napojem świata?",
+   "answers": [
+    "Dr Pepper",
+    "Pepsi",
+    "Coca-Cola",
+    "7 Up"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wyspy i Archipelagi",
+   "level": "łatwe",
+   "question": "Jak nazywa się największa polska wyspa leżąca w całości w Polsce?",
+   "answers": [
+    "Sobieszewska",
+    "Karsibór",
+    "Uznam",
+    "Wolin"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Młoda Polska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się manifest programowy Młodej Polski autorstwa Stanisława Przybyszewskiego, głoszący koncepcję \"nagiej duszy\"?",
+   "answers": [
+    "Confiteor",
+    "Manifest secesji",
+    "Credo",
+    "Ku nowej sztuce"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
+ ]
+}
