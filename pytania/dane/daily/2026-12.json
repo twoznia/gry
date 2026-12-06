@@ -210,5 +210,217 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-06": [
+  {
+   "category": "Historia",
+   "subcategory": "Wielcy Polacy i Dowódcy",
+   "level": "trudne",
+   "question": "Jak nazywał się dowódca powstania warszawskiego, głównodowodzący Armią Krajową w 1944 roku?",
+   "answers": [
+    "Antoni Chruściel",
+    "Tadeusz Bór-Komorowski",
+    "Stefan Rowecki",
+    "Leopold Okulicki"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Festiwal w Opolu i Sopocie",
+   "level": "łatwe",
+   "question": "Jakie cenne wyróżnienie często zdobywają główni zwycięzcy festiwalu w Sopocie?",
+   "answers": [
+    "Złotą Lirę",
+    "Złotą Płytę",
+    "Srebrnego Dzwonu",
+    "Bursztynowego Słowika"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Historia Motoryzacji",
+   "level": "łatwe",
+   "question": "Jaki niemiecki samochód 'dla ludu', o bardzo zaokrąglonym kształcie, produkowany od lat 30., pobił wiele światowych rekordów sprzedaży?",
+   "answers": [
+    "Trabant",
+    "Volkswagen Golf",
+    "Porsche 911",
+    "Volkswagen Garbus (Beetle)"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Skoki Narciarskie",
+   "level": "bardzo trudne",
+   "question": "W jakim mieście Adam Małysz zdobył swój pierwszy złoty medal mistrzostw świata (2001)?",
+   "answers": [
+    "Trondheim",
+    "Lahti",
+    "Val di Fiemme",
+    "Oberstdorf"
+   ],
+   "correct": 1,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Tradycyjne Zupy Polskie",
+   "level": "trudne",
+   "question": "Jaką unikalną, polską zupę o niesamowitej gęstości, charakterystycznym, ciemnym kolorze i słodko-kwaśnym smaku tradycyjnie robi się z krwi kaczki?",
+   "answers": [
+    "Czerninę",
+    "Zupę nic",
+    "Zarzutkę",
+    "Wodzionkę"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Bogowie Starożytnego Egiptu i Mezopotamii",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się egipska bogini nieba, przedstawiana jako kobieta z ciałem pokrytym gwiazdami, wygięta nad ziemią?",
+   "answers": [
+    "Nut",
+    "Sechmet",
+    "Izyda",
+    "Hathor"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Renesans",
+   "level": "bardzo trudne",
+   "question": "Kto jest autorem traktatu \"O poprawie Rzeczypospolitej\", krytykującego wady ustrojowe Polski w XVI wieku?",
+   "answers": [
+    "Mikołaj Rej",
+    "Andrzej Frycz Modrzewski",
+    "Stanisław Orzechowski",
+    "Jan Kochanowski"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Wielkie Odkrycia Geograficzne",
+   "level": "łatwe",
+   "question": "Który kraj reprezentowali konkwistadorzy tacy jak Hernán Cortés?",
+   "answers": [
+    "Anglia",
+    "Francja",
+    "Portugalia",
+    "Hiszpania"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Buddyzm i Hinduizm",
+   "level": "trudne",
+   "question": "Jak nazywa się system podziału społecznego w hinduizmie oparty na urodzeniu?",
+   "answers": [
+    "Feudalizm",
+    "Stany",
+    "Gildie",
+    "Kasty (Warny)"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Polski Rock",
+   "level": "trudne",
+   "question": "Jak nazywał się nowofalowy zespół z Torunia prowadzony przez Grzegorza Ciechowskiego?",
+   "answers": [
+    "Tilt",
+    "Lombard",
+    "Republika",
+    "Maanam"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Włoska",
+   "level": "łatwe",
+   "question": "Jaki puszysty, włoski deser oparty na serku mascarpone jest nasączany aromatyczną kawą espresso?",
+   "answers": [
+    "Cannoli",
+    "Tiramisu",
+    "Panna cotta",
+    "Gelato"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Ochrona Środowiska",
+   "level": "trudne",
+   "question": "W jakim mieście odbył się w 1992 roku Szczyt Ziemi ONZ?",
+   "answers": [
+    "Kioto",
+    "Rio de Janeiro",
+    "Johannesburg",
+    "Sztokholm"
+   ],
+   "correct": 1,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Organizacje Międzynarodowe i UE",
+   "level": "bardzo trudne",
+   "question": "W którym mieście ma siedzibę Europejski Trybunał Obrachunkowy?",
+   "answers": [
+    "Bruksela",
+    "Frankfurt nad Menem",
+    "Luksemburg",
+    "Strasburg"
+   ],
+   "correct": 2,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Starożytność i Biblia",
+   "level": "łatwe",
+   "question": "Który biblijny prorok spędził trzy dni we wnętrzu wielkiej ryby?",
+   "answers": [
+    "Daniel",
+    "Izajasz",
+    "Eliasz",
+    "Jonasz"
+   ],
+   "correct": 3,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Nagrody i Gale",
+   "level": "średnie",
+   "question": "Jak nazywa się polska nagroda muzyczna przyznawana przez Akademię Fonograficzną ZPAV?",
+   "answers": [
+    "Fryderyk",
+    "Telekamera",
+    "Orzeł",
+    "Wiktor"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  }
  ]
 }
