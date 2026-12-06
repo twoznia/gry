@@ -29,7 +29,7 @@ Polska i Świat;Pieniądze;średnie;Jak nazywają się pieniądze, których uży
 Codzienne Odkrycia;Czas;łatwe;Ile dni ma tydzień?;Siedem;Pięć;Dziesięć;2026-12-02
 Codzienne Odkrycia;Czas;średnie;Po której porze roku następuje lato?;Po wiośnie;Po jesieni;Po zimie;2026-12-02
 Codzienne Odkrycia;Pogoda;łatwe;Co pojawia się na niebie po deszczu, gdy wychodzi słońce?;Tęcza;Śnieg;Piorun;2026-12-02
-Codzienne Odkrycia;Kosmos;średnie;Która planeta oświetla nas w dzień?;Słońce;Księżyc;Mars;2026-12-02
+Codzienne Odkrycia;Kosmos;średnie;Która gwiazda oświetla nas w dzień?;Słońce;Księżyc;Mars;2026-12-02
 Codzienne Odkrycia;Kosmos;średnie;Co świeci na niebie w nocy i zmienia swój kształt?;Księżyc;Słońce;Chmura;2026-12-02
 Codzienne Odkrycia;Ciało;łatwe;Ile palców masz u jednej ręki?;Pięć;Dziesięć;Trzy;2026-12-02
 Codzienne Odkrycia;Ciało;średnie;Czym czujemy zapach kwiatów?;Nosem;Uchem;Okiem;2026-12-02
@@ -675,7 +675,7 @@ Bajki i Legendy;Oktonauci;łatwe;Jakiego koloru jest kombinezon Kapitana Barnaby
 Bajki i Legendy;Oktonauci;średnie;Jak nazywa się kot, który jest piratem w drużynie Oktonautów?;Kwazi;Piniusz;Kocur;2026-12-02
 Bajki i Legendy;Oktonauci;średnie;Kim z zawodu jest Piniusz (pingwin)?;Lekarzem;Kucharzem;Mechanikiem;2026-12-02
 Bajki i Legendy;Oktonauci;łatwe;Gdzie mieszkają Oktonauci?;W Oktopodzie;W zamku;W jaskini;2026-12-02
-Bajki i Legendy;Oktonauci;średnie;Jak nazywa się piesek, który jest fotografem i biologiem?;Xeni;Dasia;Mimi;2026-12-02
+Bajki i Legendy;Oktonauci;średnie;Jak nazywa się piesek (jamniczka), który jest fotografem Oktonautów?;Dasia;Xeni;Mimi;2026-12-02
 Bajki i Legendy;Oktonauci;trudne;Jak nazywa się królik, który jest mechanikiem w drużynie?;Tweak;Kwazi;Barnaba;2026-12-02
 Bajki i Legendy;Oktonauci;średnie;Co robią Oktonauci, gdy usłyszą alarm?;Pędzą na ratunek;Idą spać;Jedzą obiad;2026-12-02
 Bajki i Legendy;Oktonauci;trudne;Jak nazywają się małe pojazdy Oktonautów?;Gupy;Autka;Statki;2026-12-02
@@ -906,3 +906,23 @@ Sport;Zabawa;średnie;Ile pól ma szachownica?;64;36;100;2026-12-05
 Język Angielski;Przetłumacz na angielski;łatwe;Jak po angielsku jest "KRZESŁO"?;Chair;Table;Bed;2026-12-05
 Język Angielski;Przetłumacz na polski;średnie;Co oznacza słowo "PILLOW"?;Poduszka;Kołdra;Koc;2026-12-05
 Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "ENVELOPE"?;Koperta;Paczka;Znaczek;2026-12-05
+Przyroda;Las;łatwe;Kto opiekuje się lasem i jego zwierzętami?;Leśniczy;Listonosz;Kelner;2026-12-06
+Przyroda;Zwierzęta;średnie;Ile nóg ma każdy owad?;6;4;8;2026-12-06
+Bajki i Legendy;Oktonauci;łatwe;Do jakiego zwierzęcia podobna jest baza Oktonautów – Oktopod?;Do ośmiornicy;Do wieloryba;Do żółwia;2026-12-06
+Bajki i Legendy;Kraina Lodu;średnie;Która z sióstr jest starsza – Elsa czy Anna?;Elsa;Anna;Są w tym samym wieku;2026-12-06
+Bajki i Legendy;Psi Patrol;trudne;Jakiej rasy jest Rubble z Psiego Patrolu?;Buldog angielski;Jamnik;Pudel;2026-12-06
+Polska i Świat;Miasta;łatwe;W którym mieście stoi Pałac Kultury i Nauki?;W Warszawie;W Krakowie;W Gdańsku;2026-12-06
+Polska i Świat;Tradycje;średnie;Ile potraw tradycyjnie podaje się na Wigilię?;12;5;20;2026-12-06
+Codzienne Odkrycia;Kosmos;łatwe;Która planeta jest najbliżej Słońca?;Merkury;Ziemia;Neptun;2026-12-06
+Codzienne Odkrycia;Higiena;średnie;Jak zasłonić usta, gdy kichamy, jeśli nie mamy chusteczki?;Zgięciem łokcia;Dłonią i nie myć jej;Wcale nie zasłaniać;2026-12-06
+Kulinaria;Smaki;łatwe;Jaki smak ma czarna kawa bez cukru?;Gorzki;Słodki;Słony;2026-12-06
+Kulinaria;Jedzenie;średnie;Z czego robi się mąkę?;Z ziaren zboża;Z ziemniaków;Z cukru;2026-12-06
+Bezpieczeństwo;Numery;łatwe;Czy wolno dzwonić na numer alarmowy dla żartu?;Nie, nigdy;Tak, zawsze;Tylko w weekend;2026-12-06
+Bezpieczeństwo;Ruch drogowy;średnie;Co oznacza żółte światło na sygnalizatorze?;Uwaga, zaraz zmiana świateł;Można szybko biec;Trzeba się położyć;2026-12-06
+Zawody;Praca;łatwe;Kto w szpitalu pomaga lekarzowi i opiekuje się chorymi?;Pielęgniarka;Kasjerka;Fryzjerka;2026-12-06
+Zawody;Praca;średnie;Kto bada gwiazdy i planety przez teleskop?;Astronom;Geolog;Archeolog;2026-12-06
+Sport;Gry;łatwe;Ile najwięcej oczek jest na jednej ściance zwykłej kostki do gry?;6;5;8;2026-12-06
+Sport;Zabawa;średnie;W którą zabawę skacze się po polach narysowanych kredą na chodniku?;W klasy;W berka;W chowanego;2026-12-06
+Język Angielski;Przetłumacz na angielski;łatwe;Jak po angielsku jest "ŁÓŻKO"?;Bed;Chair;Lamp;2026-12-06
+Język Angielski;Przetłumacz na polski;średnie;Co oznacza słowo "PLATE"?;Talerz;Szklanka;Garnek;2026-12-06
+Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "LADDER"?;Drabina;Schody;Winda;2026-12-06
