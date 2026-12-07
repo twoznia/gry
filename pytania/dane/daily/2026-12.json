@@ -422,5 +422,217 @@
    "correct": 0,
    "added": "2026-12-05"
   }
+ ],
+ "2026-12-07": [
+  {
+   "category": "Historia",
+   "subcategory": "Polska Królewska i Jagiellońska",
+   "level": "łatwe",
+   "question": "Od imienia którego króla pochodzi nazwa dzwonu Zygmunt na Wawelu?",
+   "answers": [
+    "Zygmunta III Wazy",
+    "Zygmunta Augusta",
+    "Zygmunta Starego",
+    "Zygmunta Luksemburskiego"
+   ],
+   "correct": 2,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Słynne Rzeźby i Pomniki",
+   "level": "trudne",
+   "question": "W którym roku odsłonięto Statuę Wolności w Nowym Jorku?",
+   "answers": [
+    "1876",
+    "1900",
+    "1886",
+    "1865"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Starożytność i Antyk",
+   "level": "trudne",
+   "question": "Jak nazywa się starożytna, grecka rzeźba przedstawiająca młodzieńca o idealnych proporcjach ciała, dzieło Poliklieta, uznawana za wzorzec kanonu piękna?",
+   "answers": [
+    "\"Dyskobol\"",
+    "\"Apollo Belwederski\"",
+    "\"Wenus z Milo\"",
+    "\"Doryforos\" (Włócznik)"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Zbrodnia i Kara",
+   "level": "bardzo trudne",
+   "question": "Co dzieje się ze Swidrygajłowem pod koniec powieści?",
+   "answers": [
+    "Zostaje aresztowany",
+    "Zabija Raskolnikowa",
+    "Wyjeżdża do Ameryki",
+    "Popełnia samobójstwo"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Anatomia i Fizjologia Człowieka",
+   "level": "trudne",
+   "question": "Jak nazywa się proces utrzymywania stałej temperatury ciała, niezależnie od warunków zewnętrznych?",
+   "answers": [
+    "Metabolizm",
+    "Termoregulacja",
+    "Homeostaza",
+    "Osmoregulacja"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Mitologia Nordycka i Słowiańska",
+   "level": "łatwe",
+   "question": "Jak nazywał się podstępny bóg oszustów, bardzo psotny i zmiennokształtny, którego dzieci doprowadziły świat do upadku?",
+   "answers": [
+    "Fenrir",
+    "Baldur",
+    "Loki",
+    "Odyn"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Słynni Reżyserzy",
+   "level": "bardzo trudne",
+   "question": "Kto wyreżyserował film \"Rękopis znaleziony w Saragossie\", uznawany za arcydzieło polskiego kina?",
+   "answers": [
+    "Andrzej Munk",
+    "Jerzy Kawalerowicz",
+    "Andrzej Wajda",
+    "Wojciech Has"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Pierogi i Dania Mączne",
+   "level": "trudne",
+   "question": "Jak nazywają się małe pierożki z mięsem, tradycyjnie podawane w rosole, znane z kuchni litewskiej?",
+   "answers": [
+    "Kołduny",
+    "Pyzy",
+    "Kartacze",
+    "Kopytka"
+   ],
+   "correct": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Kino Marvela i DC",
+   "level": "łatwe",
+   "question": "Jaki kolor skóry charakteryzuje Thanosa, głównego antagonistę w sadze filmów 'Avengers'?",
+   "answers": [
+    "Szary",
+    "Zielony",
+    "Fioletowy",
+    "Niebieski"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Hydrosfera",
+   "level": "średnie",
+   "question": "Jak nazywa się odcięty od koryta rzeki dawny zakręt (meander) wypełniony wodą?",
+   "answers": [
+    "Starorzecze",
+    "Estuarium",
+    "Przełom",
+    "Liman"
+   ],
+   "correct": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Architektura i Cuda Świata",
+   "level": "bardzo trudne",
+   "question": "W którym państwie znajduje się wiadukt Millau – najwyższy most na świecie pod względem konstrukcyjnym?",
+   "answers": [
+    "Austria",
+    "Szwajcaria",
+    "Francja",
+    "Chiny"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Napoje i Alkohole",
+   "level": "łatwe",
+   "question": "Z jakich owoców najczęściej wytwarza się cydr?",
+   "answers": [
+    "Ze śliwek",
+    "Z jabłek",
+    "Z wiśni",
+    "Z winogron"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Wynalazki, które zmieniły świat",
+   "level": "trudne",
+   "question": "Kto opatentował silnik wysokoprężny?",
+   "answers": [
+    "Gottlieb Daimler",
+    "Rudolf Diesel",
+    "Karl Benz",
+    "Nikolaus Otto"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Romantyzm",
+   "level": "łatwe",
+   "question": "Jak nazywa się zamek, o który toczy się spór w epopei Mickiewicza?",
+   "answers": [
+    "Zamek w Nieświeżu",
+    "Zamek w Mirze",
+    "Zamek Sopliców",
+    "Zamek Horeszków"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Hydrosfera",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się proces powstawania nowej skorupy oceanicznej w strefach ryftowych?",
+   "answers": [
+    "Izostazji",
+    "Orogenezy",
+    "Spreadingu",
+    "Subdukcji"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
