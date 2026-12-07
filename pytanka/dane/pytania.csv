@@ -475,7 +475,6 @@ Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "ŁOPA
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "WIADERKO"?;Bucket;Spade;Toy;2026-12-02
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "RADOŚĆ" (szczęśliwy)?;Happy;Sad;Angry;2026-12-02
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "SMUTEK" (smutny)?;Sad;Happy;Funny;2026-12-02
-Język Angielski;Przetłumacz na angielski;trudne;Jak po angielsku jest "MOTYL"?;Butterfly;Spider;Bee;2026-12-02
 Język Angielski;Przetłumacz na angielski;trudne;Jak po angielsku jest "BIEDRONKA"?;Ladybird;Butterfly;Fly;2026-12-02
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "ŚWIAŁO"?;Light;Dark;Sun;2026-12-02
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "NOC"?;Night;Day;Morning;2026-12-02
@@ -843,7 +842,7 @@ Bajki i Legendy;Świat Peppy;trudne;Jak ma na imię mały brat owcy Suzy?;Suzy n
 Bajki i Legendy;Świat Peppy;średnie;Gdzie pracuje Pani Królik (podaj jedno z miejsc)?;W sklepiku z lodami;W kopalni;W cyrku;2026-12-02
 Bajki i Legendy;Świat Peppy;łatwe;Jak ma na imię mama Peppy?;Mama Świnka;Pani Krowa;Pani Koń;2026-12-02
 Bajki i Legendy;Świat Peppy;średnie;Co najbardziej lubi jeść George?;Ciasto czekoladowe;Marchewkę;Sałatę;2026-12-02
-Bajki i Legendy;Świat Peppy;średnie;Jak nazywa się kolega Peppy, który jest psem?;Pedro Pies;Danny Pies;Freddie Pies;2026-12-02
+Bajki i Legendy;Świat Peppy;średnie;Jak nazywa się kolega Peppy, który jest psem?;Danny Pies;Pedro Pies;Freddie Pies;2026-12-02
 Bajki i Legendy;Świat Peppy;trudne;Jak ma na imię Francuzka, która odwiedziła Peppę?;Oślina Delphine;Kicia Kasia;Owca Suzy;2026-12-02
 Bajki i Legendy;Świat Peppy;średnie;Kto w bajce pilotuje helikopter ratunkowy?;Pani Królik;Tata Świnka;Dziadek Pies;2026-12-02
 Przyroda;Morze;łatwe;Które zwierzę morskie ma kształt gwiazdy?;Rozgwiazda;Ośmiornica;Krab;2026-12-03
@@ -926,3 +925,23 @@ Sport;Zabawa;średnie;W którą zabawę skacze się po polach narysowanych kred�
 Język Angielski;Przetłumacz na angielski;łatwe;Jak po angielsku jest "ŁÓŻKO"?;Bed;Chair;Lamp;2026-12-06
 Język Angielski;Przetłumacz na polski;średnie;Co oznacza słowo "PLATE"?;Talerz;Szklanka;Garnek;2026-12-06
 Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "LADDER"?;Drabina;Schody;Winda;2026-12-06
+Przyroda;Morze;łatwe;Jak nazywa się morski ssak z długim, prostym kłem, który żyje w Arktyce?;Narwal;Delfin;Foka;2026-12-07
+Przyroda;Rośliny;średnie;Która roślina łapie i zjada małe owady?;Rosiczka;Stokrotka;Mniszek;2026-12-07
+Bajki i Legendy;Świat Peppy;łatwe;Jakim zwierzątkiem jest Rebeka, koleżanka Peppy?;Króliczkiem;Owieczką;Kotkiem;2026-12-07
+Bajki i Legendy;Bluey;średnie;Jak ma na imię piesek, sąsiad Bluey, który uwielbia sport?;Lucky;Rusty;Jack;2026-12-07
+Bajki i Legendy;Polskie Legendy;trudne;Jak miał na imię szewczyk z warszawskiej legendy o Złotej Kaczce?;Lutek;Bartek;Wars;2026-12-07
+Polska i Świat;Geografia;łatwe;W jakim kraju stoją słynne piramidy w Gizie?;Egipt;Chiny;Australia;2026-12-07
+Polska i Świat;Pieniądze;średnie;Ile groszy to 2 złote i 50 groszy?;250 groszy;25 groszy;2050 groszy;2026-12-07
+Codzienne Odkrycia;Zjawiska;łatwe;Co przyciąga magnes?;Żelazne przedmioty;Drewniane klocki;Plastikowe zabawki;2026-12-07
+Codzienne Odkrycia;Pogoda;średnie;Jak nazywa się głośny huk, który słyszymy po błyskawicy?;Grzmot;Echo;Szum;2026-12-07
+Kulinaria;Smaki;łatwe;Jaki smak ma lukier na pączku?;Słodki;Słony;Gorzki;2026-12-07
+Kulinaria;Jedzenie;średnie;Z jakich owoców robi się rodzynki?;Z winogron;Ze śliwek;Z wiśni;2026-12-07
+Bezpieczeństwo;Ruch drogowy;łatwe;Kto pomaga dzieciom bezpiecznie przejść przez jezdnię koło szkoły?;Pan lub pani z lizakiem;Listonosz;Strażak;2026-12-07
+Bezpieczeństwo;Numery;średnie;Czy dziecko może samo zadzwonić pod numer 112?;Tak, gdy ktoś potrzebuje pilnej pomocy;Nie, nigdy;Tylko z telefonu mamy;2026-12-07
+Zawody;Praca;łatwe;Kto sadzi kwiaty i dba o ogród?;Ogrodnik;Kierowca;Piekarz;2026-12-07
+Zawody;Praca;średnie;Kto pracuje w aptece i wydaje leki?;Farmaceuta;Fryzjer;Mechanik;2026-12-07
+Sport;Gry;łatwe;Czym uderza się piłkę w golfie?;Kijem;Rakietą;Nogą;2026-12-07
+Sport;Zabawa;średnie;Co puszcza się wysoko na wietrze, trzymając za długi sznurek?;Latawiec;Balon na wodę;Bączek;2026-12-07
+Język Angielski;Przetłumacz na polski;łatwe;Co oznacza słowo "BREAD"?;Chleb;Masło;Mleko;2026-12-07
+Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "MIOTŁA"?;Broom;Bucket;Brush;2026-12-07
+Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "THUNDER"?;Grzmot;Błyskawica;Deszcz;2026-12-07
