@@ -224,3 +224,8 @@
             }
         }
     
+
+        /* Na wąskich ekranach przycisk „← Wróć” (position: fixed) zasłaniał licznik i pasek postępu */
+        @media (max-width: 640px) {
+            body { padding-top: 3.5rem; }
+        }
