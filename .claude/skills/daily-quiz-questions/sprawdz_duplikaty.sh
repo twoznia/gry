@@ -14,7 +14,10 @@ while IFS='|' read -r slot kws row; do
   c=${row%%;*}; nf=$(echo "$row" | awk -F';' '{print NF}')
   if [ "$nf" -eq 8 ]; then f=pytanka/dane/pytania.csv; else f="pytania/dane/kategorie/$c.csv"; fi
   a=$(echo "$row" | cut -d';' -f5)
-  out=$(awk -F';' -v c="$c" -v a="$a" 'tolower($1)==tolower(c) && tolower($5)==tolower(a){print "  =ANS: "$4}' "$f" | head -2)
+  q=$(echo "$row" | cut -d';' -f4)
+  # Identyczny tekst pytania (niezależnie od odpowiedzi) — zawsze duplikat
+  out=$(awk -F';' -v q="$q" 'tolower($4)==tolower(q){print "  =Q: "$4";"$5}' "$f" | head -1)
+  out+=$'\n'$(awk -F';' -v c="$c" -v a="$a" 'tolower($1)==tolower(c) && tolower($5)==tolower(a){print "  =ANS: "$4}' "$f" | head -2)
   IFS=',' read -ra K <<< "$kws"
   for k in "${K[@]}"; do
     out+=$'\n'$(grep -iF -- "$k" "$f" | grep "^$c;" | cut -d';' -f4,5 | sed "s/^/  [$k] /" | head -2)
