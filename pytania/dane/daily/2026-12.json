@@ -634,5 +634,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-08": [
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Starożytność i Antyk",
+   "level": "łatwe",
+   "question": "Jak w starożytnej Grecji nazywano ozdobne, ceramiczne naczynie z dwoma uchwytami, służące do przechowywania wina lub oliwy?",
+   "answers": [
+    "Amfora",
+    "Urna",
+    "Dzban",
+    "Kielich"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Igrzyska Olimpijskie",
+   "level": "trudne",
+   "question": "Który legendarny maratończyk jako pierwszy w historii obronił złoty medal olimpijski (1960 i 1964), biegnąc za pierwszym razem boso?",
+   "answers": [
+    "Eliud Kipchoge",
+    "Emil Zátopek",
+    "Abebe Bikila",
+    "Haile Gebrselassie"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Marki Samochodów",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się chorwacka marka samochodów elektrycznych i hipersamochodów, założona przez Mate Rimaca?",
+   "answers": [
+    "Pininfarina",
+    "Lotus",
+    "Rimac",
+    "Koenigsegg"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Nagrody Oscar",
+   "level": "trudne",
+   "question": "Kto jako pierwsza kobieta zdobyła Oscara za reżyserię?",
+   "answers": [
+    "Greta Gerwig",
+    "Jane Campion",
+    "Kathryn Bigelow",
+    "Sofia Coppola"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Demografia i Ludność",
+   "level": "średnie",
+   "question": "Które województwo ma największą gęstość zaludnienia w Polsce?",
+   "answers": [
+    "Śląskie",
+    "Małopolskie",
+    "Dolnośląskie",
+    "Mazowieckie"
+   ],
+   "correct": 0,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Prehistoria i Starożytny Wschód",
+   "level": "łatwe",
+   "question": "Jak nazywa się epoka poprzedzająca erę pisma, badana głównie na podstawie znalezisk archeologicznych?",
+   "answers": [
+    "Średniowiecze",
+    "Prehistoria",
+    "Antyk",
+    "Starożytność"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dwudziestolecie Międzywojenne",
+   "level": "łatwe",
+   "question": "Kto jest autorką powieści psychologicznej \"Granica\"?",
+   "answers": [
+    "Maria Dąbrowska",
+    "Zofia Nałkowska",
+    "Eliza Orzeszkowa",
+    "Maria Konopnicka"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się stolica Palau?",
+   "answers": [
+    "Tarawa",
+    "Majuro",
+    "Ngerulmud",
+    "Funafuti"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Leśnictwo i Łowiectwo",
+   "level": "łatwe",
+   "question": "Z jakich zwierząt składa się tzw. wataha w terminologii myśliwskiej i leśnej?",
+   "answers": [
+    "Z ptaków wędrownych",
+    "Z rysi i żbików",
+    "Z jeleni i sarn",
+    "Z wilków lub dzików"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Wojny i Okupacji",
+   "level": "trudne",
+   "question": "Kto jest autorem tomu poezji „Niepokój” z 1947 roku?",
+   "answers": [
+    "Czesław Miłosz",
+    "Krzysztof Kamil Baczyński",
+    "Zbigniew Herbert",
+    "Tadeusz Różewicz"
+   ],
+   "correct": 3,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Sporty Motorowe",
+   "level": "łatwe",
+   "question": "W jakim rajdzie terenowym, potocznie zwanym najtrudniejszym na świecie, startują samochody, motocykle i ciężarówki?",
+   "answers": [
+    "Rajd Monte Carlo",
+    "Rajd Safari",
+    "Rajd Akropolu",
+    "Rajd Dakar"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Polska - Regiony i Miasta",
+   "level": "trudne",
+   "question": "Nad jaką rzeką leży Kalisz?",
+   "answers": [
+    "Noteć",
+    "Warta",
+    "Obra",
+    "Prosna"
+   ],
+   "correct": 3,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zamki i Twierdze",
+   "level": "trudne",
+   "question": "Który zamek krzyżacki, zbudowany w XIV wieku nad Wisłą, jest uważany za jeden z największych gotyckich zamków na świecie?",
+   "answers": [
+    "Zamek w Golubiu-Dobrzyniu",
+    "Zamek na Wawelu",
+    "Zamek w Chęcinach",
+    "Zamek w Malborku"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Chrześcijaństwo",
+   "level": "średnie",
+   "question": "Jak nazywa się święto Zesłania Ducha Świętego?",
+   "answers": [
+    "Zwiastowanie",
+    "Wniebowstąpienie",
+    "Pięćdziesiątnica",
+    "Epifania"
+   ],
+   "correct": 2,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Ekologia w Motoryzacji",
+   "level": "średnie",
+   "question": "Co oznacza skrót BEV w motoryzacji?",
+   "answers": [
+    "Hybryda plug-in",
+    "Samochód na LPG",
+    "Samochód w pełni elektryczny",
+    "Samochód wodorowy"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  }
  ]
 }
