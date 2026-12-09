@@ -846,5 +846,217 @@
    "correct": 2,
    "added": "2026-12-07"
   }
+ ],
+ "2026-12-09": [
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Biologia i Ciało Człowieka",
+   "level": "średnie",
+   "question": "Jak nazywa się barwnik, który nadaje kolor skórze i włosom?",
+   "answers": [
+    "Keratyna",
+    "Melanina",
+    "Hemoglobina",
+    "Chlorofil"
+   ],
+   "correct": 1,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Systemy Polityczne",
+   "level": "łatwe",
+   "question": "Jak nazywa się system polityczny, w którym władza pochodzi od narodu wyrażanego poprzez wybory?",
+   "answers": [
+    "Monarchia",
+    "Demokracja",
+    "Dyktatura",
+    "Oligarchia"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Festiwale Muzyczne",
+   "level": "trudne",
+   "question": "Jak nazywa się polski festiwal muzyczny organizowany przez Jurka Owsiaka od 1995 roku, powiązany z WOŚP?",
+   "answers": [
+    "Przystanek Woodstock",
+    "Off Festival",
+    "Open'er Festival",
+    "Męskie Granie"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Gwiazdy Hollywood",
+   "level": "trudne",
+   "question": "Kto zagrał agentkę FBI Clarice Starling w filmie \"Milczenie owiec\"?",
+   "answers": [
+    "Julia Roberts",
+    "Jodie Foster",
+    "Sigourney Weaver",
+    "Meryl Streep"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Pierogi i Dania Mączne",
+   "level": "łatwe",
+   "question": "Z czym tradycyjnie, na słodko, Polacy latem jedzą mączne dania i pierogi oprócz śmietany i cukru?",
+   "answers": [
+    "Z jabłkami",
+    "Z ananasem",
+    "Z jagodami lub truskawkami",
+    "Z bananami"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Mitologia Grecka i Rzymska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się rzeka w Hadesie, przez którą Charon przewoził dusze zmarłych?",
+   "answers": [
+    "Kokytos",
+    "Lete",
+    "Acheron",
+    "Styks"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zamki i Twierdze",
+   "level": "trudne",
+   "question": "W którym mieście znajduje się Twierdza Wisłoujście?",
+   "answers": [
+    "Gdynia",
+    "Toruń",
+    "Gdańsk",
+    "Elbląg"
+   ],
+   "correct": 2,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Klasyka Światowa",
+   "level": "średnie",
+   "question": "Kto jest autorką powieści „Wichrowe Wzgórza”?",
+   "answers": [
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Jane Austen",
+    "Emily Brontë"
+   ],
+   "correct": 3,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Romantyzm",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się dramat Zygmunta Krasińskiego o walecznym księciu, osadzony w czasach upadku Cesarstwa Rzymskiego?",
+   "answers": [
+    "Irydion",
+    "Dziady",
+    "Kordian",
+    "Nie-Boska komedia"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Demografia i Ludność",
+   "level": "trudne",
+   "question": "Jak nazywa się średnia liczba dzieci, jaką urodziłaby kobieta przy zachowaniu obecnych wskaźników płodności?",
+   "answers": [
+    "Stopa urodzeń",
+    "Przyrost naturalny",
+    "Wskaźnik reprodukcji",
+    "Współczynnik dzietności"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Książki i Literatura Bestsellerowa",
+   "level": "trudne",
+   "question": "Z którego dystryktu pochodzi Katniss Everdeen, bohaterka „Igrzysk śmierci”?",
+   "answers": [
+    "Siódmego",
+    "Dwunastego",
+    "Trzynastego",
+    "Pierwszego"
+   ],
+   "correct": 1,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wyspy i Archipelagi",
+   "level": "bardzo trudne",
+   "question": "Do którego kraju należy wyspa Bora-Bora?",
+   "answers": [
+    "Wielka Brytania",
+    "Australia",
+    "USA",
+    "Francja"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "I Wojna Światowa i Nowoczesność",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się japoński premier, który podpisał akt bezwarunkowej kapitulacji Japonii na pokładzie pancernika Missouri?",
+   "answers": [
+    "Kuniaki Koiso",
+    "Hideki Tojo",
+    "Kantaro Suzuki",
+    "Fumimaro Konoe"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Nagrody Nobla",
+   "level": "bardzo trudne",
+   "question": "W jakiej kategorii Nagrodę Nobla otrzymał w 1995 roku urodzony w Warszawie fizyk Józef Rotblat?",
+   "answers": [
+    "Pokojowej",
+    "Fizyki",
+    "Chemii",
+    "Medycyny"
+   ],
+   "correct": 0,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Renesans",
+   "level": "łatwe",
+   "question": "Jak nazywa się zbiór krótkich, żartobliwych wierszy Jana Kochanowskiego?",
+   "answers": [
+    "Psałterz Dawidów",
+    "Pieśni",
+    "Fraszki",
+    "Treny"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
