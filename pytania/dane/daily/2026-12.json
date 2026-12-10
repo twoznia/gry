@@ -1058,5 +1058,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-10": [
+  {
+   "category": "Sport",
+   "subcategory": "Kolarstwo i Tour de Pologne",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się wyścig kolarski organizowany w czasach PRL, o charakterze międzynarodowym, łączący kraje bloku wschodniego?",
+   "answers": [
+    "Memoriał Górskiego",
+    "Tour de Pologne",
+    "Szlakiem Grodów Piastowskich",
+    "Wyścig Pokoju"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Pozytywizm",
+   "level": "trudne",
+   "question": "Jak nazywa się hasło pozytywizmu postulujące codzienną pracę nad oświatą i podniesieniem poziomu życia ludu?",
+   "answers": [
+    "Praca organiczna",
+    "Praca u podstaw",
+    "Asymilacja",
+    "Emancypacja"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Desery i Wypieki",
+   "level": "łatwe",
+   "question": "Jaki popularny francuski deser to delikatne ciasteczka z mąki migdałowej przełożone kremem?",
+   "answers": [
+    "Makaroniki",
+    "Ptysie",
+    "Eklerki",
+    "Croissanty"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "I Wojna Światowa i Nowoczesność",
+   "level": "bardzo trudne",
+   "question": "W którym roku zawarto pokój w Karłowicach, kończący dominację Turcji w Europie Środkowej?",
+   "answers": [
+    "1717",
+    "1648",
+    "1683",
+    "1699"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Litosfera i Procesy Rzeźbotwórcze",
+   "level": "trudne",
+   "question": "Który minerał jest najtwardszy w skali Mohsa?",
+   "answers": [
+    "Kwarc",
+    "Topaz",
+    "Diament",
+    "Korund"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Układ Słoneczny",
+   "level": "łatwe",
+   "question": "Która niewielka, skalista planeta krąży bezpośrednio, jako pierwsza, wokół centralnej gwiazdy?",
+   "answers": [
+    "Wenus",
+    "Ziemia",
+    "Mars",
+    "Merkury"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Muzyka Filmowa",
+   "level": "bardzo trudne",
+   "question": "Kto skomponował muzykę do serialu \"Czterej pancerni i pies\"?",
+   "answers": [
+    "Adam Walaciński",
+    "Andrzej Korzyński",
+    "Jerzy Matuszkiewicz",
+    "Krzysztof Komeda"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Mikołaj Kopernik i Kosmos",
+   "level": "bardzo trudne",
+   "question": "W którym mieście wydrukowano w 1543 roku dzieło \"O obrotach sfer niebieskich\"?",
+   "answers": [
+    "Wittenberga",
+    "Bazylea",
+    "Kraków",
+    "Norymberga"
+   ],
+   "correct": 3,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Jazz i Blues",
+   "level": "trudne",
+   "question": "Jaka legendarna czarnoskóra śpiewaczka jazzowa i bluesowa była powszechnie i czule nazywana przez przyjaciół \"Lady Day\"?",
+   "answers": [
+    "Ella Fitzgerald",
+    "Sarah Vaughan",
+    "Nina Simone",
+    "Billie Holiday"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Usługi i Transport",
+   "level": "łatwe",
+   "question": "Do którego sektora gospodarki zaliczamy handel i turystykę?",
+   "answers": [
+    "III sektor (usługi)",
+    "II sektor (przemysł)",
+    "IV sektor (informacja)",
+    "I sektor (rolnictwo)"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wody Świata - Rzeki, Jeziora, Morza",
+   "level": "łatwe",
+   "question": "Która rzeka przepływa przez Londyn?",
+   "answers": [
+    "Dunaj",
+    "Sekwana",
+    "Tyber",
+    "Tamiza"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Rynek Pracy",
+   "level": "średnie",
+   "question": "Na jak długo maksymalnie można zawrzeć w Polsce umowę o pracę na okres próbny?",
+   "answers": [
+    "6 miesięcy",
+    "1 miesiąc",
+    "12 miesięcy",
+    "3 miesiące"
+   ],
+   "correct": 3,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Pustynie, Dżungle i Ekstrema",
+   "level": "trudne",
+   "question": "Jak nazywa się najniżej położony punkt Ameryki Północnej, leżący w Dolinie Śmierci?",
+   "answers": [
+    "Kanion Antylopy",
+    "Badwater Basin",
+    "Salton Sea",
+    "Wielkie Jezioro Słone"
+   ],
+   "correct": 1,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Mikrobiologia i Świat Mikrobów",
+   "level": "łatwe",
+   "question": "Jak nazywają się organizmy jednokomórkowe bez jądra komórkowego, np. bakterie?",
+   "answers": [
+    "Eukarionty",
+    "Organizmy prokariotyczne",
+    "Grzyby",
+    "Wirusy"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska pod Zaborami",
+   "level": "bardzo trudne",
+   "question": "W którym roku car wydał ukaz o uwłaszczeniu chłopów w Królestwie Polskim?",
+   "answers": [
+    "1848",
+    "1807",
+    "1864",
+    "1861"
+   ],
+   "correct": 2,
+   "added": "2026-12-09"
+  }
  ]
 }
