@@ -1270,5 +1270,217 @@
    "correct": 2,
    "added": "2026-12-09"
   }
+ ],
+ "2026-12-11": [
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Gospodarka Światowa",
+   "level": "średnie",
+   "question": "Jak nazywa się wskaźnik mierzący wartość dóbr i usług finalnych wytworzonych w kraju w ciągu roku?",
+   "answers": [
+    "PKB",
+    "HDI",
+    "Współczynnik Giniego",
+    "CPI"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Reprezentacja Polski",
+   "level": "trudne",
+   "question": "Który polski piłkarz strzelił historycznego hat-tricka w meczu z Belgią na Mistrzostwach Świata 1982 roku w Hiszpanii?",
+   "answers": [
+    "Włodzimierz Lubański",
+    "Grzegorz Lato",
+    "Andrzej Szarmach",
+    "Zbigniew Boniek"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Biologia Komórki",
+   "level": "trudne",
+   "question": "Jak nazywa się struktura komórkowa zawierająca materiał genetyczny komórki eukariotycznej?",
+   "answers": [
+    "Mitochondrium",
+    "Wakuola",
+    "Jądro komórkowe",
+    "Rybosom"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Epoki Literackie i Teoria",
+   "level": "trudne",
+   "question": "Jak nazywa się prąd filozoficzny Oświecenia, który zakładał, że jedynym źródłem pewnej wiedzy jest doświadczenie zmysłowe?",
+   "answers": [
+    "Ateizm",
+    "Deizm",
+    "Empiryzm",
+    "Racjonalizm"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Anatomia i Fizjologia Człowieka",
+   "level": "średnie",
+   "question": "W jakich strukturach płuc zachodzi wymiana gazowa między powietrzem a krwią?",
+   "answers": [
+    "W tchawicy",
+    "W pęcherzykach płucnych",
+    "W oskrzelach",
+    "W krtani"
+   ],
+   "correct": 1,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Komedie Stanisława Barei",
+   "level": "łatwe",
+   "question": "Jakim kolorem taksówki jeździł bohater w kultowym serialu 'Zmiennicy'?",
+   "answers": [
+    "Czerwonym (Polonez)",
+    "Żółtym (Polski Fiat 125p)",
+    "Czarnym (Wołga)",
+    "Białym (Warszawa)"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Wynalazki, które zmieniły świat",
+   "level": "łatwe",
+   "question": "Co wynalazł Louis Braille?",
+   "answers": [
+    "Pismo dla niewidomych",
+    "Alfabet Morse'a",
+    "Stetoskop",
+    "Język migowy"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Ustrój Samorządowy",
+   "level": "średnie",
+   "question": "Ile trwa kadencja organów samorządu terytorialnego w Polsce (od 2018 roku)?",
+   "answers": [
+    "5 lat",
+    "6 lat",
+    "4 lata",
+    "3 lata"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Góry i Szczyty",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się najwyższy szczyt Europy, licząc Kaukaz?",
+   "answers": [
+    "Dufourspitze",
+    "Grossglockner",
+    "Mont Blanc",
+    "Elbrus"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Napoje i Alkohole",
+   "level": "łatwe",
+   "question": "Jak z hiszpańskiego nazywa się bardzo znany na Kubie napój alkoholowy z mięty, limonki, cukru i rumu?",
+   "answers": [
+    "Sangria",
+    "Margarita",
+    "Mojito",
+    "Pina Colada"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Polska Dawniej",
+   "level": "trudne",
+   "question": "Z jakiej mąki tradycyjnie przygotowuje się zakwas na żur?",
+   "answers": [
+    "Z jęczmiennej",
+    "Z gryczanej",
+    "Z żytniej",
+    "Z pszennej"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Architektura Sakralna",
+   "level": "trudne",
+   "question": "Jak nazywa się poprzeczna nawa, która z nawą główną tworzy w planie kościoła krzyż?",
+   "answers": [
+    "Apsyda",
+    "Kruchta",
+    "Transept",
+    "Krypta"
+   ],
+   "correct": 2,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Obrzędy i Zwyczaje Ludowe",
+   "level": "łatwe",
+   "question": "Jak nazywa się polski zwyczaj palenia kukły zimy, symbolizujący pożegnanie zimy i powitanie wiosny?",
+   "answers": [
+    "Topienie Marzanny",
+    "Dziady",
+    "Kupała",
+    "Andrzejki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Młoda Polska",
+   "level": "łatwe",
+   "question": "Kto w dramacie Wyspiańskiego przychodzi jako pierwszy z zaświatów (Widmo)?",
+   "answers": [
+    "Wernyhora",
+    "Zawisza Czarny",
+    "Zmarły narzeczony Marysi",
+    "Stańczyk"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Festiwal w Gdyni",
+   "level": "bardzo trudne",
+   "question": "W którym roku odbyła się pierwsza edycja festiwalu w Gdańsku, poprzednika festiwalu w Gdyni?",
+   "answers": [
+    "1968",
+    "1974",
+    "1980",
+    "1990"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
  ]
 }
