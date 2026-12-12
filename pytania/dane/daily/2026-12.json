@@ -1482,5 +1482,217 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-12": [
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Muzea i Galerie Sztuki",
+   "level": "trudne",
+   "question": "W jakim światowym muzeum turyści i miłośnicy sztuki mogą podziwiać słynny obraz \"Panny z Avignon\" Pabla Picassa?",
+   "answers": [
+    "Guggenheim (Bilbao)",
+    "Tate Modern (Londyn)",
+    "MoMA (Nowy Jork)",
+    "Centre Pompidou (Paryż)"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Azjatycka",
+   "level": "łatwe",
+   "question": "Jak nazywa się japońska potrawa z surowej ryby i ryżu octowego?",
+   "answers": [
+    "Ramen",
+    "Sushi",
+    "Tempura",
+    "Sashimi"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Reprezentacja Polski",
+   "level": "trudne",
+   "question": "Kto strzelił pamiętną bramkę na Wembley w 1973 roku, która dała Polsce remis 1:1 i awans na Mistrzostwa Świata?",
+   "answers": [
+    "Grzegorz Lato",
+    "Robert Gadocha",
+    "Jan Domarski",
+    "Kazimierz Deyna"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "trudne",
+   "question": "Który kraj posługuje się frankiem szwajcarskim jako oficjalną walutą?",
+   "answers": [
+    "Belgia",
+    "Austria",
+    "Luksemburg",
+    "Szwajcaria"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Gwara i Dialekty",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się wymierający język używany w miasteczku Wilamowice na Śląsku, odrębny od polskiego i niemieckiego dialektu?",
+   "answers": [
+    "Wilamowski",
+    "Łemkowski",
+    "Kaszubski",
+    "Mazurski"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Komiksy Marvela",
+   "level": "łatwe",
+   "question": "Jak nazywa się superbohater Marvela, miliarder Tony Stark, który buduje sobie zbroję?",
+   "answers": [
+    "Kapitan Ameryka",
+    "Thor",
+    "Hulk",
+    "Iron Man"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Polska - Regiony i Miasta",
+   "level": "łatwe",
+   "question": "Jak nazywa się drugie co do wielkości miasto Polski, stolica Małopolski?",
+   "answers": [
+    "Łódź",
+    "Poznań",
+    "Kraków",
+    "Wrocław"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Edukacja i Szkolnictwo",
+   "level": "łatwe",
+   "question": "Kiedy w Polsce obchodzony jest Dzień Edukacji Narodowej?",
+   "answers": [
+    "1 września",
+    "14 października",
+    "11 listopada",
+    "3 maja"
+   ],
+   "correct": 1,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska Piastowska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się zjazd monarchów w Gnieźnie w 1000 roku, podczas którego cesarz Otto III odwiedził grób świętego Wojciecha?",
+   "answers": [
+    "Zjazd łęczycki",
+    "Zjazd gnieźnieński",
+    "Synod w Sutri",
+    "Zjazd w Merseburgu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Gry Planszowe i Karciane",
+   "level": "bardzo trudne",
+   "question": "Ile punktów przecięcia ma standardowa plansza do gry Go (19×19)?",
+   "answers": [
+    "361",
+    "324",
+    "289",
+    "400"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Systemy Polityczne",
+   "level": "trudne",
+   "question": "Jak nazywa się system rządów, w którym głową państwa jest dziedziczny monarcha, ale władzę wykonawczą sprawuje wybieralny rząd, np. w Wielkiej Brytanii?",
+   "answers": [
+    "Monarchia konstytucyjna",
+    "Republika parlamentarna",
+    "Monarchia absolutna",
+    "Republika prezydencka"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Historia Motoryzacji",
+   "level": "średnie",
+   "question": "Jaki model Fiata produkowany od 1991 roku w polskich zakładach FSM był następcą „Malucha”?",
+   "answers": [
+    "Fiat 125p",
+    "Fiat Panda",
+    "Fiat Cinquecento",
+    "Fiat Uno"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Współczesne Problemy Społeczne",
+   "level": "trudne",
+   "question": "Jak nazywa się proces napływu zamożniejszych mieszkańców do zaniedbanych dzielnic, połączony z ich odnową?",
+   "answers": [
+    "Dezurbanizacja",
+    "Gettoizacja",
+    "Gentryfikacja",
+    "Suburbanizacja"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Rekordy Świata",
+   "level": "średnie",
+   "question": "Kto jest rekordzistą świata w biegu na 100 m (9,58 s)?",
+   "answers": [
+    "Tyson Gay",
+    "Asafa Powell",
+    "Usain Bolt",
+    "Carl Lewis"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Maria Skłodowska-Curie",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się tajna uczelnia w Warszawie, na której zajęcia uczęszczała młoda Maria Skłodowska?",
+   "answers": [
+    "Wolna Wszechnica",
+    "Uniwersytet Latający",
+    "Szkoła Główna",
+    "Akademia Umiejętności"
+   ],
+   "correct": 1,
+   "added": "2026-12-08"
+  }
  ]
 }
