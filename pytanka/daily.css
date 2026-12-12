@@ -1,0 +1,42 @@
+/* Daily quiz — dodatki do style.css gry Pytanka */
+.daily-date {
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+.daily-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr) minmax(0, 0.8fr);
+    gap: 0.6rem;
+}
+.daily-filters .form-group { margin-bottom: 0; }
+.daily-last {
+    margin-top: 0.9rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+}
+.daily-hud { width: 100%; max-width: 560px; }
+.answer-btn .ans-letter { color: var(--muted); font-weight: 700; margin-right: 0.4rem; }
+.daily-section {
+    width: 100%;
+    font-size: 0.78rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 0.25rem;
+}
+.daily-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#btn-latest { font-size: 0.85rem; padding: 0.5rem 1.2rem; }
+
+@media (max-width: 420px) {
+    .daily-filters { grid-template-columns: minmax(0, 1fr); }
+}
