@@ -1,0 +1,1058 @@
+{
+ "2026-12-05": [
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Bluey",
+   "level": "średnie",
+   "question": "Jaką nazwę nosi odcinek, w którym Bingo uczy się bawić sama w nocy?",
+   "answers": [
+    "Sen",
+    "Księżyc",
+    "Dobranoc"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "łatwe",
+   "question": "Które zwierzę ma twardą skorupę i porusza się bardzo powoli?",
+   "answers": [
+    "Zając",
+    "Pies",
+    "Żółw"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "łatwe",
+   "question": "Co chroni nasz mózg?",
+   "answers": [
+    "Czaszka",
+    "Kolana",
+    "Żebra"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"LODY\"?",
+   "answers": [
+    "Candy",
+    "Ice cream",
+    "Chocolate"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Symbole",
+   "level": "łatwe",
+   "question": "Jak nazywa się hymn Polski?",
+   "answers": [
+    "Mazurek Dąbrowskiego",
+    "Rota",
+    "Bogurodzica"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto naprawia cieknące krany i rury?",
+   "answers": [
+    "Hydraulik",
+    "Ogrodnik",
+    "Krawiec"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "łatwe",
+   "question": "Jak nazywa się chłopiec, który wychował się w dżungli z wilkami?",
+   "answers": [
+    "Tarzan",
+    "Simba",
+    "Mowgli"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "średnie",
+   "question": "Które zwierzę potrafi spać stojąc?",
+   "answers": [
+    "Krowa",
+    "Pies",
+    "Koń"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "łatwe",
+   "question": "Gdzie bezpiecznie przechodzimy przez ulicę?",
+   "answers": [
+    "Na pasach",
+    "Na zakręcie",
+    "Między samochodami"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Ile dni ma rok przestępny?",
+   "answers": [
+    "366",
+    "360",
+    "365"
+   ],
+   "correct": 0,
+   "added": "2026-12-05"
+  }
+ ],
+ "2026-12-06": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Ile to jest \"ONE\"?",
+   "answers": [
+    "Jeden",
+    "Trzy",
+    "Dwa"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "W którą zabawę skacze się po polach narysowanych kredą na chodniku?",
+   "answers": [
+    "W berka",
+    "W klasy",
+    "W chowanego"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kraina Lodu",
+   "level": "trudne",
+   "question": "Jak nazywa się ojciec Anny i Elzy (król)?",
+   "answers": [
+    "Hans",
+    "Agnarr",
+    "Oken"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Kto opiekuje się lasem i jego zwierzętami?",
+   "answers": [
+    "Listonosz",
+    "Leśniczy",
+    "Kelner"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Jak nazywają się buty z kółkami, na których jeździmy po chodniku?",
+   "answers": [
+    "Łyżwy",
+    "Narty",
+    "Rolki"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Miasta",
+   "level": "łatwe",
+   "question": "W którym mieście stoi Pałac Kultury i Nauki?",
+   "answers": [
+    "W Krakowie",
+    "W Warszawie",
+    "W Gdańsku"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"LADDER\"?",
+   "answers": [
+    "Drabina",
+    "Winda",
+    "Schody"
+   ],
+   "correct": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto bada gwiazdy i planety przez teleskop?",
+   "answers": [
+    "Geolog",
+    "Astronom",
+    "Archeolog"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Oktonauci",
+   "level": "łatwe",
+   "question": "Do jakiego zwierzęcia podobna jest baza Oktonautów – Oktopod?",
+   "answers": [
+    "Do ośmiornicy",
+    "Do żółwia",
+    "Do wieloryba"
+   ],
+   "correct": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "łatwe",
+   "question": "Która godzina jest zwykle czasem obiadu?",
+   "answers": [
+    "Południe (12-14)",
+    "Północ",
+    "Wieczór"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
+ ],
+ "2026-12-07": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"ŚNIADANIE\"?",
+   "answers": [
+    "Lunch",
+    "Dinner",
+    "Breakfast"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się masło?",
+   "answers": [
+    "Ze śmietany",
+    "Z mąki",
+    "Z oliwek"
+   ],
+   "correct": 0,
+   "added": "2026-12-03"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Zjawiska",
+   "level": "łatwe",
+   "question": "Co przyciąga magnes?",
+   "answers": [
+    "Żelazne przedmioty",
+    "Drewniane klocki",
+    "Plastikowe zabawki"
+   ],
+   "correct": 0,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "średnie",
+   "question": "Która roślina łapie i zjada małe owady?",
+   "answers": [
+    "Stokrotka",
+    "Mniszek",
+    "Rosiczka"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Co robimy w wieczór 24 grudnia przed jedzeniem kolacji?",
+   "answers": [
+    "Puszczamy fajerwerki",
+    "Malujemy jajka",
+    "Dzielimy się opłatkiem"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z jakich owoców robi się rodzynki?",
+   "answers": [
+    "Ze śliwek",
+    "Z winogron",
+    "Z wiśni"
+   ],
+   "correct": 1,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Geografia",
+   "level": "łatwe",
+   "question": "W jakim kraju stoją słynne piramidy w Gizie?",
+   "answers": [
+    "Egipt",
+    "Australia",
+    "Chiny"
+   ],
+   "correct": 0,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Polskie Legendy",
+   "level": "trudne",
+   "question": "Jak miał na imię szewczyk z warszawskiej legendy o Złotej Kaczce?",
+   "answers": [
+    "Lutek",
+    "Bartek",
+    "Wars"
+   ],
+   "correct": 0,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak jest \"DWA\" po angielsku?",
+   "answers": [
+    "One",
+    "Two",
+    "Five"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "średnie",
+   "question": "Ilu jest Strażników Przyrody, którzy dbają o parki?",
+   "answers": [
+    "Pięciu",
+    "Dziesięciu",
+    "Troje"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
+ ],
+ "2026-12-08": [
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Polskie Legendy",
+   "level": "średnie",
+   "question": "Co robiła Warszawska Syrenka, żeby chronić miasto?",
+   "answers": [
+    "Śpiewała piosenki",
+    "Trzymała miecz i tarczę",
+    "Piekła pierniki"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Ile to jest \"TWELVE\"?",
+   "answers": [
+    "Jedenaście",
+    "Dwadzieścia",
+    "Dwanaście"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "łatwe",
+   "question": "Z czego robią miód pszczoły?",
+   "answers": [
+    "Z jagód",
+    "Z liści",
+    "Z kwiatów"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "łatwe",
+   "question": "Czym widzimy?",
+   "answers": [
+    "Nosem",
+    "Uszami",
+    "Oczami"
+   ],
+   "correct": 2,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Superbohaterowie",
+   "level": "trudne",
+   "question": "Kim z zawodu jest Clark Kent, czyli Superman?",
+   "answers": [
+    "Lekarzem",
+    "Policjantem",
+    "Dziennikarzem"
+   ],
+   "correct": 2,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Ile pól ma szachownica?",
+   "answers": [
+    "100",
+    "36",
+    "64"
+   ],
+   "correct": 2,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"BEETROOT\"?",
+   "answers": [
+    "Burak",
+    "Rzodkiewka",
+    "Cebula"
+   ],
+   "correct": 0,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się biały twarożek?",
+   "answers": [
+    "Z mleka",
+    "Z wody",
+    "Z mąki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Ile mniej więcej tygodni ma rok?",
+   "answers": [
+    "52",
+    "12",
+    "100"
+   ],
+   "correct": 0,
+   "added": "2026-12-08"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma dojrzały arbuz?",
+   "answers": [
+    "Słodki",
+    "Gorzki",
+    "Słony"
+   ],
+   "correct": 0,
+   "added": "2026-12-08"
+  }
+ ],
+ "2026-12-09": [
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Cry Babies",
+   "level": "łatwe",
+   "question": "Kim są Cry Babies?",
+   "answers": [
+    "Płaczącymi laleczkami-bobasami",
+    "Smokami",
+    "Robotami"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "średnie",
+   "question": "Co tradycyjnie robimy z marzanną, żeby przegonić zimę?",
+   "answers": [
+    "Topimy ją w wodzie",
+    "Pieczemy w piecu",
+    "Ubieramy w bombki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto prowadzi autobus?",
+   "answers": [
+    "Kierowca",
+    "Pilot",
+    "Marynarz"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto robi meble z drewna?",
+   "answers": [
+    "Stolarz",
+    "Krawiec",
+    "Kowal"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Morze",
+   "level": "średnie",
+   "question": "Ile ramion ma najczęściej rozgwiazda?",
+   "answers": [
+    "Trzy",
+    "Pięć",
+    "Osiem"
+   ],
+   "correct": 1,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza kolor \"YELLOW\"?",
+   "answers": [
+    "Żółty",
+    "Biały",
+    "Czerwony"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "średnie",
+   "question": "Co to jest Droga Mleczna?",
+   "answers": [
+    "Zbiór gwiazd na niebie",
+    "Droga do sklepu",
+    "Rzeka z mleka"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Vaiana",
+   "level": "średnie",
+   "question": "Gdzie Vaiana znalazła ukryte statki swoich przodków?",
+   "answers": [
+    "W jaskini za wodospadem",
+    "W piasku",
+    "W lesie"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"HERBATA\"?",
+   "answers": [
+    "Coffee",
+    "Juice",
+    "Tea"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma papryczka chili?",
+   "answers": [
+    "Kwaśny",
+    "Słodki",
+    "Ostry"
+   ],
+   "correct": 2,
+   "added": "2026-12-09"
+  }
+ ],
+ "2026-12-10": [
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "średnie",
+   "question": "Ile serc ma ośmiornica?",
+   "answers": [
+    "Trzy",
+    "Jedno",
+    "Pięć"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto sadzi kwiaty i dba o ogród?",
+   "answers": [
+    "Kierowca",
+    "Piekarz",
+    "Ogrodnik"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Miasta",
+   "level": "średnie",
+   "question": "W którym mieście można zobaczyć słynnego Smoka ziejącego ogniem?",
+   "answers": [
+    "Poznań",
+    "Kraków",
+    "Warszawa"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Po czym można poznać, ile lat miało ścięte drzewo?",
+   "answers": [
+    "Po słojach na pniu",
+    "Po kolorze liści",
+    "Po zapachu kory"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"OŁÓWEK\"?",
+   "answers": [
+    "Pencil",
+    "Book",
+    "Pen"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Vaiana",
+   "level": "średnie",
+   "question": "Co pozwala Maui zmieniać się w różne zwierzęta?",
+   "answers": [
+    "Magiczny hak",
+    "Wiosło",
+    "Naszyjnik"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto maluje ściany w mieszkaniu?",
+   "answers": [
+    "Lekarz",
+    "Malarz",
+    "Kucharz"
+   ],
+   "correct": 1,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"CEBULA\"?",
+   "answers": [
+    "Onion",
+    "Garlic",
+    "Potato"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "łatwe",
+   "question": "Z czego zbudowany był bałwanek Olaf?",
+   "answers": [
+    "Z waty",
+    "Ze śniegu",
+    "Z plasteliny"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się tofu?",
+   "answers": [
+    "Z jabłek",
+    "Z soi",
+    "Z ryżu"
+   ],
+   "correct": 1,
+   "added": "2026-12-10"
+  }
+ ],
+ "2026-12-11": [
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto dba o porządek na ulicach i łapie złodziei?",
+   "answers": [
+    "Policjant",
+    "Listonosz",
+    "Piekarz"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Polskie Legendy",
+   "level": "trudne",
+   "question": "W którym mieście, według legendy, myszy zjadły złego księcia Popiela?",
+   "answers": [
+    "W Kruszwicy",
+    "W Gnieźnie",
+    "W Toruniu"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "łatwe",
+   "question": "Jak po angielsku jest \"SKARPETA\"?",
+   "answers": [
+    "Shoe",
+    "Sock",
+    "Shirt"
+   ],
+   "correct": 1,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Jak nazywa się zabawa, w której dwie drużyny ciągną sznur w przeciwne strony?",
+   "answers": [
+    "Przeciąganie liny",
+    "Berek",
+    "Klasy"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "łatwe",
+   "question": "Czym gryziemy jedzenie?",
+   "answers": [
+    "Łokciami",
+    "Zębami",
+    "Uszami"
+   ],
+   "correct": 1,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "trudne",
+   "question": "Co noszą Strażnicy na piersiach, co pomaga im w misjach?",
+   "answers": [
+    "Naszyjniki",
+    "Magiczne odznaki",
+    "Zegarki"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "średnie",
+   "question": "Która gwiazda oświetla nas w dzień?",
+   "answers": [
+    "Słońce",
+    "Mars",
+    "Księżyc"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Co dzieci znajdują w butach rano 6 grudnia?",
+   "answers": [
+    "Piasek",
+    "Prezenty od Mikołaja",
+    "Wodę"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"SOWA\"?",
+   "answers": [
+    "Parrot",
+    "Owl",
+    "Eagle"
+   ],
+   "correct": 1,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Geografia",
+   "level": "średnie",
+   "question": "Jak nazywają się najwyższe góry w Polsce?",
+   "answers": [
+    "Beskidy",
+    "Tatry",
+    "Sudety"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
+ ],
+ "2026-12-12": [
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "łatwe",
+   "question": "Które zwierzę lubi jeść banany i skakać po drzewach?",
+   "answers": [
+    "Małpa",
+    "Tygrys",
+    "Słoń"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Morze",
+   "level": "łatwe",
+   "question": "Jak nazywa się galaretowate, przezroczyste zwierzę morskie, które może parzyć?",
+   "answers": [
+    "Krab",
+    "Rozgwiazda",
+    "Meduza"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Pogoda",
+   "level": "średnie",
+   "question": "Co musimy wziąć z domu, gdy na dworze mocno wieje i pada deszcz?",
+   "answers": [
+    "Okulary przeciwsłoneczne",
+    "Wiatraczek",
+    "Parasol"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "łatwe",
+   "question": "Jakie zwierzątko pomaga Summer w jej misjach?",
+   "answers": [
+    "Piesek",
+    "Kotka",
+    "Motyl"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "łatwe",
+   "question": "Gdzie powinien jechać rowerzysta, gdy obok jezdni jest droga dla rowerów?",
+   "answers": [
+    "Drogą dla rowerów",
+    "Chodnikiem",
+    "Środkiem jezdni"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto naprawia zepsute zegarki?",
+   "answers": [
+    "Krawiec",
+    "Zegarmistrz",
+    "Szewc"
+   ],
+   "correct": 1,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Jak nazywa się zabawa, w której trzeba dogonić i dotknąć inną osobę?",
+   "answers": [
+    "Klasy",
+    "Berek",
+    "Chowany"
+   ],
+   "correct": 1,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Który owoc ma brązową, włochatą skórkę i zielony środek?",
+   "answers": [
+    "Kiwi",
+    "Mango",
+    "Awokado"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak jest \"BIAŁY\" po angielsku?",
+   "answers": [
+    "Black",
+    "Brown",
+    "White"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza angielskie słowo \"KITE\"?",
+   "answers": [
+    "Latawiec",
+    "Samolot",
+    "Ptak"
+   ],
+   "correct": 0,
+   "added": "2026-12-11"
+  }
+ ]
+}
