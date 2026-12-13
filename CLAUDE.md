@@ -67,6 +67,8 @@ Daily quiz (`pytania/daily.html`): 15 questions per day stored in `pytania/dane/
 ### Pytanka (`pytanka/dane/pytania.csv`)
 Same format but only 2 wrong answers (`wrong1;wrong2`, no `wrong3`), plus `added` (`YYYY-MM-DD`): `category;subcategory;level;question;correct;wrong1;wrong2;added`. File has a header row.
 
+Daily quiz (`pytanka/daily.html`): 10 questions per day in `pytanka/dane/daily/<YYYY-MM>.json`, days listed in `pytanka/dane/daily/index.json`. Generated daily by the same workflow (`.github/workflows/pytania-daily-quiz.yml`) via `node pytanka/tools/daily_quiz.mjs [YYYY-MM-DD]`. Don't edit past days.
+
 ### Słówka (`słówka/data/`)
 - CSV files in `słówka/data/<Category>/<set>.csv`, format: `polskie słowo,angielskie słowo` (comma separator, no header)
 - `słówka/data/manifest.json` is auto-generated — **never edit it manually**
