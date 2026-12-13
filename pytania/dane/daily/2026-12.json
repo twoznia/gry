@@ -1694,5 +1694,217 @@
    "correct": 1,
    "added": "2026-12-08"
   }
+ ],
+ "2026-12-13": [
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Komiksy i Powieści Graficzne",
+   "level": "trudne",
+   "question": "Jak brzmi prawdziwe nazwisko szalonego naukowca, z którym zawsze walczą Kajko i Kokosz na łamach polskich komiksów Janusza Christy?",
+   "answers": [
+    "Kapral",
+    "Krwawy Hegemon",
+    "Oferma",
+    "Hegemon"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Kosmos i Eksploracja",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się lądownik, który w 2014 roku jako pierwszy wylądował na komecie?",
+   "answers": [
+    "Deep Impact",
+    "Rosetta",
+    "Stardust",
+    "Philae"
+   ],
+   "correct": 3,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Zbrodnia i Kara",
+   "level": "łatwe",
+   "question": "Dokąd zostaje zesłany Raskolnikow w epilogu „Zbrodni i kary”?",
+   "answers": [
+    "Na Syberię",
+    "Na Kaukaz",
+    "Do Polski",
+    "Na Krym"
+   ],
+   "correct": 0,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Organizacje Międzynarodowe",
+   "level": "trudne",
+   "question": "W jakim mieście ma siedzibę agencja Frontex?",
+   "answers": [
+    "W Hadze",
+    "W Brukseli",
+    "W Warszawie",
+    "W Luksemburgu"
+   ],
+   "correct": 2,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Instytucje Państwowe",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się organ kontrolujący zgodność ustaw z Konstytucją RP?",
+   "answers": [
+    "Naczelny Sąd Administracyjny",
+    "Sąd Najwyższy",
+    "Trybunał Konstytucyjny",
+    "Trybunał Stanu"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Atmosfera i Klimat",
+   "level": "łatwe",
+   "question": "W której strefie klimatycznej występują cztery wyraźne pory roku?",
+   "answers": [
+    "Strefa zwrotnikowa",
+    "Strefa równikowa",
+    "Strefa umiarkowana",
+    "Strefa podbiegunowa"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Obrzędy i Zwyczaje Ludowe",
+   "level": "łatwe",
+   "question": "Co według zwyczaju chowa się do portfela po wigilijnej kolacji, by przyniosło pieniądze?",
+   "answers": [
+    "Ość śledzia",
+    "Łuskę karpia",
+    "Ziarno maku",
+    "Kawałek opłatka"
+   ],
+   "correct": 1,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Epoki Literackie i Teoria",
+   "level": "łatwe",
+   "question": "Która epoka literacka nastąpiła po oświeceniu?",
+   "answers": [
+    "Renesans",
+    "Barok",
+    "Romantyzm",
+    "Pozytywizm"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Wynalazki Transportowe",
+   "level": "trudne",
+   "question": "Kto skonstruował pierwszą praktyczną lokomotywę parową zdolną do ciągnięcia pociągów pasażerskich, uruchomioną w 1825 roku?",
+   "answers": [
+    "George Stephenson",
+    "James Watt",
+    "Robert Stephenson",
+    "Richard Trevithick"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Złote Myśli z Ekranu",
+   "level": "bardzo trudne",
+   "question": "Z jakiego filmu pochodzi cytat \"Kicha, prycza i szuflada. Wszystko jasne?\"?",
+   "answers": [
+    "Miś",
+    "Vabank",
+    "Rejs",
+    "Seksmisja"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Geologia i Zjawiska Naturalne",
+   "level": "trudne",
+   "question": "Jak nazywa się skala służąca do określania twardości minerałów?",
+   "answers": [
+    "Skala Mohsa",
+    "Skala Richtera",
+    "Skala Beauforta",
+    "Skala Celsjusza"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Kryptowaluty i Blockchain",
+   "level": "trudne",
+   "question": "Jak nazywa się algorytm konsensusu, na który przeszła sieć Ethereum w 2022 roku, rezygnując z energochłonnego \"Proof of Work\"?",
+   "answers": [
+    "Proof of Authority",
+    "Proof of History",
+    "Proof of Stake",
+    "Delegated Proof of Stake"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Azja i Rosja",
+   "level": "bardzo trudne",
+   "question": "Która wyspa rosyjska jest największą wyspą tego kraju?",
+   "answers": [
+    "Nowa Ziemia",
+    "Sachalin",
+    "Wyspa Wrangla",
+    "Ziemia Północna"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zimna Wojna",
+   "level": "łatwe",
+   "question": "Jak nazywał się amerykański program, w ramach którego ludzie wylądowali na Księżycu?",
+   "answers": [
+    "Wostok",
+    "Apollo",
+    "Gemini",
+    "Merkury"
+   ],
+   "correct": 1,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Gwiezdne Wojny",
+   "level": "średnie",
+   "question": "Kto był mistrzem Obi-Wana Kenobiego?",
+   "answers": [
+    "Hrabia Dooku",
+    "Mace Windu",
+    "Qui-Gon Jinn",
+    "Yoda"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  }
  ]
 }
