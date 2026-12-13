@@ -1054,5 +1054,137 @@
    "correct": 0,
    "added": "2026-12-11"
   }
+ ],
+ "2026-12-13": [
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "W jakiej zabawie osoba z zawiązanymi oczami próbuje złapać innych?",
+   "answers": [
+    "Ciuciubabka",
+    "Chowany",
+    "Klasy"
+   ],
+   "correct": 0,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Oktonauci",
+   "level": "trudne",
+   "question": "Jak nazywają się małe pojazdy Oktonautów?",
+   "answers": [
+    "Gupy",
+    "Autka",
+    "Statki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Higiena",
+   "level": "łatwe",
+   "question": "Czym wycieramy ciało po kąpieli, żeby być suchym?",
+   "answers": [
+    "Ubraniem",
+    "Ręcznikiem",
+    "Kocem"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Higiena",
+   "level": "łatwe",
+   "question": "Ile razy dziennie powinno się myć zęby?",
+   "answers": [
+    "Raz na tydzień",
+    "Przynajmniej dwa",
+    "Ani razu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Symbole",
+   "level": "średnie",
+   "question": "Jak nazywa się największa rzeka w Polsce?",
+   "answers": [
+    "Wisła",
+    "Warta",
+    "Odra"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Klasyka",
+   "level": "średnie",
+   "question": "Kto w bajce wspiął się po magicznej łodydze fasoli aż do chmur?",
+   "answers": [
+    "Tomcio Paluch",
+    "Jaś",
+    "Pinokio"
+   ],
+   "correct": 1,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "łatwe",
+   "question": "Który kwiat obraca się w stronę słońca?",
+   "answers": [
+    "Stokrotka",
+    "Słonecznik",
+    "Tulipan"
+   ],
+   "correct": 1,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto pilnuje bezpieczeństwa ludzi na basenie i na plaży?",
+   "answers": [
+    "Kelner",
+    "Listonosz",
+    "Ratownik"
+   ],
+   "correct": 2,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza słowo \"CLOUD\"?",
+   "answers": [
+    "Słońce",
+    "Chmura",
+    "Deszcz"
+   ],
+   "correct": 1,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"DZIEŃ\"?",
+   "answers": [
+    "Day",
+    "Night",
+    "Evening"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
