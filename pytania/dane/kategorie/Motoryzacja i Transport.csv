@@ -325,7 +325,7 @@ Motoryzacja i Transport;Pojazdy Dwukołowe;bardzo trudne;Jak nazywa się ameryka
 Motoryzacja i Transport;Przepisy Drogowe;łatwe;Jaki jest podstawowy dozwolony limit prędkości na polskiej autostradzie dla samochodów osobowych?;140 km/h;120 km/h;130 km/h;150 km/h;2026-12-02
 Motoryzacja i Transport;Przepisy Drogowe;trudne;Ile lat musi mieć osoba, aby uzyskać prawo jazdy kategorii B w Polsce?;18 lat;17 lat;16 lat;21 lat;2026-12-02
 Motoryzacja i Transport;Przepisy Drogowe;trudne;Jak nazywa się dokument potwierdzający zawarcie obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadaczy pojazdów w Polsce?;Polisa OC;Polisa AC;Polisa NNW;Zielona karta;2026-12-02
-Motoryzacja i Transport;Przepisy Drogowe;bardzo trudne;Ile wynosi w Polsce dopuszczalny limit prędkości dla samochodu osobowego z przyczepą na autostradzie?;130 km/h;140 km/h;100 km/h;110 km/h;2026-12-02
+Motoryzacja i Transport;Przepisy Drogowe;bardzo trudne;Ile wynosi w Polsce dopuszczalny limit prędkości dla samochodu osobowego z przyczepą na autostradzie?;80 km/h;100 km/h;120 km/h;140 km/h;2026-12-02
 Motoryzacja i Transport;Przepisy Drogowe;bardzo trudne;Jak nazywa się międzynarodowy dokument ubezpieczeniowy potwierdzający posiadanie ważnego OC podczas podróży za granicę?;Zielona karta;Polisa OC;Karta pojazdu;Dowód rejestracyjny;2026-12-02
 Motoryzacja i Transport;Statki i Transport Wodny;łatwe;Jak nazywa się największy żaglowiec świata pod względem długości kadłuba, rosyjski statek szkolny?;Sedov;Kruzenshtern;Dar Pomorza;Dar Młodzieży;2026-12-02
 Motoryzacja i Transport;Statki i Transport Wodny;trudne;Jak nazywa się kanał łączący Morze Bałtyckie z Morzem Północnym, skracający drogę wokół Danii?;Kanał Kiloński;Kanał Sueski;Kanał Panamski;Kanał Koryncki;2026-12-02
@@ -396,3 +396,7 @@ Motoryzacja i Transport;Kolejnictwo i Pociągi;łatwe;Na jaki szczyt w Tatrach p
 Motoryzacja i Transport;Lotnictwo i Samoloty;średnie;Którego patrona ma główne lotnisko w Warszawie?;Fryderyka Chopina;Mikołaja Kopernika;Lecha Wałęsy;Jana Pawła II;2026-12-12
 Motoryzacja i Transport;Marki Samochodów;trudne;W jakim kraju produkowano samochody marki Saab?;W Szwecji;W Norwegii;W Finlandii;W Danii;2026-12-12
 Motoryzacja i Transport;Kultowe Auta PRL;bardzo trudne;Do którego miasta przeniesiono w 1972 roku produkcję Syreny z warszawskiego Żerania?;Do Bielska-Białej;Do Mielca;Do Lublina;Do Nysy;2026-12-12
+Motoryzacja i Transport;Słynne Trasy i Mosty;łatwe;Nad jaką rzeką stoi praski Most Karola?;Wełtawa;Łaba;Dunaj;Odra;2026-12-13
+Motoryzacja i Transport;Statki i Transport Wodny;średnie;Który polski żaglowiec nazywano „Białą Fregatą”?;Dar Pomorza;Dar Młodzieży;Fryderyk Chopin;Pogoria;2026-12-13
+Motoryzacja i Transport;Pojazdy Dwukołowe;trudne;W jakim mieście produkowano motocykle WSK?;Świdnik;Radom;Szczecin;Mielec;2026-12-13
+Motoryzacja i Transport;Przepisy Drogowe;bardzo trudne;Jaka jest dopuszczalna prędkość autobusu na autostradzie w Polsce?;100 km/h;90 km/h;80 km/h;120 km/h;2026-12-13
