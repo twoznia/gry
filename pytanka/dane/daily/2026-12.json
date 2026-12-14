@@ -1186,5 +1186,137 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-14": [
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "łatwe",
+   "question": "Na czym bujamy się na placu zabaw?",
+   "answers": [
+    "Na drabince",
+    "Na huśtawce",
+    "Na zjeżdżalni"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "średnie",
+   "question": "Co oznacza okrągły niebieski znak z białym rowerem?",
+   "answers": [
+    "Drogę dla rowerów",
+    "Zakaz jazdy rowerem",
+    "Sklep z rowerami"
+   ],
+   "correct": 0,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "średnie",
+   "question": "Jaki smak ma syrop klonowy?",
+   "answers": [
+    "Słodki",
+    "Gorzki",
+    "Słony"
+   ],
+   "correct": 0,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Ile sekund ma jedna minuta?",
+   "answers": [
+    "60",
+    "30",
+    "100"
+   ],
+   "correct": 0,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Świat Peppy",
+   "level": "średnie",
+   "question": "Co Tata Świnka zawsze gubi i nie może znaleźć?",
+   "answers": [
+    "Okularów",
+    "Kluczyków",
+    "Butów"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Numery",
+   "level": "średnie",
+   "question": "Jakiego koloru jest wóz strażacki?",
+   "answers": [
+    "Czerwonego",
+    "Niebieskiego",
+    "Zielonego"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Jeźdźcy Smoków",
+   "level": "łatwe",
+   "question": "Czym zajmują się bohaterowie na wyspie Berk?",
+   "answers": [
+    "Trenowaniem smoków",
+    "Łowieniem motyli",
+    "Budowaniem wieżowców"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Jak nazywa się owoc sosny?",
+   "answers": [
+    "Szyszka",
+    "Żołądź",
+    "Kasztan"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Jak nazywa się drzewo, na którym rosną kasztany?",
+   "answers": [
+    "Dąb",
+    "Kasztanowiec",
+    "Sosna"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "łatwe",
+   "question": "Jak po angielsku jest \"ZUPA\"?",
+   "answers": [
+    "Sun",
+    "Soup",
+    "Soap"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  }
  ]
 }
