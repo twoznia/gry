@@ -1906,5 +1906,217 @@
    "correct": 2,
    "added": "2026-12-11"
   }
+ ],
+ "2026-12-14": [
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Komedie Stanisława Barei",
+   "level": "trudne",
+   "question": "Jak nazywa się dziennikarz, główny bohater filmu Barei „Brunet wieczorową porą”?",
+   "answers": [
+    "Roman Karwowski",
+    "Stanisław Paluch",
+    "Michał Romański",
+    "Ryszard Ochódzki"
+   ],
+   "correct": 2,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Muzyka Elektroniczna",
+   "level": "łatwe",
+   "question": "Jak nazywał się uwielbiany szwedzki DJ i producent muzyczny, autor megahitu 'Wake Me Up'?",
+   "answers": [
+    "Kygo",
+    "Tiësto",
+    "Avicii",
+    "Martin Garrix"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Wierzenia i Zabobony",
+   "level": "średnie",
+   "question": "Za co według przesądu należy się złapać na widok kominiarza, by mieć szczęście?",
+   "answers": [
+    "Za nos",
+    "Za guzik",
+    "Za kieszeń",
+    "Za ucho"
+   ],
+   "correct": 1,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Street Food i Fast Food",
+   "level": "trudne",
+   "question": "Z jakiego miasta wywodzi się Currywurst?",
+   "answers": [
+    "Z Frankfurtu",
+    "Z Monachium",
+    "Z Berlina",
+    "Z Hamburga"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Słynne Wirusy i Ataki Hakerskie",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się jeden z pierwszych wirusów na komputery PC, stworzony w 1986 roku w Pakistanie?",
+   "answers": [
+    "Elk Cloner",
+    "Brain",
+    "Creeper",
+    "Jerusalem"
+   ],
+   "correct": 1,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Lektury Obowiązkowe - Zestawienie",
+   "level": "łatwe",
+   "question": "Kto w mitologii greckiej był bogiem piorunów i najwyższym władcą Olimpu?",
+   "answers": [
+    "Posejdon",
+    "Hades",
+    "Ares",
+    "Zeus"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Mikołaj Kopernik i Kosmos",
+   "level": "średnie",
+   "question": "Który Polak poleciał w kosmos w 2025 roku na Międzynarodową Stację Kosmiczną?",
+   "answers": [
+    "Mirosław Hermaszewski",
+    "Tomasz Rożek",
+    "Marek Kowalski",
+    "Sławosz Uznański-Wiśniewski"
+   ],
+   "correct": 3,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Muzyka Filmowa",
+   "level": "łatwe",
+   "question": "Który zespół wykonał piosenkę „Eye of the Tiger” z filmu „Rocky III”?",
+   "answers": [
+    "Survivor",
+    "Bon Jovi",
+    "Queen",
+    "Europe"
+   ],
+   "correct": 0,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Przyprawy Świata",
+   "level": "trudne",
+   "question": "Zmielenie i przetworzenie nasion jakiej pospolitej rośliny jest niezbędne, aby wyprodukować ostry sos stołowy znany jako klasyczna musztarda?",
+   "answers": [
+    "Kopru",
+    "Kminu rzymskiego",
+    "Gorczycy",
+    "Kolendry"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Słynni Malarze",
+   "level": "trudne",
+   "question": "Jak nazywa się słynny obraz Jana Matejki przedstawiający zwycięstwo nad Zakonem Krzyżackim?",
+   "answers": [
+    "Bitwa pod Grunwaldem",
+    "Rejtan",
+    "Stańczyk",
+    "Hołd pruski"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Astronomia i Kartografia",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się metoda przedstawiania zjawisk za pomocą kolorów w granicach jednostek administracyjnych?",
+   "answers": [
+    "Metoda kartogramu",
+    "Metoda kropkowa",
+    "Metoda izolinii",
+    "Metoda sygnaturowa"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Prehistoria i Starożytny Wschód",
+   "level": "trudne",
+   "question": "Jak nazywa się proces przechodzenia ludzkości z koczowniczego trybu życia na osiadły?",
+   "answers": [
+    "Rewolucja przemysłowa",
+    "Migracja",
+    "Urbanizacja",
+    "Rewolucja neolityczna"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Święta w Innych Kulturach",
+   "level": "łatwe",
+   "question": "Jakie wielkie święto w USA obchodzi się w czwarty czwartek listopada, przygotowując tradycyjnie pieczonego indyka?",
+   "answers": [
+    "Dzień Pamięci",
+    "Dzień Niepodległości",
+    "Halloween",
+    "Święto Dziękczynienia"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Język Polski w Użyciu",
+   "level": "łatwe",
+   "question": "Który zapis jest poprawny?",
+   "answers": [
+    "na pewno",
+    "na-pewno",
+    "napewno",
+    "na pefno"
+   ],
+   "correct": 0,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Statki i Transport Wodny",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się jednostka miary pojemności statku kontenerowego, oznaczająca liczbę kontenerów 20-stopowych?",
+   "answers": [
+    "TEU",
+    "GT",
+    "Lashing",
+    "DWT"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
