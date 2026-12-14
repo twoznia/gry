@@ -113,7 +113,7 @@ Zawody;Praca;średnie;Kto naprawia zepsute samochody w warsztacie?;Mechanik;Kraw
 Zawody;Praca;średnie;Kto lata w kosmos, żeby badać gwiazdy?;Astronauta;Marynarz;Górnik;2026-12-02
 Sport;Zabawa;łatwe;W co gramy, używając rakiety i małej piłeczki nad siatką?;Tenis;Hokej;Bieganie;2026-12-02
 Sport;Zabawa;średnie;Na czym jeździmy, odpychając się jedną nogą od ziemi, trzymając ręce na kierownicy?;Na hulajnodze;Na nartach;Na sankach;2026-12-02
-Przyroda;Zwierzęta;łatwe;Który ptak jako pierwszy przylatuje do nas na wiosnę i ma czerwony brzuszek?;Giez (lub Rudzik);Wrona;Kaczka;2026-12-02
+Przyroda;Zwierzęta;łatwe;Który mały ptak ma pomarańczowoczerwony brzuszek i często zostaje u nas na zimę?;Rudzik;Wrona;Kaczka;2026-12-02
 Przyroda;Zwierzęta;średnie;Jak nazywa się największy kot na świecie, który ma futro w paski?;Tygrys;Lew;Kot domowy;2026-12-02
 Przyroda;Zwierzęta;łatwe;Które zwierzę potrafi latać, choć nie jest ptakiem i śpi głową w dół?;Nietoperz;Wróbel;Wiewiórka;2026-12-02
 Przyroda;Zwierzęta;średnie;Jak nazywa się domek, w którym mieszkają pszczoły?;Ul;Nora;Gniazdo;2026-12-02
@@ -1064,3 +1064,23 @@ Sport;Zabawa;średnie;W jakiej zabawie osoba z zawiązanymi oczami próbuje zła
 Język Angielski;Przetłumacz na polski;łatwe;Co oznacza słowo "CLOUD"?;Chmura;Deszcz;Słońce;2026-12-13
 Język Angielski;Przetłumacz na angielski;średnie;Jak po angielsku jest "SZAFA"?;Wardrobe;Window;Kitchen;2026-12-13
 Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "LIGHTHOUSE"?;Latarnia morska;Lampa uliczna;Żarówka;2026-12-13
+Przyroda;Las;łatwe;Jak nazywa się podziemny domek lisa?;Nora;Dziupla;Gniazdo;2026-12-14
+Przyroda;Zwierzęta;średnie;Jak nazywa się młode kozy?;Koźlę;Cielę;Prosię;2026-12-14
+Bajki i Legendy;Jeźdźcy Smoków;łatwe;Ile nóg ma smok Szczerbatek?;Cztery;Dwie;Sześć;2026-12-14
+Bajki i Legendy;Strażnicy Przyrody;średnie;Do jakiego pojemnika wyrzucamy stare gazety i kartony?;Do niebieskiego;Do żółtego;Do zielonego;2026-12-14
+Bajki i Legendy;Vaiana;trudne;W jakie zwierzę zamienia się duch babci Tali, który płynie obok łodzi Vaiany?;W płaszczkę;W żółwia;W delfina;2026-12-14
+Polska i Świat;Pieniądze;łatwe;Ile groszy ma jeden złoty?;100;10;1000;2026-12-14
+Polska i Świat;Symbole;średnie;Jak nazywa się smok z legendy, który mieszkał w jamie pod Wawelem?;Smok Wawelski;Szczerbatek;Smok Obibok;2026-12-14
+Codzienne Odkrycia;Ciało;łatwe;Ile palców masz razem u obu rąk?;Dziesięć;Osiem;Dwanaście;2026-12-14
+Codzienne Odkrycia;Czas;średnie;Ile sekund ma jedna minuta?;60;100;30;2026-12-14
+Kulinaria;Jedzenie;łatwe;Które zwierzę znosi jajka, które jemy na śniadanie?;Kura;Krowa;Świnka;2026-12-14
+Kulinaria;Smaki;średnie;Jaki smak ma syrop klonowy?;Słodki;Słony;Gorzki;2026-12-14
+Bezpieczeństwo;Numery;łatwe;Ile cyfr ma numer alarmowy 112?;Trzy;Dwie;Cztery;2026-12-14
+Bezpieczeństwo;Ruch drogowy;średnie;Co oznacza okrągły niebieski znak z białym rowerem?;Drogę dla rowerów;Zakaz jazdy rowerem;Sklep z rowerami;2026-12-14
+Zawody;Praca;łatwe;Kto w cyrku rozśmiesza dzieci, nosząc czerwony nos?;Klaun;Kelner;Listonosz;2026-12-14
+Zawody;Praca;średnie;Kto odkopuje z ziemi bardzo stare przedmioty, żeby poznać dawne czasy?;Archeolog;Geolog;Ogrodnik;2026-12-14
+Sport;Zabawa;łatwe;Na czym bujamy się na placu zabaw?;Na huśtawce;Na zjeżdżalni;Na drabince;2026-12-14
+Sport;Gry;średnie;Która figura w szachach jest najważniejsza i trzeba ją chronić przed matem?;Król;Hetman;Wieża;2026-12-14
+Język Angielski;Przetłumacz na angielski;łatwe;Jak po angielsku jest "ZUPA"?;Soup;Soap;Sun;2026-12-14
+Język Angielski;Przetłumacz na polski;średnie;Co oznacza słowo "BOTTLE"?;Butelka;Kubek;Talerz;2026-12-14
+Język Angielski;Przetłumacz na polski;trudne;Co oznacza słowo "PENCIL CASE"?;Piórnik;Ołówek;Temperówka;2026-12-14
