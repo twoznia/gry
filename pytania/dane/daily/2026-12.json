@@ -2118,5 +2118,217 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-15": [
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Rekordy Świata",
+   "level": "trudne",
+   "question": "Jakie jest najmniejsze państwo świata pod względem powierzchni?",
+   "answers": [
+    "San Marino",
+    "Liechtenstein",
+    "Monako",
+    "Watykan"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "trudne",
+   "question": "Które miasto jest stolicą Albanii?",
+   "answers": [
+    "Vlorë",
+    "Durrës",
+    "Tirana",
+    "Szkodra"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Wynalazki, które zmieniły świat",
+   "level": "średnie",
+   "question": "Kto skonstruował termometr rtęciowy?",
+   "answers": [
+    "Galileusz",
+    "Isaac Newton",
+    "Daniel Fahrenheit",
+    "Anders Celsjusz"
+   ],
+   "correct": 2,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Wierzenia i Zabobony",
+   "level": "łatwe",
+   "question": "Jaki kolor sierści ma kot, który przebiegając komuś drogę, zwiastuje według najpopularniejszego, globalnego przesądu nagłego pecha?",
+   "answers": [
+    "Rudy",
+    "Szary",
+    "Biały",
+    "Czarny"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Astronomia i Kartografia",
+   "level": "łatwe",
+   "question": "Jak nazywa się czas mierzony na podstawie południka 15°E w Polsce?",
+   "answers": [
+    "Czas uniwersalny (UTC)",
+    "Czas letni",
+    "Czas środkowoeuropejski",
+    "Czas wschodnioeuropejski"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Programy Rozrywkowe (Show)",
+   "level": "trudne",
+   "question": "Kto prowadził w TVP teleturniej „Va banque”?",
+   "answers": [
+    "Tadeusz Sznuk",
+    "Zygmunt Chajzer",
+    "Wojciech Pijanowski",
+    "Kazimierz Kaczor"
+   ],
+   "correct": 3,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Oświecenie i Rewolucje",
+   "level": "łatwe",
+   "question": "Kto był ostatnim królem Polski?",
+   "answers": [
+    "Stanisław Leszczyński",
+    "August III Sas",
+    "Stanisław August Poniatowski",
+    "August II Mocny"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Tablica Mendelejewa",
+   "level": "bardzo trudne",
+   "question": "Który pierwiastek ma najwyższą elektroujemność?",
+   "answers": [
+    "Azot",
+    "Chlor",
+    "Tlen",
+    "Fluor"
+   ],
+   "correct": 3,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Biochemia i Genetyka",
+   "level": "trudne",
+   "question": "Jak nazywa się proces przepisywania informacji z DNA na RNA?",
+   "answers": [
+    "Translacja",
+    "Mutacja",
+    "Transkrypcja",
+    "Replikacja"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Złote Myśli z Ekranu",
+   "level": "bardzo trudne",
+   "question": "Z jakiego filmu pochodzi cytat \"Ryba psuje się od głowy, panie psorze\"?",
+   "answers": [
+    "Miś",
+    "Rejs",
+    "Alternatywy 4",
+    "Vabank"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Jednostki Miar i Wag",
+   "level": "łatwe",
+   "question": "Jaka jest podstawowa jednostka długości w układzie SI?",
+   "answers": [
+    "Centymetr",
+    "Cal",
+    "Metr",
+    "Kilometr"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Władza w Polsce",
+   "level": "bardzo trudne",
+   "question": "Ilu członków liczy Krajowa Rada Sądownictwa?",
+   "answers": [
+    "30",
+    "21",
+    "25",
+    "15"
+   ],
+   "correct": 2,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Geologia i Zjawiska Naturalne",
+   "level": "trudne",
+   "question": "Która warstwa atmosfery chroni nas przed szkodliwym promieniowaniem UV?",
+   "answers": [
+    "Troposfera",
+    "Ozonosfera",
+    "Egzosfera",
+    "Jonosfera"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Ekologia w Motoryzacji",
+   "level": "łatwe",
+   "question": "Jaki kolor tła mają w Polsce tablice rejestracyjne samochodów elektrycznych?",
+   "answers": [
+    "Zielony",
+    "Niebieski",
+    "Żółty",
+    "Czerwony"
+   ],
+   "correct": 0,
+   "added": "2026-12-03"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Teledyski i MTV",
+   "level": "średnie",
+   "question": "Który zespół w teledysku do „Here It Goes Again” tańczy na ruchomych bieżniach?",
+   "answers": [
+    "OK Go",
+    "Coldplay",
+    "Maroon 5",
+    "The Killers"
+   ],
+   "correct": 0,
+   "added": "2026-12-14"
+  }
  ]
 }
