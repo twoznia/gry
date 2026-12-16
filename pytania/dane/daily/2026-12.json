@@ -2330,5 +2330,217 @@
    "correct": 0,
    "added": "2026-12-14"
   }
+ ],
+ "2026-12-16": [
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Mykologia - Grzyby",
+   "level": "łatwe",
+   "question": "Do jakiej grupy organizmów należą drożdże używane do pieczenia chleba?",
+   "answers": [
+    "Do grzybów",
+    "Do glonów",
+    "Do roślin",
+    "Do bakterii"
+   ],
+   "correct": 0,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wyspy i Archipelagi",
+   "level": "trudne",
+   "question": "Do którego państwa należy Gotlandia, największa wyspa Morza Bałtyckiego?",
+   "answers": [
+    "Finlandia",
+    "Estonia",
+    "Szwecja",
+    "Dania"
+   ],
+   "correct": 2,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Instytucje Państwowe",
+   "level": "bardzo trudne",
+   "question": "Ilu członków liczy Krajowa Rada Radiofonii i Telewizji?",
+   "answers": [
+    "5",
+    "7",
+    "9",
+    "3"
+   ],
+   "correct": 0,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Mitologia Grecka i Rzymska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się stuoki olbrzym, któremu Hera kazała pilnować Io?",
+   "answers": [
+    "Tyfon",
+    "Polifem",
+    "Argos",
+    "Kakus"
+   ],
+   "correct": 2,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Mykologia - Grzyby",
+   "level": "łatwe",
+   "question": "Jak nazywa się dziedzina biologii zajmująca się badaniem grzybów?",
+   "answers": [
+    "Botanika",
+    "Mykologia",
+    "Fitopatologia",
+    "Bakteriologia"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "II Wojna Światowa",
+   "level": "łatwe",
+   "question": "W którym roku wybuchła II wojna światowa?",
+   "answers": [
+    "1945",
+    "1914",
+    "1939",
+    "1938"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Mięsa i Wędliny",
+   "level": "łatwe",
+   "question": "Jak nazywa się popularna polska wędzona kiełbasa, ceniona też za granicą?",
+   "answers": [
+    "Kiełbasa krakowska",
+    "Chorizo",
+    "Salami",
+    "Mortadela"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "I Wojna Światowa i Nowoczesność",
+   "level": "trudne",
+   "question": "Jak nazywał się traktat pokojowy kończący wojnę z Niemcami, podpisany w 1919 roku?",
+   "answers": [
+    "Traktat w Locarno",
+    "Pokój brzeski",
+    "Traktat wersalski",
+    "Traktat w Trianon"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Urbanizacja i Osadnictwo",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się prawidłowość mówiąca, że wielkość miasta jest odwrotnie proporcjonalna do jego rangi w hierarchii miast danego kraju?",
+   "answers": [
+    "Model Von Thünena",
+    "Krzywa Lorenza",
+    "Teoria ośrodków centralnych",
+    "Reguła rangi i wielkości"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Chrześcijaństwo",
+   "level": "trudne",
+   "question": "Jak nazywa się okres 40 dni pokuty i przygotowania przed Wielkanocą w kalendarzu liturgicznym?",
+   "answers": [
+    "Oktawa Wielkanocy",
+    "Triduum Paschalne",
+    "Wielki Post",
+    "Adwent"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Słynne Cytaty",
+   "level": "bardzo trudne",
+   "question": "Kto jest autorem zdania \"Człowiek jest miarą wszechrzeczy\"?",
+   "answers": [
+    "Sokrates",
+    "Protagoras",
+    "Platon",
+    "Heraklit"
+   ],
+   "correct": 1,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Słynne Memy i Internet",
+   "level": "trudne",
+   "question": "Jak brzmiło prawdziwe imię i nazwisko autora oryginalnego rysunku 'Trollface', który stał się jednym z pierwszych wirusowych memów internetowych?",
+   "answers": [
+    "Christopher Poole",
+    "Carlos Ramirez (pseud. Whynne)",
+    "Matt Furie",
+    "Ben Lashes"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Kryminały i Thrillery",
+   "level": "trudne",
+   "question": "Jak nazywa się szwedzki detektyw, bohater serii powieści Henninga Mankella?",
+   "answers": [
+    "Hercule Poirot",
+    "Sherlock Holmes",
+    "Kurt Wallander",
+    "Harry Hole"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Gwiezdne Wojny",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się ojczysta planeta Chewbakki?",
+   "answers": [
+    "Naboo",
+    "Dagobah",
+    "Endor",
+    "Kashyyyk"
+   ],
+   "correct": 3,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Kontynenty i Regiony Świata",
+   "level": "łatwe",
+   "question": "Jak nazywa się największy las deszczowy świata?",
+   "answers": [
+    "Tajga",
+    "Amazonia",
+    "Namib",
+    "Selva"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
  ]
 }

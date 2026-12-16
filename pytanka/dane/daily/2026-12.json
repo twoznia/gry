@@ -1318,5 +1318,137 @@
    "correct": 1,
    "added": "2026-12-14"
   }
+ ],
+ "2026-12-16": [
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "średnie",
+   "question": "W jakiej grze trzeba ustawić trzy swoje znaki w rzędzie na planszy 3 na 3?",
+   "answers": [
+    "W chińczyka",
+    "W warcaby",
+    "W kółko i krzyżyk"
+   ],
+   "correct": 2,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Higiena",
+   "level": "łatwe",
+   "question": "Co robimy, gdy chcemy mieć czyste i pachnące włosy?",
+   "answers": [
+    "Myjemy je szamponem",
+    "Czeszemy palcem",
+    "Posypujemy piaskiem"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza słowo \"SHOE\"?",
+   "answers": [
+    "Skarpeta",
+    "But",
+    "Czapka"
+   ],
+   "correct": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Jak nazywa się włoski placek z serem i sosem pomidorowym?",
+   "answers": [
+    "Naleśnik",
+    "Pizza",
+    "Pieróg"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Geografia",
+   "level": "średnie",
+   "question": "Na jakim kontynencie leży Egipt?",
+   "answers": [
+    "W Afryce",
+    "W Europie",
+    "W Azji"
+   ],
+   "correct": 0,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto pisze artykuły do gazet i zadaje pytania w wywiadach?",
+   "answers": [
+    "Listonosz",
+    "Dziennikarz",
+    "Drukarz"
+   ],
+   "correct": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Superbohaterowie",
+   "level": "średnie",
+   "question": "Jak nazywa się bohater, który lata w żelaznej, czerwono-złotej zbroi?",
+   "answers": [
+    "Batman",
+    "Tarzan",
+    "Iron Man"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Numery",
+   "level": "średnie",
+   "question": "Jaki numer ma pogotowie gazowe?",
+   "answers": [
+    "992",
+    "997",
+    "998"
+   ],
+   "correct": 0,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"KRÓL\"?",
+   "answers": [
+    "Queen",
+    "King",
+    "Prince"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Oktonauci",
+   "level": "trudne",
+   "question": "Jakiego koloru jest futro Kwaziego z Oktonautów?",
+   "answers": [
+    "Pomarańczowe w paski",
+    "Czarne",
+    "Białe w kropki"
+   ],
+   "correct": 0,
+   "added": "2026-12-15"
+  }
  ]
 }
