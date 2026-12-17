@@ -1450,5 +1450,137 @@
    "correct": 0,
    "added": "2026-12-15"
   }
+ ],
+ "2026-12-17": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"ANCHOR\"?",
+   "answers": [
+    "Żagiel",
+    "Kotwica",
+    "Ster"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "łatwe",
+   "question": "Czym chodzimy?",
+   "answers": [
+    "Nogami",
+    "Uszami",
+    "Rękami"
+   ],
+   "correct": 0,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego w Polsce najczęściej robi się cukier?",
+   "answers": [
+    "Z buraków cukrowych",
+    "Z marchewki",
+    "Z ziemniaków"
+   ],
+   "correct": 0,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "średnie",
+   "question": "Jak nazywa się największy lądowy ssak, który ma trąbę?",
+   "answers": [
+    "Żyrafa",
+    "Słoń",
+    "Wieloryb"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Jak nazywa się pierwszy miesiąc roku?",
+   "answers": [
+    "Luty",
+    "Styczeń",
+    "Grudzień"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Świat Peppy",
+   "level": "łatwe",
+   "question": "Jakim zwierzątkiem jest Pedro, kolega Peppy?",
+   "answers": [
+    "Kotkiem",
+    "Kucykiem",
+    "Pieskiem"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Geografia",
+   "level": "łatwe",
+   "question": "Jak nazywa się największe polskie morze?",
+   "answers": [
+    "Tatry",
+    "Bałtyk",
+    "Wisła"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"WĄŻ\"?",
+   "answers": [
+    "Lizard",
+    "Snake",
+    "Turtle"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto ścina drzewa w lesie?",
+   "answers": [
+    "Piekarz",
+    "Drwal",
+    "Rybak"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "średnie",
+   "question": "Które zwierzę jest ich opiekunem i przewodnikiem?",
+   "answers": [
+    "Wielki Duch (Niedźwiedź)",
+    "Orzeł",
+    "Wilk"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
