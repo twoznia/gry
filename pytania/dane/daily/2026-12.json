@@ -2542,5 +2542,217 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-17": [
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Muzea i Galerie Sztuki",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się prywatne muzeum sztuki nowoczesnej w Wenecji, założone przez amerykańską kolekcjonerkę Peggy Guggenheim?",
+   "answers": [
+    "Ca' Rezzonico",
+    "Palazzo Grassi",
+    "Galleria dell'Accademia",
+    "Kolekcja Peggy Guggenheim"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Góry i Szczyty",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się najwyższy szczyt Ameryki Południowej, leżący w Andach?",
+   "answers": [
+    "Chimborazo",
+    "Huascarán",
+    "Illimani",
+    "Aconcagua"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Sporty Motorowe",
+   "level": "średnie",
+   "question": "W jakim kraju rozgrywany jest 24-godzinny wyścig Le Mans?",
+   "answers": [
+    "Francja",
+    "Belgia",
+    "Niemcy",
+    "Włochy"
+   ],
+   "correct": 0,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Polscy Malarze",
+   "level": "bardzo trudne",
+   "question": "Kto jest autorem obrazu „Dziwny ogród”?",
+   "answers": [
+    "Wojciech Weiss",
+    "Jacek Malczewski",
+    "Józef Mehoffer",
+    "Stanisław Wyspiański"
+   ],
+   "correct": 2,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Informatyka i AI",
+   "level": "średnie",
+   "question": "Która firma stworzyła ChatGPT?",
+   "answers": [
+    "Google",
+    "Meta",
+    "OpenAI",
+    "Microsoft"
+   ],
+   "correct": 2,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Władca Pierścieni",
+   "level": "trudne",
+   "question": "Jak nazywa się elfickie królestwo w 'Władcy Pierścieni', rządzone przez Celeborna i Galadriellę, przez które przechodzi Drużyna Pierścienia?",
+   "answers": [
+    "Lothlórien",
+    "Mirkwood",
+    "Rivendell",
+    "Lindon"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zimna Wojna",
+   "level": "bardzo trudne",
+   "question": "Kto był twórcą polityki \"pierestrojki\" i \"głasnosti\" w Związku Radzieckim?",
+   "answers": [
+    "Borys Jelcyn",
+    "Jurij Andropow",
+    "Konstantin Czernienko",
+    "Michał Gorbaczow"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Święta w Innych Kulturach",
+   "level": "trudne",
+   "question": "Jak nazywa się chiński Nowy Rok, obchodzony według kalendarza księżycowego, na przełomie stycznia i lutego?",
+   "answers": [
+    "Święto Latarni",
+    "Chiński Nowy Rok",
+    "Święto Smoczych Łodzi",
+    "Święto Środka Jesieni"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Mięsa i Wędliny",
+   "level": "trudne",
+   "question": "Z jakiego mięsa, po długotrwałym soleniu, przyprawianiu i suszeniu na suchym wietrze, Włosi produkują chudą i wytrawną wędlinę bresaola?",
+   "answers": [
+    "Z dziczyzny",
+    "Z koniny",
+    "Z wołowiny",
+    "Z wieprzowiny"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "I Wojna Światowa i Nowoczesność",
+   "level": "łatwe",
+   "question": "W którym roku zakończyła się I wojna światowa?",
+   "answers": [
+    "1914",
+    "1918",
+    "1919",
+    "1917"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Konkurs Eurowizji",
+   "level": "łatwe",
+   "question": "Który kraj wygrał Eurowizję w 2022 roku piosenką „Stefania”?",
+   "answers": [
+    "Ukraina",
+    "Hiszpania",
+    "Szwecja",
+    "Wielka Brytania"
+   ],
+   "correct": 0,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Media Społecznościowe",
+   "level": "trudne",
+   "question": "W którym roku opublikowano zupełnie pierwszy film (o tytule \"Me at the zoo\") w serwisie YouTube?",
+   "answers": [
+    "W 2001 roku",
+    "W 2005 roku",
+    "W 2007 roku",
+    "W 2003 roku"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Jazz i Blues",
+   "level": "średnie",
+   "question": "Na jakim instrumencie grał John Coltrane?",
+   "answers": [
+    "Fortepian",
+    "Trąbka",
+    "Kontrabas",
+    "Saksofon"
+   ],
+   "correct": 3,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Świat Finansów",
+   "level": "łatwe",
+   "question": "Jak nazywa się dokument potwierdzający posiadanie części udziałów w spółce akcyjnej?",
+   "answers": [
+    "Weksel",
+    "Akcja",
+    "Obligacja",
+    "Czek"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Polska Dawniej",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się staropolska potrawa z krwi, kaszy i podrobów wypełniana w jelito, poprzedniczka współczesnej kaszanki?",
+   "answers": [
+    "Kiszka",
+    "Wątrobianka",
+    "Salceson",
+    "Pipek"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
