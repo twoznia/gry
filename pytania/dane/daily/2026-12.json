@@ -2754,5 +2754,217 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-18": [
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Bogowie Starożytnego Egiptu i Mezopotamii",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się egipska bogini nieba, przedstawiana jako kobieta wygięta łukiem nad ziemią?",
+   "answers": [
+    "Neftyda",
+    "Hathor",
+    "Izyda",
+    "Nut"
+   ],
+   "correct": 3,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Koszykówka i NBA",
+   "level": "łatwe",
+   "question": "Z jakiego kraju pochodzi koszykarz Dirk Nowitzki?",
+   "answers": [
+    "Ze Szwecji",
+    "Z Holandii",
+    "Z Niemiec",
+    "Z Austrii"
+   ],
+   "correct": 2,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Zbrodnia i Kara",
+   "level": "łatwe",
+   "question": "Kto wyjeżdża za Raskolnikowem na Syberię?",
+   "answers": [
+    "Pulcheria Aleksandrowna",
+    "Dunia",
+    "Razumichin",
+    "Sonia Marmieładowa"
+   ],
+   "correct": 3,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Nagrody i Gale",
+   "level": "trudne",
+   "question": "Jak nazywa się główna nagroda festiwalu filmowego w San Sebastián?",
+   "answers": [
+    "Złota Muszla",
+    "Złoty Lew",
+    "Złoty Niedźwiedź",
+    "Kryształowy Globus"
+   ],
+   "correct": 0,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Kultowe Seriale TV",
+   "level": "trudne",
+   "question": "Jak nazywa się kontynent, na którym toczy się większość akcji serialu „Gra o tron”?",
+   "answers": [
+    "Essos",
+    "Śródziemie",
+    "Narnia",
+    "Westeros"
+   ],
+   "correct": 3,
+   "added": "2026-12-13"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska Ludowa (PRL)",
+   "level": "bardzo trudne",
+   "question": "W którym roku w PRL wprowadzono kartki na cukier?",
+   "answers": [
+    "1968",
+    "1976",
+    "1981",
+    "1970"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Starożytność i Biblia",
+   "level": "trudne",
+   "question": "Kto w Biblii jest uznawany za wzór cierpliwości?",
+   "answers": [
+    "Abraham",
+    "Mojżesz",
+    "Hiob",
+    "Dawid"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Zjawiska Atmosferyczne",
+   "level": "trudne",
+   "question": "Jak w meteorologii nazywa się linia na mapie łącząca punkty o jednakowym ciśnieniu atmosferycznym?",
+   "answers": [
+    "Izobara",
+    "Izoterma",
+    "Izobata",
+    "Izochieta"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Języki Programowania",
+   "level": "łatwe",
+   "question": "Jaki przyjazny język programowania uczy się najczęściej na początku, a jego nazwa kojarzy się z wielkim wężem?",
+   "answers": [
+    "C++",
+    "Python",
+    "Java",
+    "Ruby"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Wiek XIX",
+   "level": "łatwe",
+   "question": "W którym roku wybuchło w Polsce powstanie styczniowe?",
+   "answers": [
+    "1830",
+    "1863",
+    "1848",
+    "1794"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Geologia i Zjawiska Naturalne",
+   "level": "bardzo trudne",
+   "question": "Który typ skał powstaje w wyniku krystalizacji magmy pod powierzchnią ziemi?",
+   "answers": [
+    "Skały osadowe",
+    "Skały magmowe głębinowe",
+    "Skały metamorficzne",
+    "Skały wylewne"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Teksty Piosenek",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się technika pisania tekstów piosenek polegająca na dopasowywaniu słów do już istniejącej melodii?",
+   "answers": [
+    "Metryka wierszowa",
+    "Rymowanie sylabiczne",
+    "Prozodia",
+    "Podkładanie tekstu"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Litosfera i Procesy Rzeźbotwórcze",
+   "level": "średnie",
+   "question": "Jak nazywa się głębinowa skała magmowa zbudowana z kwarcu, skaleni i mik?",
+   "answers": [
+    "Marmur",
+    "Bazalt",
+    "Granit",
+    "Wapień"
+   ],
+   "correct": 2,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Słynne Cytaty",
+   "level": "trudne",
+   "question": "Z którego dramatu Szekspira pochodzi słynny monolog zaczynający się od słów: \"Być albo nie być, oto jest pytanie\"?",
+   "answers": [
+    "Hamlet",
+    "Król Lear",
+    "Makbet",
+    "Otello"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Marki Samochodów",
+   "level": "łatwe",
+   "question": "Jakie zwierzę znajduje się w logo marki Ferrari?",
+   "answers": [
+    "Koń",
+    "Byk",
+    "Lew",
+    "Jaguar"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
