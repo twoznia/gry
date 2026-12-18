@@ -1582,5 +1582,137 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-18": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"ŚLIMAK\"?",
+   "answers": [
+    "Snail",
+    "Spider",
+    "Frog"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Geografia",
+   "level": "średnie",
+   "question": "Na jakim kontynencie żyją dzikie kangury?",
+   "answers": [
+    "W Australii",
+    "W Afryce",
+    "W Europie"
+   ],
+   "correct": 0,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się makaron?",
+   "answers": [
+    "Z mąki i wody",
+    "Z owoców",
+    "Z cukru"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Klasyka",
+   "level": "trudne",
+   "question": "Co zjadła Królewna Śnieżka, zanim zapadła w głęboki sen?",
+   "answers": [
+    "Ciasteczko",
+    "Gruszkę",
+    "Zatrute jabłko"
+   ],
+   "correct": 2,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak jest \"DZIESIĘĆ\" po angielsku?",
+   "answers": [
+    "Ten",
+    "Seven",
+    "Nine"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "łatwe",
+   "question": "Z której rośliny powstaje biały, puszysty dmuchawiec?",
+   "answers": [
+    "Z róży",
+    "Z mniszka lekarskiego",
+    "Z tulipana"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "łatwe",
+   "question": "Jak nazywa się dziecko krowy?",
+   "answers": [
+    "Kurczątko",
+    "Źrebię",
+    "Cielę"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Superbohaterowie",
+   "level": "średnie",
+   "question": "Który superbohater potrafi latać i ma na piersi wielką literę S?",
+   "answers": [
+    "Batman",
+    "Spiderman",
+    "Superman"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma czekolada mleczna?",
+   "answers": [
+    "Słony",
+    "Słodki",
+    "Kwaśny"
+   ],
+   "correct": 1,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "łatwe",
+   "question": "Co zakładamy na głowę, gdy jedziemy na rowerze?",
+   "answers": [
+    "Czapkę z pomponem",
+    "Koronę",
+    "Kask"
+   ],
+   "correct": 2,
+   "added": "2026-12-17"
+  }
  ]
 }
