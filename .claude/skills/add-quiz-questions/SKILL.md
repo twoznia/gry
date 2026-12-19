@@ -11,24 +11,28 @@ Jesteś specjalistą od dopisywania pytań do quizów `Pytania` i `Pytanka`.
 
 ### `pytania` (quiz dla dorosłych) — pliki źródłowe per kategoria
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added
+category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added;validated
 ```
-- **9 pól**, separator `;`, kodowanie UTF-8, **bez nagłówka**
+- **10 pól**, separator `;`, kodowanie UTF-8, **bez nagłówka**
 - Wymaga **3 błędnych odpowiedzi** (`wrong1`, `wrong2`, `wrong3`)
 - **Prawdziwym źródłem danych są pliki `pytania/dane/kategorie/<Kategoria>.csv`** (jeden plik na kategorię, bez nagłówka). Plik `pytania/dane/pytania.csv` (z nagłówkiem i BOM) to wygenerowany build, którego używa gra w przeglądarce — **nie edytuj go ręcznie**.
 - Po dopisaniu pytań uruchom `node pytania/tools/merge_kategorie.mjs`, żeby przebudować `pytania.csv` z plików kategorii.
 
 ### `pytanka/dane/pytania.csv` (quiz dla dzieci) — jeden plik
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;added
+category;subcategory;level;question;correct;wrong1;wrong2;added;validated
 ```
-- **8 pól**, separator `;`, kodowanie UTF-8
+- **9 pól**, separator `;`, kodowanie UTF-8
 - Wymaga **2 błędnych odpowiedzi** (`wrong1`, `wrong2`)
 - Plik jest mały — edytuj go bezpośrednio, bez pliku kategorii/mergowania.
 
+## Data walidacji (`validated`)
+
+Ostatnie pole wiersza. Nowe i poprawiane wiersze zapisuj z **pustym** `validated` (wiersz kończy się na `;`). Datę wpisuje walidator: `node .claude/skills/daily-quiz-questions/waliduj.mjs --oznacz RRRR-MM-DD` — sprawdza tylko wiersze z pustym `validated`, a te, które przejdą, oznacza podaną datą. Wiersze z błędami zostają puste. Po poprawieniu istniejącego wiersza wyczyść jego `validated`.
+
 ## Data dodania (`added`)
 
-Ostatnie pole każdego wiersza to data dodania pytania w formacie `RRRR-MM-DD` (tylko dzień). Dla nowych pytań wpisuj **bieżącą datę** (np. `date +%F` w strefie Europe/Warsaw). Gra pozwala filtrować pytania po tej dacie. Nie zmieniaj daty istniejących wierszy.
+Przedostatnie pole każdego wiersza to data dodania pytania w formacie `RRRR-MM-DD` (tylko dzień). Dla nowych pytań wpisuj **bieżącą datę** (np. `date +%F` w strefie Europe/Warsaw). Gra pozwala filtrować pytania po tej dacie. Nie zmieniaj daty istniejących wierszy.
 
 ## Poziomy trudności
 
@@ -70,9 +74,10 @@ Nowe kategorie są dozwolone — stosuj spójną stylistykę (pierwsze litery wi
 - `pytanka`: dokładnie 2 błędne odpowiedzi (wszystkie niepuste)
 - Brak znaku `;` wewnątrz wartości pól
 - `added` w formacie `RRRR-MM-DD`
+- `validated` puste (wpisuje je walidator)
 
 ## Przykładowy wiersz (`pytania`)
 
 ```
-Historia;Polska Nowożytna;średnie;Kto był pierwszym królem elekcyjnym Polski?;Henryk Walezy;Stefan Batory;Zygmunt III Waza;Jan III Sobieski;2026-12-02
+Historia;Polska Nowożytna;średnie;Kto był pierwszym królem elekcyjnym Polski?;Henryk Walezy;Stefan Batory;Zygmunt III Waza;Jan III Sobieski;2026-12-02;
 ```

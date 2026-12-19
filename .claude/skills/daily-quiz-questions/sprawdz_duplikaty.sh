@@ -3,16 +3,16 @@
 # Wejście: plik z liniami  slot|słowo1,słowo2|wiersz_csv
 #   slot      – dowolny identyfikator (np. 7a)
 #   słowa     – 1–3 charakterystyczne fragmenty (nazwa własna, termin, poprawna odpowiedź)
-#   wiersz_csv – gotowy wiersz pytania (Pytania 9 pól / Pytanka 8 pól)
+#   wiersz_csv – gotowy wiersz pytania z pustym validated na końcu (Pytania 10 pól / Pytanka 9 pól)
 # Wyjście: "slot OK" albo "slot ✗" + trafienia (=ANS: ta sama poprawna odpowiedź w tej kategorii,
 # [słowo]: wiersze tej kategorii zawierające słowo). Trafienia ocenia się ręcznie — część to szum.
 # Użycie (z katalogu głównego repo): bash .claude/skills/daily-quiz-questions/sprawdz_duplikaty.sh kandydaci.txt
 set -u
 while IFS='|' read -r slot kws row; do
   [ -z "$row" ] && continue
-  # Plik docelowy po liczbie pól (Pytanka 8, Pytania 9) — nazwy kategorii mogą się powtarzać (np. „Sport”)
+  # Plik docelowy po liczbie pól (Pytanka 9, Pytania 10 — z kolumną validated, zwykle pustą) — nazwy kategorii mogą się powtarzać (np. „Sport”)
   c=${row%%;*}; nf=$(echo "$row" | awk -F';' '{print NF}')
-  if [ "$nf" -eq 8 ]; then f=pytanka/dane/pytania.csv; else f="pytania/dane/kategorie/$c.csv"; fi
+  if [ "$nf" -eq 9 ]; then f=pytanka/dane/pytania.csv; else f="pytania/dane/kategorie/$c.csv"; fi
   a=$(echo "$row" | cut -d';' -f5)
   q=$(echo "$row" | cut -d';' -f4)
   # Identyczny tekst pytania (niezależnie od odpowiedzi) — zawsze duplikat
