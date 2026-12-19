@@ -55,9 +55,10 @@ Ready-made classes: `.screen`/`.screen.active`, `.card`, `.btn.btn-primary`, `.b
 ### Pytania (`pytania/dane/kategorie/<Kategoria>.csv`, built into `pytania/dane/pytania.csv`)
 Source of truth is one CSV per category in `pytania/dane/kategorie/` (no header). Format (semicolon separator, UTF-8):
 ```
-category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added
+category;subcategory;level;question;correct;wrong1;wrong2;wrong3;added;validated
 ```
 `added` = date the question was added, `YYYY-MM-DD` (day only). Set it to the current date for new rows; the game filters by it.
+`validated` = date the row passed `node .claude/skills/daily-quiz-questions/waliduj.mjs --oznacz YYYY-MM-DD`. New and corrected rows get it **empty** (line ends with `;`); the validator checks only rows with an empty `validated` and skips the rest.
 Levels: `łatwe` · `średnie` · `trudne` · `bardzo trudne`
 
 After editing category files, rebuild the runtime file with `node pytania/tools/merge_kategorie.mjs`. Never edit `pytania/dane/pytania.csv` directly — it's generated.
@@ -65,7 +66,7 @@ After editing category files, rebuild the runtime file with `node pytania/tools/
 Daily quiz (`pytania/daily.html`): 15 questions per day stored in `pytania/dane/daily/<YYYY-MM>.json` (`{ "YYYY-MM-DD": [{category, subcategory, level, question, answers[4], correct (index), added}] }`), list of days in `pytania/dane/daily/index.json`. Generated daily by `.github/workflows/pytania-daily-quiz.yml` via `node pytania/tools/daily_quiz.mjs [YYYY-MM-DD]` (deterministic per date, never overwrites an existing day). Don't edit past days.
 
 ### Pytanka (`pytanka/dane/pytania.csv`)
-Same format but only 2 wrong answers (`wrong1;wrong2`, no `wrong3`), plus `added` (`YYYY-MM-DD`): `category;subcategory;level;question;correct;wrong1;wrong2;added`. File has a header row.
+Same format but only 2 wrong answers (`wrong1;wrong2`, no `wrong3`), plus `added` (`YYYY-MM-DD`) and `validated` (same rules as above): `category;subcategory;level;question;correct;wrong1;wrong2;added;validated`. File has a header row.
 
 Daily quiz (`pytanka/daily.html`): 10 questions per day in `pytanka/dane/daily/<YYYY-MM>.json`, days listed in `pytanka/dane/daily/index.json`. Generated daily by the same workflow (`.github/workflows/pytania-daily-quiz.yml`) via `node pytanka/tools/daily_quiz.mjs [YYYY-MM-DD]`. Don't edit past days.
 

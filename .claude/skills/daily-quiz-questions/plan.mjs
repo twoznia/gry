@@ -51,9 +51,9 @@ console.log('# PYTANIA (kategoria;subkategoria;poziom)');
 const kt = kategorieTxt();
 const katDir = 'pytania/dane/kategorie';
 for (const f of readdirSync(katDir).filter((f) => f.endsWith('.csv')).sort()) {
-    const rows = parse(join(katDir, f), 9, false);
+    const rows = parse(join(katDir, f), 10, false);
     const cat = basename(f, '.csv');
     console.log(plan(rows.length ? rows : [], new Map([[cat, kt.get(cat) || []]]), 8).join('\n'));
 }
 console.log('# PYTANKA (kategoria;subkategoria;poziom)');
-console.log(plan(parse('pytanka/dane/pytania.csv', 8, true), new Map(), 7).join('\n'));
+console.log(plan(parse('pytanka/dane/pytania.csv', 9, true), new Map(), 7).join('\n'));
