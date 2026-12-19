@@ -2966,5 +2966,217 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-19": [
+  {
+   "category": "Muzyka",
+   "subcategory": "Światowy Pop",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się debiutancki album Madonny z 1983 roku?",
+   "answers": [
+    "Like a Virgin",
+    "Erotica",
+    "True Blue",
+    "Madonna"
+   ],
+   "correct": 3,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Ekologia w Motoryzacji",
+   "level": "łatwe",
+   "question": "Jak nazywa się samochód napędzany jednocześnie silnikiem spalinowym i elektrycznym?",
+   "answers": [
+    "Samochód wodorowy",
+    "Samochód hybrydowy",
+    "Samochód gazowy",
+    "Samochód elektryczny"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Transport Miejski",
+   "level": "łatwe",
+   "question": "Jak nazywa się miejski system wypożyczania rowerów w Warszawie?",
+   "answers": [
+    "Rowerowy Poznań",
+    "MEVO",
+    "Wavelo",
+    "Veturilo"
+   ],
+   "correct": 3,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Romantyzm",
+   "level": "trudne",
+   "question": "Jak nazywa się dramat Zygmunta Krasińskiego przedstawiający wizję rewolucji społecznej i upadku arystokracji?",
+   "answers": [
+    "Dziady",
+    "Kordian",
+    "Nie-Boska komedia",
+    "Irydion"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Atmosfera i Klimat",
+   "level": "średnie",
+   "question": "Jakim przyrządem mierzy się wilgotność powietrza?",
+   "answers": [
+    "Anemometrem",
+    "Barometrem",
+    "Termometrem",
+    "Higrometrem"
+   ],
+   "correct": 3,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Ekologia i Środowisko",
+   "level": "łatwe",
+   "question": "Jaka międzynarodowa księga zawiera oficjalny i uaktualniany spis gatunków zagrożonych wyginięciem?",
+   "answers": [
+    "Czarna Księga",
+    "Czerwona Księga",
+    "Zielona Księga",
+    "Księga Dżungli"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Stolice Świata",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się stolica Boliwii będąca siedzibą rządu, w odróżnieniu od konstytucyjnej stolicy Sucre?",
+   "answers": [
+    "Sucre",
+    "La Paz",
+    "Cochabamba",
+    "Santa Cruz"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wody Świata - Rzeki, Jeziora, Morza",
+   "level": "trudne",
+   "question": "Jak nazywa się najdłuższa rzeka Chin i całej Azji?",
+   "answers": [
+    "Mekong",
+    "Amur",
+    "Jangcy",
+    "Huang He"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Historia USA",
+   "level": "trudne",
+   "question": "Jak nazywała się słynna wyprawa lądowa z lat 1804-1806, badająca nowo zakupione terytoria zachodnie USA?",
+   "answers": [
+    "Szlak Oregoński",
+    "Wyprawa Lewisa i Clarka",
+    "Gorączka złota",
+    "Manifest Destiny"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Tajemnice Świata",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się przełęcz na Uralu, gdzie w 1959 roku w niewyjaśnionych okolicznościach zginęła grupa turystów?",
+   "answers": [
+    "Przełęcz Diatłowa",
+    "Przełęcz Dukielska",
+    "Przełęcz Kołymska",
+    "Przełęcz Chyber"
+   ],
+   "correct": 0,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Literatura Dziecięca",
+   "level": "łatwe",
+   "question": "Jak nazywał się drewniany pajacyk, któremu po kłamstwie rósł nos?",
+   "answers": [
+    "Plastuś",
+    "Pinokio",
+    "Krasnal Hałabała",
+    "Gepetto"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Biochemia i Genetyka",
+   "level": "średnie",
+   "question": "Jak nazywała się owca – pierwszy ssak sklonowany z komórki dorosłego osobnika?",
+   "answers": [
+    "Daisy",
+    "Molly",
+    "Dolly",
+    "Polly"
+   ],
+   "correct": 2,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Światowy Pop",
+   "level": "trudne",
+   "question": "Z jakiego kraju pochodzi zespół ABBA, zwycięzca Eurowizji z utworem \"Waterloo\"?",
+   "answers": [
+    "Z Finlandii",
+    "Z Norwegii",
+    "Ze Szwecji",
+    "Z Danii"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Kontynenty i Regiony Świata",
+   "level": "łatwe",
+   "question": "Jaki język jest urzędowy w Brazylii?",
+   "answers": [
+    "Hiszpański",
+    "Francuski",
+    "Angielski",
+    "Portugalski"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Epoki Literackie i Teoria",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się manifest polskiego pozytywizmu autorstwa Aleksandra Świętochowskiego?",
+   "answers": [
+    "\"My i wy\"",
+    "\"Oda do młodości\"",
+    "\"Prawda\"",
+    "\"Głosy\""
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
