@@ -1714,5 +1714,137 @@
    "correct": 2,
    "added": "2026-12-17"
   }
+ ],
+ "2026-12-19": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"CHAIR\"?",
+   "answers": [
+    "Krzesło",
+    "Kanapa",
+    "Ławka"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Superbohaterowie",
+   "level": "łatwe",
+   "question": "Która superbohaterka ma magiczne lasso prawdy?",
+   "answers": [
+    "Czarna Wdowa",
+    "Kobieta-Kot",
+    "Wonder Woman"
+   ],
+   "correct": 2,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Co pieczemy na Boże Narodzenie i ozdabiamy kolorowym lukrem?",
+   "answers": [
+    "Pączki",
+    "Sernik",
+    "Pierniczki"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "średnie",
+   "question": "Jak nazywa się samiec owcy, który ma kręcone rogi?",
+   "answers": [
+    "Kozioł",
+    "Byk",
+    "Baran"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "średnie",
+   "question": "Który zmysł pomaga nam czuć smak jedzenia, dlatego przy katarze jedzenie wydaje się bez smaku?",
+   "answers": [
+    "Węch",
+    "Wzrok",
+    "Słuch"
+   ],
+   "correct": 0,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Numery",
+   "level": "łatwe",
+   "question": "Pod jaki numer dzwonimy, żeby wezwać straż miejską?",
+   "answers": [
+    "999",
+    "998",
+    "986"
+   ],
+   "correct": 2,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto stoi przed orkiestrą i batutą pokazuje muzykom, jak grać?",
+   "answers": [
+    "Dyrygent",
+    "Spiker",
+    "Sędzia"
+   ],
+   "correct": 0,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "łatwe",
+   "question": "Kiedy na niebie widać gwiazdy i księżyc?",
+   "answers": [
+    "W dzień",
+    "W południe",
+    "W nocy"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Higiena",
+   "level": "średnie",
+   "question": "Do czego służy nić dentystyczna?",
+   "answers": [
+    "Do szycia ubrań",
+    "Do wiązania włosów",
+    "Do czyszczenia między zębami"
+   ],
+   "correct": 2,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Psi Patrol",
+   "level": "średnie",
+   "question": "Jakiej rasy jest piesek Chase z Psiego Patrolu?",
+   "answers": [
+    "Buldog",
+    "Dalmatyńczyk",
+    "Owczarek niemiecki"
+   ],
+   "correct": 2,
+   "added": "2026-12-11"
+  }
  ]
 }
