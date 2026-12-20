@@ -1846,5 +1846,137 @@
    "correct": 2,
    "added": "2026-12-11"
   }
+ ],
+ "2026-12-20": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"GWIAZDA\"?",
+   "answers": [
+    "Star",
+    "Moon",
+    "Sun"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto pilnuje owiec na pastwisku?",
+   "answers": [
+    "Górnik",
+    "Rybak",
+    "Pasterz"
+   ],
+   "correct": 2,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "średnie",
+   "question": "Czym podróżują ludzie, żeby dolecieć na Księżyc?",
+   "answers": [
+    "Balonem",
+    "Samolotem",
+    "Rakietą"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "średnie",
+   "question": "Co zakładamy na nogi, żeby jeździć po śniegu (nie są to narty ani sanki)?",
+   "answers": [
+    "Rolki",
+    "Snowboard",
+    "Łyżwy"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "łatwe",
+   "question": "Ile osób gra ze sobą w jednej partii szachów?",
+   "answers": [
+    "Dwie",
+    "Sześć",
+    "Cztery"
+   ],
+   "correct": 0,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Zjawiska",
+   "level": "łatwe",
+   "question": "Co się dzieje z wodą w czajniku, gdy mocno ją podgrzejemy?",
+   "answers": [
+    "Zamarza",
+    "Gotuje się i paruje",
+    "Zmienia kolor na zielony"
+   ],
+   "correct": 1,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Pieniądze",
+   "level": "łatwe",
+   "question": "Jak nazywa się urządzenie, z którego za pomocą karty wypłacamy pieniądze?",
+   "answers": [
+    "Lodówka",
+    "Parkomat",
+    "Bankomat"
+   ],
+   "correct": 2,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kotki Gabi",
+   "level": "trudne",
+   "question": "Z czego zrobione jest Tekturzątko z domku Gabi?",
+   "answers": [
+    "Z tektury",
+    "Z plasteliny",
+    "Z waty"
+   ],
+   "correct": 0,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kraina Lodu",
+   "level": "średnie",
+   "question": "Kto towarzyszy Annie w drodze do Północnej Góry?",
+   "answers": [
+    "Kristoff i Sven",
+    "Książę",
+    "Hans"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto buduje domy z cegieł?",
+   "answers": [
+    "Murarz",
+    "Fryzjer",
+    "Piekarz"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
