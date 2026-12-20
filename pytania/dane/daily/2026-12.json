@@ -3178,5 +3178,217 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-20": [
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Filmy Animowane",
+   "level": "łatwe",
+   "question": "W jakiej popularnej serii animowanej głównym bohaterem jest zielony ogr, mający za przyjaciela gadatliwego Osła?",
+   "answers": [
+    "Shrek",
+    "Epoka lodowcowa",
+    "Madagaskar",
+    "Potwory i spółka"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Fantasy i Sci-Fi",
+   "level": "średnie",
+   "question": "Jak ma na imię skrzat domowy, którego Harry Potter uwolnił od Malfoyów?",
+   "answers": [
+    "Mrużka",
+    "Stworek",
+    "Zgredek",
+    "Hardodziob"
+   ],
+   "correct": 2,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Sery i Nabiał",
+   "level": "trudne",
+   "question": "Z jakiego mleka, w oryginalnej, objętej prawem i tradycją recepturze, powstaje delikatny, biały włoski ser mozzarella di bufala?",
+   "answers": [
+    "Z mleka owczego",
+    "Z mleka koziego",
+    "Z mleka krowiego",
+    "Z mleka bawolic"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Giganci Technologiczni",
+   "level": "trudne",
+   "question": "Jak nazywał się współzałożyciel Apple, który obok Steve'a Jobsa skonstruował pierwsze komputery tej firmy?",
+   "answers": [
+    "Steve Wozniak",
+    "Jonathan Ive",
+    "Tim Cook",
+    "Ronald Wayne"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Średniowiecze",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się formacja ciężkiej jazdy bizantyńskiej, w której zarówno jeździec, jak i koń byli opancerzeni?",
+   "answers": [
+    "Rajtar",
+    "Kataphraktoi",
+    "Hajduk",
+    "Stradioti"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Regiony Świata - Azja i Afryka",
+   "level": "trudne",
+   "question": "Z którego jeziora wypływa Nil Biały?",
+   "answers": [
+    "Z Jeziora Wiktorii",
+    "Z Jeziora Malawi",
+    "Z Jeziora Czad",
+    "Z Jeziora Tanganika"
+   ],
+   "correct": 0,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Sprzęt Komputerowy (Hardware)",
+   "level": "łatwe",
+   "question": "Jaki drobny podzespół zwany powszechnie krzemowym i obliczeniowym 'mózgiem', odpowiada w PC za wykonywanie głównych instrukcji?",
+   "answers": [
+    "Procesor (CPU)",
+    "Dysk twardy",
+    "Pamięć RAM",
+    "Karta graficzna"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Gramatyka i Ortografia",
+   "level": "łatwe",
+   "question": "Kto, co, jaki, który, gdzie, kiedy – to zaimki...",
+   "answers": [
+    "Osobowe",
+    "Wskazujące",
+    "Dzierżawcze",
+    "Pytające"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Sery i Nabiał",
+   "level": "średnie",
+   "question": "Jak nazywa się indyjski, niedojrzewający ser często dodawany do curry?",
+   "answers": [
+    "Ricotta",
+    "Halloumi",
+    "Feta",
+    "Paneer"
+   ],
+   "correct": 3,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dramat i Teatr",
+   "level": "średnie",
+   "question": "Kto jest autorem dramatu 'Sędziowie'?",
+   "answers": [
+    "Stefan Żeromski",
+    "Stanisław Wyspiański",
+    "Juliusz Słowacki",
+    "Aleksander Fredro"
+   ],
+   "correct": 1,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Podatki i Finanse",
+   "level": "trudne",
+   "question": "Jak nazywa się podatek dochodowy płacony przez osoby fizyczne w Polsce?",
+   "answers": [
+    "CIT",
+    "PIT",
+    "Akcyza",
+    "VAT"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Festiwal w Gdyni",
+   "level": "trudne",
+   "question": "Jak nazywa się główna nagroda przyznawana na Festiwalu Polskich Filmów Fabularnych w Gdyni?",
+   "answers": [
+    "Złote Lwy",
+    "Orły",
+    "Złote Niedźwiedzie",
+    "Złote Kaczki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dramat i Teatr",
+   "level": "bardzo trudne",
+   "question": "Jaką kwotę pożyczył Kleant od lichwiarza, którym okazał się jego ojciec?",
+   "answers": [
+    "Tysiąc franków",
+    "Pięć tysięcy franków",
+    "Dziesięć tysięcy franków",
+    "Piętnaście tysięcy franków"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Współczesne Problemy Społeczne",
+   "level": "bardzo trudne",
+   "question": "Według klasyfikacji ONZ społeczeństwo uznaje się za stare demograficznie, gdy odsetek osób w wieku 65 lat i więcej przekracza...?",
+   "answers": [
+    "15%",
+    "3%",
+    "25%",
+    "7%"
+   ],
+   "correct": 3,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Konstytucja RP",
+   "level": "bardzo trudne",
+   "question": "Którego dnia weszła w życie obecna Konstytucja RP?",
+   "answers": [
+    "3 maja 1997",
+    "2 kwietnia 1997",
+    "25 maja 1997",
+    "17 października 1997"
+   ],
+   "correct": 3,
+   "added": "2026-12-19"
+  }
  ]
 }
