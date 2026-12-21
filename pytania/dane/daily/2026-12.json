@@ -3390,5 +3390,217 @@
    "correct": 3,
    "added": "2026-12-19"
   }
+ ],
+ "2026-12-21": [
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Kosmos i Eksploracja",
+   "level": "trudne",
+   "question": "Kto jako pierwszy człowiek w historii ludzkości stanął bezpiecznie na powierzchni Księżyca w 1969 roku?",
+   "answers": [
+    "John Glenn",
+    "Buzz Aldrin",
+    "Jurij Gagarin",
+    "Neil Armstrong"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Wojny i Okupacji",
+   "level": "łatwe",
+   "question": "Kto przeprowadza wywiad z Markiem Edelmanem w tej książce?",
+   "answers": [
+    "Hanna Krall",
+    "Tadeusz Mazowiecki",
+    "Zofia Nałkowska",
+    "Ryszard Kapuściński"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Pierogi i Dania Mączne",
+   "level": "łatwe",
+   "question": "Jakim nadzieniem najczęściej wypełnia się pierogi na słodko, popularne latem?",
+   "answers": [
+    "Owoce",
+    "Kapusta z grzybami",
+    "Ser żółty",
+    "Mięso"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Usługi i Transport",
+   "level": "łatwe",
+   "question": "Który kanał łączy Ocean Atlantycki z Oceanem Spokojnym?",
+   "answers": [
+    "Kanał Sueski",
+    "Kanał Panamski",
+    "Kanał La Manche",
+    "Kanał Kiloński"
+   ],
+   "correct": 1,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Polska - Regiony i Miasta",
+   "level": "bardzo trudne",
+   "question": "W którym polskim mieście znajduje się geometryczny środek Polski (współczesne wyliczenia z 2018 roku)?",
+   "answers": [
+    "Piątek",
+    "Nowa Wieś",
+    "Kutno",
+    "Łódź"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Azja i Rosja",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się kraina geograficzna w Rosji charakteryzująca się największymi na świecie bagnami (Bagna Wasiugańskie)?",
+   "answers": [
+    "Nizina Wschodnioeuropejska",
+    "Góry Czerskiego",
+    "Nizina Zachodniosyberyjska",
+    "Wyżyna Środkowosyberyjska"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Jednostki Miar i Wag",
+   "level": "trudne",
+   "question": "Ile litrów ma w przybliżeniu jedna baryłka ropy naftowej?",
+   "answers": [
+    "159",
+    "120",
+    "100",
+    "200"
+   ],
+   "correct": 0,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Współczesna Polska i Świat",
+   "level": "trudne",
+   "question": "W którym roku uchwalono obecnie obowiązującą Konstytucję RP?",
+   "answers": [
+    "1992",
+    "1989",
+    "2000",
+    "1997"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Media i Dziennikarstwo",
+   "level": "łatwe",
+   "question": "Jak nazywa się główny serwis informacyjny stacji TVN?",
+   "answers": [
+    "Wydarzenia",
+    "Fakty",
+    "Wiadomości",
+    "Panorama"
+   ],
+   "correct": 1,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Pozytywizm",
+   "level": "bardzo trudne",
+   "question": "W jakiej dzielnicy Warszawy mieszkała biedota, którą Wokulski obserwował podczas spaceru?",
+   "answers": [
+    "Na Woli",
+    "Na Powiślu",
+    "Na Pradze",
+    "Na Starym Mieście"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Prawo Karne i Sądowe",
+   "level": "trudne",
+   "question": "Jak brzmi łacińska zasada nakazująca wysłuchanie drugiej strony sporu?",
+   "answers": [
+    "Audiatur et altera pars",
+    "Dura lex sed lex",
+    "Pacta sunt servanda",
+    "Ne bis in idem"
+   ],
+   "correct": 0,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Usługi i Transport",
+   "level": "łatwe",
+   "question": "Do którego sektora gospodarki zaliczamy handel, transport, edukację i turystykę?",
+   "answers": [
+    "III sektor (usługi)",
+    "II sektor",
+    "IV sektor",
+    "I sektor"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Kultowe Auta PRL",
+   "level": "trudne",
+   "question": "Do jakiego miasta przeniesiono z Warszawy produkcję Syreny w 1972 roku?",
+   "answers": [
+    "Mielec",
+    "Lublin",
+    "Tychy",
+    "Bielsko-Biała"
+   ],
+   "correct": 3,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Współczesna Polska i Świat",
+   "level": "bardzo trudne",
+   "question": "W którym roku Polska została członkiem Rady Europy?",
+   "answers": [
+    "1991",
+    "1993",
+    "1989",
+    "1999"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Książki i Literatura Bestsellerowa",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się amerykańska szkoła magii w uniwersum Harry'ego Pottera?",
+   "answers": [
+    "Ilvermorny",
+    "Durmstrang",
+    "Castelobruxo",
+    "Beauxbatons"
+   ],
+   "correct": 0,
+   "added": "2026-12-20"
+  }
  ]
 }
