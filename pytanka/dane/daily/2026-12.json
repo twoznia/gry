@@ -1978,5 +1978,137 @@
    "correct": 0,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-21": [
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "łatwe",
+   "question": "W co gramy, kiedy musimy trafić pomarańczową piłką do kosza?",
+   "answers": [
+    "Pływanie",
+    "Koszykówka",
+    "Piłka nożna"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Morze",
+   "level": "średnie",
+   "question": "Jaka w smaku jest woda w morzu?",
+   "answers": [
+    "Słona",
+    "Słodka",
+    "Kwaśna"
+   ],
+   "correct": 0,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"LAS\"?",
+   "answers": [
+    "Field",
+    "Garden",
+    "Forest"
+   ],
+   "correct": 2,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się kaszę gryczaną?",
+   "answers": [
+    "Z ryżu",
+    "Z gryki",
+    "Z kukurydzy"
+   ],
+   "correct": 1,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Vaiana",
+   "level": "średnie",
+   "question": "Kto dawno temu ukradł serce bogini Te Fiti?",
+   "answers": [
+    "Heihei",
+    "Maui",
+    "Tamatoa"
+   ],
+   "correct": 1,
+   "added": "2026-12-19"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza angielskie słowo \"SEA\"?",
+   "answers": [
+    "Rzeka",
+    "Morze",
+    "Plaża"
+   ],
+   "correct": 1,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Bluey",
+   "level": "średnie",
+   "question": "Jak nazywa się gra, w której tata jest wielkim, ciężkim dywanem?",
+   "answers": [
+    "Ciężarówka",
+    "Dywan",
+    "Naleśnik"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Kiedy obchodzimy Dzień Dziecka?",
+   "answers": [
+    "1 czerwca",
+    "24 grudnia",
+    "1 maja"
+   ],
+   "correct": 0,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "łatwe",
+   "question": "Co jedzą konie?",
+   "answers": [
+    "Mięso",
+    "Cukierki",
+    "Siano i owies"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma ogórek kiszony?",
+   "answers": [
+    "Słodki",
+    "Kwaśny",
+    "Gorzki"
+   ],
+   "correct": 1,
+   "added": "2026-12-21"
+  }
  ]
 }
