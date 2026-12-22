@@ -3602,5 +3602,217 @@
    "correct": 0,
    "added": "2026-12-20"
   }
+ ],
+ "2026-12-22": [
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Kultowe Seriale TV",
+   "level": "łatwe",
+   "question": "Jak nazywa się firma papiernicza, w której pracują bohaterowie serialu „The Office”?",
+   "answers": [
+    "Wernham Hogg",
+    "Pied Piper",
+    "Sterling Cooper",
+    "Dunder Mifflin"
+   ],
+   "correct": 3,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Starożytność i Biblia",
+   "level": "bardzo trudne",
+   "question": "Jak brzmi greckie określenie na pychę i zuchwalstwo bohatera, które prowadzi do jego klęski?",
+   "answers": [
+    "Mimesis",
+    "Hamartia",
+    "Hybris",
+    "Katharsis"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Włoska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się makaron w kształcie małych uszek, typowy dla Apulii?",
+   "answers": [
+    "Conchiglie",
+    "Orecchiette",
+    "Farfalle",
+    "Trofie"
+   ],
+   "correct": 1,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Przepisy Drogowe",
+   "level": "średnie",
+   "question": "Jaki minimalny odstęp od poprzedzającego pojazdu obowiązuje na autostradzie w Polsce przy jeździe z prędkością 120 km/h?",
+   "answers": [
+    "20 m",
+    "30 m",
+    "120 m",
+    "60 m"
+   ],
+   "correct": 3,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Historia Kina",
+   "level": "łatwe",
+   "question": "Jaki amerykański film z 1927 roku, w którym zagrał Al Jolson, uznaje się powszechnie za pierwszy pełnometrażowy film dźwiękowy w kinie?",
+   "answers": [
+    "Obywatel Kane",
+    "Śpiewak jazzowy",
+    "Metropolis",
+    "Brzdąc"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wyspy i Archipelagi",
+   "level": "łatwe",
+   "question": "Na którym półwyspie leżą Hiszpania i Portugalia?",
+   "answers": [
+    "Bałkańskim",
+    "Apenińskim",
+    "Iberyjskim",
+    "Skandynawskim"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Komedie Stanisława Barei",
+   "level": "łatwe",
+   "question": "Z jakiego materiału zbudowano wielkiego misia w filmie Barei \"Miś\"?",
+   "answers": [
+    "Ze słomy",
+    "Z drewna",
+    "Z gipsu",
+    "Z papieru"
+   ],
+   "correct": 0,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Boks i MMA (KSW)",
+   "level": "średnie",
+   "question": "Jaki przydomek nosił bokser Dariusz Michalczewski?",
+   "answers": [
+    "Szpila",
+    "Góral",
+    "Tiger",
+    "Diablo"
+   ],
+   "correct": 2,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Streaming i VOD",
+   "level": "łatwe",
+   "question": "Która ogromna, globalna platforma VOD z wielkim, czerwonym N w logo spopularyzowała model seryjnego oglądania (binge-watching)?",
+   "answers": [
+    "Amazon Prime Video",
+    "HBO Max",
+    "Disney+",
+    "Netflix"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Nagrody i Gale",
+   "level": "trudne",
+   "question": "Jak nazywa się nagroda za osiągnięcia w dziedzinie mody, organizowana przez CFDA w USA?",
+   "answers": [
+    "CFDA Fashion Awards",
+    "Met Gala",
+    "Grammy",
+    "Emmy"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Prehistoria i Starożytny Wschód",
+   "level": "trudne",
+   "question": "Dla którego faraona zbudowano Wielką Piramidę w Gizie?",
+   "answers": [
+    "Echnatona",
+    "Cheopsa",
+    "Tutanchamona",
+    "Ramzesa II"
+   ],
+   "correct": 1,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Biblia",
+   "level": "trudne",
+   "question": "Kto według Biblii sprzedał prawo pierworództwa za miskę soczewicy?",
+   "answers": [
+    "Izmael",
+    "Kain",
+    "Jakub",
+    "Ezaw"
+   ],
+   "correct": 3,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "bardzo trudne",
+   "question": "Które miasto jest stolicą Gwinei Bissau?",
+   "answers": [
+    "Gabú",
+    "Farim",
+    "Bafatá",
+    "Bissau"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Poezja Polska",
+   "level": "trudne",
+   "question": "W którym roku ukazał się pierwszy tom 'Poezji' Adama Mickiewicza, zawierający cykl 'Ballady i romanse'?",
+   "answers": [
+    "1830",
+    "1834",
+    "1815",
+    "1822"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Budownictwo Sakralne",
+   "level": "trudne",
+   "question": "Jak nazywa się buddyjska budowla sakralna w kształcie kopuły lub wieży, zawierająca relikwie?",
+   "answers": [
+    "Pagoda",
+    "Ashram",
+    "Stupa",
+    "Wat"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
