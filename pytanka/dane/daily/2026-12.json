@@ -2110,5 +2110,137 @@
    "correct": 1,
    "added": "2026-12-21"
   }
+ ],
+ "2026-12-22": [
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma ocet?",
+   "answers": [
+    "Słodki",
+    "Słony",
+    "Kwaśny"
+   ],
+   "correct": 2,
+   "added": "2026-12-03"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Świat Peppy",
+   "level": "średnie",
+   "question": "Jak ma na imię mały słoń, kolega George'a z przedszkola?",
+   "answers": [
+    "Edmund",
+    "Danny",
+    "Pedro"
+   ],
+   "correct": 0,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "średnie",
+   "question": "Ile pionków ma na początku gry każdy gracz w chińczyku?",
+   "answers": [
+    "Dwa",
+    "Cztery",
+    "Sześć"
+   ],
+   "correct": 1,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"TOWEL\"?",
+   "answers": [
+    "Poduszka",
+    "Ręcznik",
+    "Koc"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "łatwe",
+   "question": "Ile planet krąży wokół Słońca?",
+   "answers": [
+    "Dwanaście",
+    "Pięć",
+    "Osiem"
+   ],
+   "correct": 2,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto w sądzie ogłasza wyrok?",
+   "answers": [
+    "Kelner",
+    "Pilot",
+    "Sędzia"
+   ],
+   "correct": 2,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto pisze programy komputerowe i tworzy gry na komputer?",
+   "answers": [
+    "Szewc",
+    "Programista",
+    "Kowal"
+   ],
+   "correct": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Co oznacza słowo \"KANGAROO\"?",
+   "answers": [
+    "Koala",
+    "Struś",
+    "Kangur"
+   ],
+   "correct": 2,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "łatwe",
+   "question": "Jak nazywa się chłopiec, któremu rósł nos, gdy kłamał?",
+   "answers": [
+    "Piotruś Pan",
+    "Kubuś Puchatek",
+    "Pinokio"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Zjawiska",
+   "level": "średnie",
+   "question": "Co stanie się z wodą, gdy włożymy ją na długo do zamrażarki?",
+   "answers": [
+    "Zagotuje się",
+    "Zmieni kolor",
+    "Zamieni się w lód"
+   ],
+   "correct": 2,
+   "added": "2026-12-22"
+  }
  ]
 }
