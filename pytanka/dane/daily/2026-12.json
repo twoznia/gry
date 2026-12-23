@@ -2242,5 +2242,137 @@
    "correct": 2,
    "added": "2026-12-22"
   }
+ ],
+ "2026-12-23": [
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "średnie",
+   "question": "Co świeci na niebie w nocy i zmienia swój kształt?",
+   "answers": [
+    "Księżyc",
+    "Chmura",
+    "Słońce"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Jak nazywa się zimny deser w wafelku, który jemy latem?",
+   "answers": [
+    "Zupa",
+    "Lody",
+    "Chleb"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "średnie",
+   "question": "Która część rośliny jest kolorowa i pachnie, żeby zwabić pszczoły?",
+   "answers": [
+    "Kwiat",
+    "Łodyga",
+    "Korzeń"
+   ],
+   "correct": 0,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto wozi ludzi samochodem z napisem TAXI?",
+   "answers": [
+    "Taksówkarz",
+    "Strażak",
+    "Rolnik"
+   ],
+   "correct": 0,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"KACZKA\"?",
+   "answers": [
+    "Duck",
+    "Swan",
+    "Chicken"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Vaiana",
+   "level": "trudne",
+   "question": "Jak ma na imię mama Vaiany?",
+   "answers": [
+    "Tala",
+    "Sina",
+    "Pua"
+   ],
+   "correct": 1,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z ziaren jakiej rośliny robi się kakao i czekoladę?",
+   "answers": [
+    "Z kakaowca",
+    "Z kawy",
+    "Ze słonecznika"
+   ],
+   "correct": 0,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "łatwe",
+   "question": "Co oznacza angielskie słowo \"SCHOOL\"?",
+   "answers": [
+    "Dom",
+    "Szkoła",
+    "Sklep"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "łatwe",
+   "question": "Jakiego koloru lampkę musi mieć rower z przodu, gdy jedzie po zmroku?",
+   "answers": [
+    "Czerwoną",
+    "Zieloną",
+    "Białą"
+   ],
+   "correct": 2,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "łatwe",
+   "question": "W co gramy, uderzając kijem kolorowe bile na stole z zielonym suknem?",
+   "answers": [
+    "W golfa",
+    "W bilard",
+    "W kręgle"
+   ],
+   "correct": 1,
+   "added": "2026-12-23"
+  }
  ]
 }
