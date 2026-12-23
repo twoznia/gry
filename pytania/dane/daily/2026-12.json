@@ -3814,5 +3814,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-23": [
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Wojny i Okupacji",
+   "level": "średnie",
+   "question": "Kto jest autorem powieści „Początek”, opisującej okupowaną Warszawę?",
+   "answers": [
+    "Tadeusz Konwicki",
+    "Jarosław Iwaszkiewicz",
+    "Kazimierz Brandys",
+    "Andrzej Szczypiorski"
+   ],
+   "correct": 3,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Cuda Świata",
+   "level": "łatwe",
+   "question": "Ile obiektów znajduje się na liście \"Nowych Siedmiu Cudów Świata\" ogłoszonej w 2007 roku?",
+   "answers": [
+    "7",
+    "10",
+    "5",
+    "8"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Architektura i Cuda Świata",
+   "level": "trudne",
+   "question": "Jak nazywa się wykute w skale miasto w Jordanii, będące jednym z nowych siedmiu cudów świata?",
+   "answers": [
+    "Petra",
+    "Baalbek",
+    "Palmyra",
+    "Efez"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Kryminały i Thrillery",
+   "level": "łatwe",
+   "question": "Kto jest autorem powieści \"Dziewczyna z tatuażem\" z cyklu Millennium?",
+   "answers": [
+    "Henning Mankell",
+    "Stieg Larsson",
+    "Camilla Läckberg",
+    "Jo Nesbø"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Interpretacja i Analiza Tekstu",
+   "level": "trudne",
+   "question": "Jak nazywa się sposób kreowania rzeczywistości, w którym świat przedstawiony jest zniekształcony, przypomina sen (częste u Kafki)?",
+   "answers": [
+    "Realizm",
+    "Onejryzm (Oniryzm)",
+    "Naturalizm",
+    "Klasycyzm"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska Piastowska",
+   "level": "bardzo trudne",
+   "question": "W bitwie pod Płowcami w 1331 roku Polacy walczyli przeciwko?",
+   "answers": [
+    "Czechom",
+    "Litwinom",
+    "Krzyżakom",
+    "Mongołom"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Napoje i Alkohole",
+   "level": "łatwe",
+   "question": "Jaki gaz tworzy bąbelki w wodzie gazowanej?",
+   "answers": [
+    "Azot",
+    "Dwutlenek węgla",
+    "Tlen",
+    "Wodór"
+   ],
+   "correct": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Zoologia - Ssaki",
+   "level": "bardzo trudne",
+   "question": "Który ssak z Madagaskaru wydobywa larwy z drewna wydłużonym, cienkim środkowym palcem?",
+   "answers": [
+    "Lemur katta",
+    "Wari",
+    "Palczak madagaskarski (aj-aj)",
+    "Fossa"
+   ],
+   "correct": 2,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Współczesne Problemy Społeczne",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się teoria opisująca podział świata na centrum, semiperyferie i peryferie, sformułowana przez Immanuela Wallersteina?",
+   "answers": [
+    "Teoria zależności",
+    "Teoria konwergencji",
+    "Teoria systemów-światów",
+    "Teoria modernizacji"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Teksty Piosenek",
+   "level": "trudne",
+   "question": "Z jakiego przedwojennego i niezwykle popularnego polskiego filmu pochodzi piękny, liryczny walc \"Miłość ci wszystko wybaczy\" (w wykonaniu Hanki Ordonówny)?",
+   "answers": [
+    "Szpieg w masce",
+    "Jadzia",
+    "Czy Lucyna to dziewczyna?",
+    "Pani minister tańczy"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Piłka Nożna - Ekstraklasa",
+   "level": "trudne",
+   "question": "Który klub wywalczył pierwszy w historii tytuł Mistrza Polski w piłce nożnej, sięgając po ten laur w 1921 roku?",
+   "answers": [
+    "Legia Warszawa",
+    "Cracovia",
+    "Ruch Chorzów",
+    "Wisła Kraków"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Anatomia Człowieka",
+   "level": "średnie",
+   "question": "Ile kości ma zazwyczaj organizm dorosłego człowieka?",
+   "answers": [
+    "250",
+    "300",
+    "180",
+    "206"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Streaming i VOD",
+   "level": "łatwe",
+   "question": "Na jakim fioletowym, niezwykle popularnym serwisie streamingowym gracze na żywo pokazują, jak przechodzą gry wideo?",
+   "answers": [
+    "Na Vimeo",
+    "Na CDA",
+    "Na Twitchu",
+    "Na Discordzie"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zimna Wojna",
+   "level": "łatwe",
+   "question": "Jak nazywał się pierwszy pies wysłany przez ZSRR na orbitę okołoziemską w 1957 roku?",
+   "answers": [
+    "Reks",
+    "Łajka",
+    "Burek",
+    "Szarik"
+   ],
+   "correct": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Geografia Polityczna i Konflikty",
+   "level": "trudne",
+   "question": "Które państwo, obok Watykanu, jest enklawą całkowicie otoczoną przez terytorium Włoch?",
+   "answers": [
+    "Andora",
+    "San Marino",
+    "Liechtenstein",
+    "Monako"
+   ],
+   "correct": 1,
+   "added": "2026-12-22"
+  }
  ]
 }
