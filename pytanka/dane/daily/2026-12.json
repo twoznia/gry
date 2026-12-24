@@ -2374,5 +2374,137 @@
    "correct": 1,
    "added": "2026-12-23"
   }
+ ],
+ "2026-12-24": [
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Symbole",
+   "level": "łatwe",
+   "question": "Co jemy tradycyjnie w Tłusty Czwartek?",
+   "answers": [
+    "Marchewki",
+    "Pączki",
+    "Lody"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Co oznacza angielskie słowo \"BUCKET\"?",
+   "answers": [
+    "Wiadro",
+    "Miska",
+    "Koszyk"
+   ],
+   "correct": 0,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Symbole",
+   "level": "średnie",
+   "question": "Na jakim tle jest biały orzeł w godle Polski?",
+   "answers": [
+    "Na zielonym",
+    "Na czerwonym",
+    "Na niebieskim"
+   ],
+   "correct": 1,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "średnie",
+   "question": "Którędy powinni chodzić piesi w mieście?",
+   "answers": [
+    "Chodnikiem",
+    "Drogą dla rowerów",
+    "Środkiem jezdni"
+   ],
+   "correct": 0,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "łatwe",
+   "question": "Ile najwięcej oczek jest na jednej ściance zwykłej kostki do gry?",
+   "answers": [
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 1,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"PUDELKO\"?",
+   "answers": [
+    "Cup",
+    "Box",
+    "Bag"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Jak nazywa się pora dnia, kiedy słońce jest najwyżej i jemy obiad?",
+   "answers": [
+    "Południe",
+    "Wieczór",
+    "Północ"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kotki Gabi",
+   "level": "średnie",
+   "question": "Jakim zwierzątkiem jest pluszak Pandy Pikuś?",
+   "answers": [
+    "Misiem",
+    "Królikiem",
+    "Pandą"
+   ],
+   "correct": 2,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Jaki smak ma cytryna?",
+   "answers": [
+    "Słodki",
+    "Kwaśny",
+    "Słony"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Jeźdźcy Smoków",
+   "level": "łatwe",
+   "question": "Jak ma na imię mama Czkawki?",
+   "answers": [
+    "Valka",
+    "Astrid",
+    "Szpadka"
+   ],
+   "correct": 0,
+   "added": "2026-12-24"
+  }
  ]
 }
