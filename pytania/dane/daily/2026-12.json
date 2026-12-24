@@ -4026,5 +4026,217 @@
    "correct": 1,
    "added": "2026-12-22"
   }
+ ],
+ "2026-12-24": [
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Fantasy i Sci-Fi",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się jeden z dwóch głównych języków elfickich stworzonych przez J.R.R. Tolkiena we \"Władcy Pierścieni\"?",
+   "answers": [
+    "Khuzdul",
+    "Czarna Mowa",
+    "Sindarin",
+    "Quenya"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "łatwe",
+   "question": "Jaka jest stolica Polski?",
+   "answers": [
+    "Warszawa",
+    "Kraków",
+    "Gdańsk",
+    "Wrocław"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Festiwal w Opolu i Sopocie",
+   "level": "średnie",
+   "question": "Która stacja telewizyjna tradycyjnie transmituje Krajowy Festiwal Piosenki Polskiej w Opolu?",
+   "answers": [
+    "Polsat",
+    "TVP",
+    "TVN",
+    "TV Puls"
+   ],
+   "correct": 1,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Zimna Wojna",
+   "level": "łatwe",
+   "question": "Jaki sojusz wojskowy założyły państwa zachodnie w 1949 roku?",
+   "answers": [
+    "ONZ",
+    "NATO",
+    "Liga Narodów",
+    "Układ Warszawski"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Historia USA",
+   "level": "średnie",
+   "question": "Który prezydent USA jako pierwszy zamieszkał w Białym Domu?",
+   "answers": [
+    "George Washington",
+    "John Adams",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "correct": 1,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Współczesna",
+   "level": "średnie",
+   "question": "Kto napisał powieść „Mała apokalipsa”?",
+   "answers": [
+    "Miron Białoszewski",
+    "Stanisław Lem",
+    "Sławomir Mrożek",
+    "Tadeusz Konwicki"
+   ],
+   "correct": 3,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Muzea i Galerie Sztuki",
+   "level": "średnie",
+   "question": "W jakim mieście znajduje się Muzeum Guggenheima zaprojektowane przez Franka Gehry’ego?",
+   "answers": [
+    "W Madrycie",
+    "W Walencji",
+    "W Bilbao",
+    "W Barcelonie"
+   ],
+   "correct": 2,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Festiwale Muzyczne",
+   "level": "trudne",
+   "question": "W jakim mieście odbywa się festiwal Primavera Sound?",
+   "answers": [
+    "W Walencji",
+    "W Lizbonie",
+    "W Barcelonie",
+    "W Sewilli"
+   ],
+   "correct": 2,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Pierogi i Dania Mączne",
+   "level": "trudne",
+   "question": "Jak nazywają się tradycyjne wschodnioeuropejskie pierogi z ciasta pszennego, nadziewane twarogiem i ziemniakami, będące narodowym daniem Ukrainy?",
+   "answers": [
+    "Wareniki",
+    "Pelmeni",
+    "Uszka",
+    "Manty"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Legendarne Zespoły",
+   "level": "trudne",
+   "question": "Jak nazywa się brytyjski zespół rockowy, którego liderem był David Gilmour, autor albumu \"The Dark Side of the Moon\"?",
+   "answers": [
+    "Deep Purple",
+    "Genesis",
+    "Led Zeppelin",
+    "Pink Floyd"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Współczesna",
+   "level": "trudne",
+   "question": "Kto jest autorem \"Innego świata\", relacji z pobytu w sowieckim łagrze?",
+   "answers": [
+    "Gustaw Herling-Grudziński",
+    "Aleksander Wat",
+    "Tadeusz Borowski",
+    "Zofia Nałkowska"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Przyroda i Rekordy",
+   "level": "łatwe",
+   "question": "Które państwo jest największe pod względem powierzchni w Ameryce Południowej?",
+   "answers": [
+    "Argentyna",
+    "Brazylia",
+    "Peru",
+    "Kolumbia"
+   ],
+   "correct": 1,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Filmy Animowane",
+   "level": "łatwe",
+   "question": "Jak nazywa się słynna wytwórnia filmowa, która stworzyła postać myszki Miki?",
+   "answers": [
+    "Warner Bros.",
+    "Pixar",
+    "DreamWorks",
+    "Disney"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Polscy Nobliści",
+   "level": "łatwe",
+   "question": "Która polska poetka otrzymała Nagrodę Nobla w 1996 roku?",
+   "answers": [
+    "Halina Poświatowska",
+    "Maria Konopnicka",
+    "Wisława Szymborska",
+    "Olga Tokarczuk"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Wierzenia i Zabobony",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się irracjonalny lęk przed liczbą 13, którego nazwa pochodzi z języka greckiego?",
+   "answers": [
+    "nyktofobia",
+    "arachnofobia",
+    "agorafobia",
+    "triskaidekafobia"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  }
  ]
 }
