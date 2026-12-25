@@ -4238,5 +4238,217 @@
    "correct": 3,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-25": [
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Prawo Karne i Sądowe",
+   "level": "trudne",
+   "question": "Jaki specjalny organ sądowniczy w Polsce karze najwyższych urzędników za złamanie Konstytucji?",
+   "answers": [
+    "Naczelny Sąd Administracyjny",
+    "Trybunał Konstytucyjny",
+    "Trybunał Stanu",
+    "Sąd Najwyższy"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Barok",
+   "level": "łatwe",
+   "question": "Jak ma na imię ukochana Andrzeja Kmicica?",
+   "answers": [
+    "Izabela Łęcka",
+    "Jagna Paczesiówna",
+    "Oleńka Billewiczówna",
+    "Anusia Borzobohata"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Uniwersum DC",
+   "level": "łatwe",
+   "question": "Jak nazywa się superbohater DC, miliarder Bruce Wayne, walczący z przestępczością w Gotham City?",
+   "answers": [
+    "Flash",
+    "Batman",
+    "Superman",
+    "Green Lantern"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Biologia i Ciało Człowieka",
+   "level": "trudne",
+   "question": "Która część mózgowia odpowiada głównie za koordynację ruchów i utrzymanie równowagi?",
+   "answers": [
+    "Móżdżek",
+    "Rdzeń przedłużony",
+    "Podwzgórze",
+    "Płat czołowy"
+   ],
+   "correct": 0,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Podatki i Finanse",
+   "level": "łatwe",
+   "question": "Jak nazywa się pośredni podatek nałożony w sklepie na każdy produkt i usługę w Polsce?",
+   "answers": [
+    "Podatek PIT",
+    "Podatek VAT",
+    "Podatek akcyzowy",
+    "Podatek CIT"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Mikołaj Kopernik i Kosmos",
+   "level": "bardzo trudne",
+   "question": "W którym roku urodził się Mikołaj Kopernik w Toruniu?",
+   "answers": [
+    "1473",
+    "1450",
+    "1543",
+    "1492"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Wielkie Odkrycia Geograficzne",
+   "level": "średnie",
+   "question": "Który angielski żeglarz i korsarz jako drugi w historii opłynął Ziemię (1577-1580)?",
+   "answers": [
+    "Walter Raleigh",
+    "James Cook",
+    "Henry Hudson",
+    "Francis Drake"
+   ],
+   "correct": 3,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Tenis i Iga Świątek",
+   "level": "łatwe",
+   "question": "Z którego kraju pochodzi tenisista Rafael Nadal?",
+   "answers": [
+    "Z Argentyny",
+    "Z Portugalii",
+    "Z Hiszpanii",
+    "Z Włoch"
+   ],
+   "correct": 2,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Konkurs Eurowizji",
+   "level": "trudne",
+   "question": "Kto reprezentował Polskę na Eurowizji 2016 z piosenką \"Color of Your Life\"?",
+   "answers": [
+    "Kamil Bednarek",
+    "Rafał Brzozowski",
+    "Dawid Podsiadło",
+    "Michał Szpak"
+   ],
+   "correct": 3,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Starożytna Grecja i Rzym",
+   "level": "bardzo trudne",
+   "question": "Jak nazywało się zgromadzenie obywateli w demokracji ateńskiej, podejmujące najważniejsze decyzje polityczne?",
+   "answers": [
+    "Ekklesia",
+    "Boule",
+    "Senat",
+    "Areopag"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Marki Samochodów",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się szwedzka marka samochodów znana z nacisku na bezpieczeństwo, wynalazca trzypunktowych pasów bezpieczeństwa?",
+   "answers": [
+    "Volvo",
+    "Saab",
+    "Scania",
+    "Koenigsegg"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Polscy Malarze",
+   "level": "trudne",
+   "question": "Który polski malarz żydowskiego pochodzenia jest autorem słynnego cyklu \"Żydówka z pomarańczami\"?",
+   "answers": [
+    "Aleksander Gierymski",
+    "Józef Pankiewicz",
+    "Władysław Podkowiński",
+    "Maksymilian Gierymski"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wody Świata - Rzeki, Jeziora, Morza",
+   "level": "trudne",
+   "question": "Która rzeka Afryki przecina równik dwukrotnie?",
+   "answers": [
+    "Zambezi",
+    "Kongo",
+    "Nil",
+    "Niger"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Klasyka Światowa",
+   "level": "bardzo trudne",
+   "question": "Który z braci Karamazow zostaje oskarżony o zabójstwo ojca?",
+   "answers": [
+    "Alosza",
+    "Iwan",
+    "Dymitr",
+    "Paweł"
+   ],
+   "correct": 2,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Komiksy Marvela",
+   "level": "łatwe",
+   "question": "Z jakiego królestwa pochodzi Thor w komiksach Marvela?",
+   "answers": [
+    "Z Krypton",
+    "Z Asgardu",
+    "Z Wakandy",
+    "Z Atlantydy"
+   ],
+   "correct": 1,
+   "added": "2026-12-24"
+  }
  ]
 }
