@@ -2506,5 +2506,137 @@
    "correct": 0,
    "added": "2026-12-24"
   }
+ ],
+ "2026-12-25": [
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto piecze rano świeże bułeczki i chleb?",
+   "answers": [
+    "Policjant",
+    "Malarz",
+    "Piekarz"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Co oznacza słowo \"PILLOW\"?",
+   "answers": [
+    "Kołdra",
+    "Koc",
+    "Poduszka"
+   ],
+   "correct": 2,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma lukier na pączku?",
+   "answers": [
+    "Słodki",
+    "Gorzki",
+    "Słony"
+   ],
+   "correct": 0,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Zjawiska",
+   "level": "łatwe",
+   "question": "Jaki kierunek zawsze pokazuje igła kompasu?",
+   "answers": [
+    "Północ",
+    "Zachód",
+    "Wschód"
+   ],
+   "correct": 0,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Miasta",
+   "level": "średnie",
+   "question": "W jakim mieście stoi wieża Eiffla?",
+   "answers": [
+    "W Rzymie",
+    "W Paryżu",
+    "W Londynie"
+   ],
+   "correct": 1,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "trudne",
+   "question": "Jak ma na imię mała wróżka, przyjaciółka Piotrusia Pana?",
+   "answers": [
+    "Śnieżka",
+    "Dzwoneczek",
+    "Kopciuszek"
+   ],
+   "correct": 1,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Jak nazywa się podziemny domek lisa?",
+   "answers": [
+    "Gniazdo",
+    "Nora",
+    "Dziupla"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto dowodzi statkiem i jego załogą?",
+   "answers": [
+    "Kucharz",
+    "Kapitan",
+    "Listonosz"
+   ],
+   "correct": 1,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Jeźdźcy Smoków",
+   "level": "trudne",
+   "question": "Jak nazywa się gatunek smoka Wichury?",
+   "answers": [
+    "Gronkiel",
+    "Śmiertelnik Zębacz",
+    "Nocna Furia"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Morze",
+   "level": "średnie",
+   "question": "Które zwierzę morskie ma długie kły i wąsy, a żyje w zimnej Arktyce?",
+   "answers": [
+    "Foka",
+    "Wydra",
+    "Mors"
+   ],
+   "correct": 2,
+   "added": "2026-12-25"
+  }
  ]
 }
