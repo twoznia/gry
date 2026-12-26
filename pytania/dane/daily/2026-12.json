@@ -4450,5 +4450,217 @@
    "correct": 1,
    "added": "2026-12-24"
   }
+ ],
+ "2026-12-26": [
+  {
+   "category": "Historia",
+   "subcategory": "Oświecenie i Rewolucje",
+   "level": "trudne",
+   "question": "W którym roku utworzono Księstwo Warszawskie?",
+   "answers": [
+    "1815",
+    "1804",
+    "1795",
+    "1807"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dwudziestolecie Międzywojenne",
+   "level": "średnie",
+   "question": "Kto jest autorem poematu \"Kwiaty polskie\"?",
+   "answers": [
+    "Jan Lechoń",
+    "Kazimierz Wierzyński",
+    "Julian Tuwim",
+    "Antoni Słonimski"
+   ],
+   "correct": 2,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Anatomia i Fizjologia Człowieka",
+   "level": "łatwe",
+   "question": "Jak nazywa się mięsień oddzielający klatkę piersiową od jamy brzusznej?",
+   "answers": [
+    "Przepona",
+    "Mięsień dwugłowy ramienia",
+    "Mięsień piersiowy",
+    "Mięsień czworogłowy"
+   ],
+   "correct": 0,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Demografia i Ludność",
+   "level": "trudne",
+   "question": "Jak nazywa się różnica między liczbą urodzeń a zgonów w danym okresie?",
+   "answers": [
+    "Przyrost naturalny",
+    "Saldo migracji",
+    "Przyrost rzeczywisty",
+    "Współczynnik dzietności"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Współcześni Pisarze Polscy",
+   "level": "łatwe",
+   "question": "Który współczesny polski pisarz zasłynął powieściami osadzonymi w dwudziestoleciu (np. 'Król')?",
+   "answers": [
+    "Jacek Dehnel",
+    "Marek Krajewski",
+    "Andrzej Stasiuk",
+    "Szczepan Twardoch"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Świat Finansów",
+   "level": "trudne",
+   "question": "Jak nazywa się strategia inwestycyjna polegająca na rozłożeniu kapitału na wiele różnych aktywów w celu zmniejszenia ryzyka?",
+   "answers": [
+    "spekulacja",
+    "arbitraż",
+    "hedging",
+    "dywersyfikacja"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Usługi i Transport",
+   "level": "bardzo trudne",
+   "question": "Co oznacza skrót PKB?",
+   "answers": [
+    "Prywatny Kapitał Bankowy",
+    "Przychód Krajowy Brutto",
+    "Polska Kasa Budżetowa",
+    "Produkt Krajowy Brutto"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Polska - Regiony i Miasta",
+   "level": "łatwe",
+   "question": "Jak ma na imię słynny śpiący rycerz, którego kształt przypomina znany tatrzański szczyt?",
+   "answers": [
+    "Giewont",
+    "Mnich",
+    "Gubałówka",
+    "Zawrat"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Festiwal w Opolu i Sopocie",
+   "level": "łatwe",
+   "question": "Która prestiżowa nagroda jest głównym trofeum na opolskim koncercie debiutów i premier?",
+   "answers": [
+    "Statuetka Fryderyka",
+    "Złoty Mikrofon",
+    "Karolinka",
+    "Bursztynowy Słowik"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Film i Telewizja",
+   "subcategory": "Muzyka Filmowa",
+   "level": "bardzo trudne",
+   "question": "Kto skomponował muzykę do filmu \"Rękopis znaleziony w Saragossie\" (1965)?",
+   "answers": [
+    "Krzysztof Komeda",
+    "Krzysztof Penderecki",
+    "Andrzej Markowski",
+    "Wojciech Kilar"
+   ],
+   "correct": 1,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Historia Sportu",
+   "level": "bardzo trudne",
+   "question": "W którym roku reprezentacja Polski w piłce nożnej pod wodzą Kazimierza Górskiego zdobyła złoty medal na Igrzyskach Olimpijskich w Monachium?",
+   "answers": [
+    "1968",
+    "1972",
+    "1980",
+    "1976"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Polska Muzyka Alternatywna",
+   "level": "trudne",
+   "question": "Z jakiego miasta pochodzi zespół Pidżama Porno?",
+   "answers": [
+    "Poznań",
+    "Gdańsk",
+    "Wrocław",
+    "Kraków"
+   ],
+   "correct": 0,
+   "added": "2026-12-25"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Konstytucja RP",
+   "level": "bardzo trudne",
+   "question": "Jaki był orientacyjny procent głosów \"za\" w referendum zatwierdzającym Konstytucję RP w 1997 roku?",
+   "answers": [
+    "ok. 75%",
+    "ok. 65%",
+    "ok. 53%",
+    "ok. 45%"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Parki i Rozrywka",
+   "level": "bardzo trudne",
+   "question": "W którym roku otwarto Disneyland Paris (EuroDisney)?",
+   "answers": [
+    "1992",
+    "1998",
+    "1995",
+    "1989"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Mitologie Świata",
+   "level": "łatwe",
+   "question": "Jak nazywał się trójgłowy pies strzegący wejścia do Hadesu?",
+   "answers": [
+    "Hydra",
+    "Chimera",
+    "Sfinks",
+    "Cerber"
+   ],
+   "correct": 3,
+   "added": "2026-12-25"
+  }
  ]
 }
