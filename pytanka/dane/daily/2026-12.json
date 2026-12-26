@@ -2638,5 +2638,137 @@
    "correct": 2,
    "added": "2026-12-25"
   }
+ ],
+ "2026-12-26": [
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "łatwe",
+   "question": "Co rośnie na brzegach powiek i chroni oczy przed kurzem?",
+   "answers": [
+    "Brwi",
+    "Rzęsy",
+    "Paznokcie"
+   ],
+   "correct": 1,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"JUTRO\"?",
+   "answers": [
+    "Tomorrow",
+    "Today",
+    "Yesterday"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto oprowadza turystów po mieście i opowiada im o zabytkach?",
+   "answers": [
+    "Kelner",
+    "Kominiarz",
+    "Przewodnik"
+   ],
+   "correct": 2,
+   "added": "2026-12-23"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Pieniądze",
+   "level": "średnie",
+   "question": "Który król jest na banknocie 50 złotych?",
+   "answers": [
+    "Kazimierz Wielki",
+    "Jan III Sobieski",
+    "Bolesław Chrobry"
+   ],
+   "correct": 0,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Który owoc jest czerwony i ma małe pestki na wierzchu?",
+   "answers": [
+    "Śliwka",
+    "Jagoda",
+    "Truskawka"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto wstawia szyby do okien?",
+   "answers": [
+    "Szklarz",
+    "Stolarz",
+    "Malarz"
+   ],
+   "correct": 0,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "łatwe",
+   "question": "Jak nazywa się miś, który mieszka w Stumilowym Lesie i kocha miód?",
+   "answers": [
+    "Paddington",
+    "Kubuś Puchatek",
+    "Miś Uszatek"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "średnie",
+   "question": "Ile dni ma wrzesień?",
+   "answers": [
+    "30",
+    "31",
+    "28"
+   ],
+   "correct": 0,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Klasyka",
+   "level": "łatwe",
+   "question": "Komu rósł nos, gdy kłamał?",
+   "answers": [
+    "Calineczce",
+    "Pinokiowi",
+    "Kotu w butach"
+   ],
+   "correct": 1,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "trudne",
+   "question": "Jak po angielsku jest \"BUZIA\"?",
+   "answers": [
+    "Eye",
+    "Mouth",
+    "Nose"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
  ]
 }
