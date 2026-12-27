@@ -2770,5 +2770,137 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-27": [
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Które zwierzę znosi jajka, które jemy na śniadanie?",
+   "answers": [
+    "Świnka",
+    "Krowa",
+    "Kura"
+   ],
+   "correct": 2,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "W co bawimy się, skacząc przez gumkę rozciągniętą na nogach dwóch osób?",
+   "answers": [
+    "W klasy",
+    "W gumę",
+    "W berka"
+   ],
+   "correct": 1,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "średnie",
+   "question": "Która roślina parzy skórę, gdy się jej dotknie?",
+   "answers": [
+    "Pokrzywa",
+    "Koniczyna",
+    "Stokrotka"
+   ],
+   "correct": 0,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Jak nazywa się smaczny grzyb z brązowym kapeluszem, zwany królem grzybów?",
+   "answers": [
+    "Prawdziwek",
+    "Muchomor",
+    "Pieczarka"
+   ],
+   "correct": 0,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Kosmos",
+   "level": "średnie",
+   "question": "Ile czasu trwa jedno okrążenie Ziemi wokół Słońca?",
+   "answers": [
+    "Dzień",
+    "Tydzień",
+    "Rok"
+   ],
+   "correct": 2,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"CZEKOLADA\"?",
+   "answers": [
+    "Candy",
+    "Cake",
+    "Chocolate"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Postacie",
+   "level": "trudne",
+   "question": "Jak ma na imię stolarz, który wystrugał Pinokia?",
+   "answers": [
+    "Dżeppetto",
+    "Szewczyk Dratewka",
+    "Pan Kleks"
+   ],
+   "correct": 0,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Symbole",
+   "level": "łatwe",
+   "question": "Jak nazywa się biało-czerwona ozdoba w kształcie rozetki, którą przypinamy w święta narodowe?",
+   "answers": [
+    "Kotylion",
+    "Medal",
+    "Broszka"
+   ],
+   "correct": 0,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"GRZEBIEŃ\"?",
+   "answers": [
+    "Brush",
+    "Mirror",
+    "Comb"
+   ],
+   "correct": 2,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "łatwe",
+   "question": "Czym uderza się piłkę w golfie?",
+   "answers": [
+    "Rakietą",
+    "Nogą",
+    "Kijem"
+   ],
+   "correct": 2,
+   "added": "2026-12-07"
+  }
  ]
 }
