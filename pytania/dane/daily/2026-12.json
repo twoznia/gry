@@ -4662,5 +4662,217 @@
    "correct": 3,
    "added": "2026-12-25"
   }
+ ],
+ "2026-12-27": [
+  {
+   "category": "Sport",
+   "subcategory": "Reprezentacja Polski",
+   "level": "średnie",
+   "question": "Kto był selekcjonerem reprezentacji Polski podczas mistrzostw świata 2022 w Katarze?",
+   "answers": [
+    "Paulo Sousa",
+    "Czesław Michniewicz",
+    "Fernando Santos",
+    "Jerzy Brzęczek"
+   ],
+   "correct": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Stadiony i Obiekty",
+   "level": "łatwe",
+   "question": "Jak nazywa się narodowy stadion Polski, zbudowany na Mistrzostwa Europy w Piłce Nożnej w 2012 roku, w Warszawie?",
+   "answers": [
+    "Stadion Śląski",
+    "Stadion Miejski we Wrocławiu",
+    "Stadion Narodowy",
+    "Stadion Wojska Polskiego"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Polski Rock",
+   "level": "trudne",
+   "question": "W jakim mieście powstał zespół Lady Pank w 1981 roku?",
+   "answers": [
+    "Wrocławiu",
+    "W Mogilnie",
+    "W Warszawie",
+    "W Olecku"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Architektura Sakralna",
+   "level": "trudne",
+   "question": "Jak nazywa się duże okrągłe okno z maswerkiem w fasadzie gotyckiej katedry?",
+   "answers": [
+    "Absyda",
+    "Tympanon",
+    "Rozeta",
+    "Lizena"
+   ],
+   "correct": 2,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Streaming i VOD",
+   "level": "średnie",
+   "question": "Która platforma produkuje serial \"The Boys\"?",
+   "answers": [
+    "HBO Max",
+    "Disney+",
+    "Amazon Prime Video",
+    "Netflix"
+   ],
+   "correct": 2,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Przemysł i Energetyka",
+   "level": "średnie",
+   "question": "W którym województwie znajduje się kopalnia i elektrownia Turów?",
+   "answers": [
+    "Wielkopolskim",
+    "Dolnośląskim",
+    "Śląskim",
+    "Łódzkim"
+   ],
+   "correct": 1,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Tablica Mendelejewa",
+   "level": "bardzo trudne",
+   "question": "Który pierwiastek ma symbol Nb?",
+   "answers": [
+    "Niob",
+    "Neodym",
+    "Nikiel",
+    "Nobel"
+   ],
+   "correct": 0,
+   "added": "2026-12-18"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "II Wojna Światowa",
+   "level": "bardzo trudne",
+   "question": "Jak nazywała się operacja desantu aliantów na Sycylię w 1943 roku, pierwszy krok inwazji na Włochy?",
+   "answers": [
+    "Operacja Avalanche",
+    "Operacja Shingle",
+    "Operacja Husky",
+    "Operacja Torch"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "bardzo trudne",
+   "question": "Które miasto jest stolicą Nigru?",
+   "answers": [
+    "Niamey",
+    "Zinder",
+    "Tahoua",
+    "Maradi"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Ekosystemy Wodne",
+   "level": "trudne",
+   "question": "Jak nazywa się strefa przybrzeżna jeziora lub morza, gdzie dociera światło słoneczne umożliwiające fotosyntezę roślin wodnych?",
+   "answers": [
+    "Strefa eufotyczna",
+    "Strefa bentoniczna",
+    "Strefa afotyczna",
+    "Strefa pelagialna"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Transport Miejski",
+   "level": "trudne",
+   "question": "W którym roku otwarto pierwszy odcinek warszawskiego metra?",
+   "answers": [
+    "1989",
+    "1992",
+    "2000",
+    "1995"
+   ],
+   "correct": 3,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Prehistoria i Starożytny Wschód",
+   "level": "łatwe",
+   "question": "Grobowiec którego faraona odkrył w 1922 roku Howard Carter?",
+   "answers": [
+    "Ramzesa II",
+    "Echnatona",
+    "Cheopsa",
+    "Tutanchamona"
+   ],
+   "correct": 3,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Słynni Malarze",
+   "level": "trudne",
+   "question": "Który holenderski mistrz baroku zasłynął z mistrzowskiego operowania światłocieniem w dziełach takich jak \"Wymarsz strzelców\"?",
+   "answers": [
+    "Johannes Vermeer",
+    "Rembrandt van Rijn",
+    "Jan Steen",
+    "Frans Hals"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Chrześcijaństwo",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się rzymski cesarz, który w 380 roku (edykt tesaloński) uczynił chrześcijaństwo religią państwową Cesarstwa Rzymskiego?",
+   "answers": [
+    "Konstantyn Wielki",
+    "Teodozjusz Wielki",
+    "Julian Apostata",
+    "Justynian I"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Literatura Dziecięca",
+   "level": "łatwe",
+   "question": "Jak miał na imię drewniany pajacyk, któremu rósł nos, gdy kłamał?",
+   "answers": [
+    "Muminek",
+    "Piotruś Pan",
+    "Pinokio",
+    "Kubuś Puchatek"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
