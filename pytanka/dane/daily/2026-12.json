@@ -2902,5 +2902,137 @@
    "correct": 2,
    "added": "2026-12-07"
   }
+ ],
+ "2026-12-28": [
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "średnie",
+   "question": "Czym czujemy zapach kwiatów?",
+   "answers": [
+    "Okiem",
+    "Nosem",
+    "Uchem"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Zwierzęta",
+   "level": "średnie",
+   "question": "Jak nazywa się największy ptak świata, który ma bardzo długie nogi i nie potrafi latać?",
+   "answers": [
+    "Struś",
+    "Orzeł",
+    "Bocian"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kraina Lodu",
+   "level": "łatwe",
+   "question": "Jaki utwór śpiewa Elza, gdy tworzy lodowy pałac?",
+   "answers": [
+    "\"Mam tę moc\"",
+    "\"Sto lat\"",
+    "\"Wlazł kotek\""
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Miasta",
+   "level": "łatwe",
+   "question": "W jakim mieście stoi słynna wieża zegarowa Big Ben?",
+   "answers": [
+    "W Berlinie",
+    "W Paryżu",
+    "W Londynie"
+   ],
+   "correct": 2,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Zjawiska",
+   "level": "średnie",
+   "question": "Dlaczego upuszczona piłka spada na ziemię, a nie leci do góry?",
+   "answers": [
+    "Bo przyciąga ją Ziemia",
+    "Bo wieje wiatr",
+    "Bo jest okrągła"
+   ],
+   "correct": 0,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto leczy zęby?",
+   "answers": [
+    "Dentysta",
+    "Piekarz",
+    "Listonosz"
+   ],
+   "correct": 0,
+   "added": "2026-12-04"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"ACORN\"?",
+   "answers": [
+    "Kasztan",
+    "Szyszka",
+    "Żołądź"
+   ],
+   "correct": 2,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "łatwe",
+   "question": "Jak po angielsku jest \"ZĄB\"?",
+   "answers": [
+    "Nose",
+    "Hand",
+    "Tooth"
+   ],
+   "correct": 2,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto projektuje domy i inne budynki?",
+   "answers": [
+    "Hydraulik",
+    "Kominiarz",
+    "Architekt"
+   ],
+   "correct": 2,
+   "added": "2026-12-03"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "średnie",
+   "question": "Co przynosimy do kościoła w Niedzielę Palmową?",
+   "answers": [
+    "Znicz",
+    "Palmę",
+    "Choinkę"
+   ],
+   "correct": 1,
+   "added": "2026-12-28"
+  }
  ]
 }
