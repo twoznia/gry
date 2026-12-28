@@ -4874,5 +4874,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-28": [
+  {
+   "category": "Historia",
+   "subcategory": "Wielcy Polacy i Dowódcy",
+   "level": "bardzo trudne",
+   "question": "Który generał dowodził Armią \"Kraków\" we wrześniu 1939 roku?",
+   "answers": [
+    "Juliusz Rómmel",
+    "Władysław Bortnowski",
+    "Antoni Szylling",
+    "Tadeusz Kutrzeba"
+   ],
+   "correct": 2,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Regiony Europy",
+   "level": "bardzo trudne",
+   "question": "Który z krajów bałtyckich nie ma dostępu do Zatoki Fińskiej?",
+   "answers": [
+    "Estonia",
+    "Łotwa",
+    "Litwa",
+    "Wszystkie mają"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Sery i Nabiał",
+   "level": "trudne",
+   "question": "Jak nazywa się szwajcarska potrawa, w której roztopioną warstwę sera zeskrobuje się na ziemniaki?",
+   "answers": [
+    "Fondue",
+    "Raclette",
+    "Tartiflette",
+    "Rösti"
+   ],
+   "correct": 1,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Góry i Szczyty",
+   "level": "łatwe",
+   "question": "W jakim paśmie górskim leży Mount Everest?",
+   "answers": [
+    "Himalaje",
+    "Kordyliery",
+    "Andy",
+    "Alpy"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Leśnictwo i Łowiectwo",
+   "level": "trudne",
+   "question": "Jak w gwarze łowieckiej nazywają się uszy zająca?",
+   "answers": [
+    "Parostki",
+    "Słuchy",
+    "Łyżki",
+    "Świece"
+   ],
+   "correct": 1,
+   "added": "2026-12-26"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Bogowie Starożytnego Egiptu i Mezopotamii",
+   "level": "bardzo trudne",
+   "question": "Jak nazywał się bóg księżyca w mitologii sumeryjskiej, czczony szczególnie w Ur?",
+   "answers": [
+    "Ningirsu",
+    "Nannar (Sin)",
+    "Nergal",
+    "Utu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Botanika i Flora Polski",
+   "level": "średnie",
+   "question": "Które chronione drzewo iglaste ma trujące igły i nasiona otoczone czerwoną osnówką?",
+   "answers": [
+    "Jodła",
+    "Świerk",
+    "Cis pospolity",
+    "Jałowiec"
+   ],
+   "correct": 2,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Ustrój Samorządowy",
+   "level": "łatwe",
+   "question": "Jak nazywa się najmniejsza jednostka podziału administracyjnego w Polsce?",
+   "answers": [
+    "Sołectwo",
+    "Powiat",
+    "Województwo",
+    "Gmina"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dwudziestolecie Międzywojenne",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się zbiór opowiadań Brunona Schulza, pełen onirycznej wizji galicyjskiego miasteczka Drohobycz?",
+   "answers": [
+    "Xięga Bałwochwalcza",
+    "Republika marzeń",
+    "Sklepy cynamonowe",
+    "Sanatorium Pod Klepsydrą"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Piłka Nożna - Reprezentacja",
+   "level": "trudne",
+   "question": "Z jaką drużyną Polska zremisowała 0:0 w pierwszym meczu mundialu 2022?",
+   "answers": [
+    "Argentyną",
+    "Arabią Saudyjską",
+    "Francją",
+    "Meksykiem"
+   ],
+   "correct": 3,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska Piastowska",
+   "level": "trudne",
+   "question": "Kto jako pierwszy polski władca został koronowany na króla?",
+   "answers": [
+    "Przemysł II",
+    "Mieszko I",
+    "Bolesław Śmiały",
+    "Bolesław Chrobry"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Architektura Sakralna",
+   "level": "średnie",
+   "question": "W jakim stylu zbudowano katedrę w Kolonii?",
+   "answers": [
+    "Klasycystycznym",
+    "Gotyckim",
+    "Romańskim",
+    "Barokowym"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Ryby i Owoce Morza",
+   "level": "łatwe",
+   "question": "Jak nazywa się słodkowodna ryba drapieżna o wydłużonym pysku, przypominającym kaczy dziób?",
+   "answers": [
+    "Karp",
+    "Lin",
+    "Pstrąg",
+    "Szczupak"
+   ],
+   "correct": 3,
+   "added": "2026-12-27"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Gwiazdy Muzyki Pop",
+   "level": "trudne",
+   "question": "Pod jakim pseudonimem artystycznym występuje Stefani Joanne Angelina Germanotta, znana z ekstrawaganckich strojów i potężnego głosu?",
+   "answers": [
+    "Sia",
+    "Katy Perry",
+    "Madonna",
+    "Lady Gaga"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Hydrosfera",
+   "level": "łatwe",
+   "question": "Jak nazywa się najdłuższa rzeka świata (według większości źródeł)?",
+   "answers": [
+    "Amazonka",
+    "Jangcy",
+    "Nil",
+    "Missisipi"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
