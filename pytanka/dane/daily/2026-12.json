@@ -3034,5 +3034,137 @@
    "correct": 1,
    "added": "2026-12-28"
   }
+ ],
+ "2026-12-29": [
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Ciało",
+   "level": "średnie",
+   "question": "Gdzie znajduje się mózg?",
+   "answers": [
+    "W brzuchu",
+    "W głowie",
+    "W łokciu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "łatwe",
+   "question": "Czego potrzebujemy, żeby latawiec wzniósł się w górę?",
+   "answers": [
+    "Wiatru",
+    "Deszczu",
+    "Śniegu"
+   ],
+   "correct": 0,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto w cyrku rozśmiesza dzieci, nosząc czerwony nos?",
+   "answers": [
+    "Kelner",
+    "Klaun",
+    "Listonosz"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Czas",
+   "level": "łatwe",
+   "question": "Która pora roku przychodzi po lecie?",
+   "answers": [
+    "Wiosna",
+    "Zima",
+    "Jesień"
+   ],
+   "correct": 2,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Rośliny",
+   "level": "łatwe",
+   "question": "Jak nazywa się niebieski kwiat, który rośnie w zbożu?",
+   "answers": [
+    "Rumianek",
+    "Mak",
+    "Chaber"
+   ],
+   "correct": 2,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Oktonauci",
+   "level": "trudne",
+   "question": "Jakim zwierzęciem jest Dashi z Oktonautów?",
+   "answers": [
+    "Psem",
+    "Kotem",
+    "Królikiem"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"KOSZULA\"?",
+   "answers": [
+    "Shoe",
+    "Shirt",
+    "Skirt"
+   ],
+   "correct": 1,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"PEACOCK\"?",
+   "answers": [
+    "Paw",
+    "Indyk",
+    "Kogut"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Bluey",
+   "level": "trudne",
+   "question": "Jak mają na imię babunie, w które wcielają się Bluey i Bingo?",
+   "answers": [
+    "Anna i Elsa",
+    "Janet i Rita",
+    "Maja i Gaja"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "średnie",
+   "question": "Co malujemy i wkładamy do koszyczka na Wielkanoc?",
+   "answers": [
+    "Prezenty",
+    "Jajka (pisanki)",
+    "Bombki"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
  ]
 }
