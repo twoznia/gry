@@ -5086,5 +5086,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-29": [
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Bogowie Starożytnego Egiptu i Mezopotamii",
+   "level": "bardzo trudne",
+   "question": "Jak nazywało się \"ważenie serca\" zmarłego przed sądem Ozyrysa?",
+   "answers": [
+    "Metempsychoza",
+    "Mifikacja",
+    "Transmutacja",
+    "Psychostazja"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Współcześni Pisarze Polscy",
+   "level": "trudne",
+   "question": "Kto jest autorem książki „Jadąc do Babadag”, nagrodzonej Nike w 2005 roku?",
+   "answers": [
+    "Wojciech Tochman",
+    "Jacek Hugo-Bader",
+    "Andrzej Stasiuk",
+    "Mariusz Szczygieł"
+   ],
+   "correct": 2,
+   "added": "2026-12-22"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Oświecenie",
+   "level": "łatwe",
+   "question": "Kto jest autorem \"Śpiewów historycznych\"?",
+   "answers": [
+    "Franciszek Karpiński",
+    "Julian Ursyn Niemcewicz",
+    "Ignacy Krasicki",
+    "Adam Naruszewicz"
+   ],
+   "correct": 1,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Mikrobiologia i Świat Mikrobów",
+   "level": "średnie",
+   "question": "Kto opracował pierwszą szczepionkę – przeciwko ospie prawdziwej?",
+   "answers": [
+    "Ludwik Pasteur",
+    "Edward Jenner",
+    "Robert Koch",
+    "Aleksander Fleming"
+   ],
+   "correct": 1,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zasady i Przepisy Gier",
+   "level": "trudne",
+   "question": "Na jakiej wysokości zawieszona jest obręcz kosza w koszykówce?",
+   "answers": [
+    "3,35 m",
+    "2,90 m",
+    "3,05 m",
+    "3,20 m"
+   ],
+   "correct": 2,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Renesans",
+   "level": "trudne",
+   "question": "Kto jest autorem \"Kazań sejmowych\"?",
+   "answers": [
+    "Andrzej Frycz Modrzewski",
+    "Stanisław Orzechowski",
+    "Łukasz Górnicki",
+    "Piotr Skarga"
+   ],
+   "correct": 3,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Zjawiska Atmosferyczne",
+   "level": "łatwe",
+   "question": "Jak nazywają się kropelki wody osadzające się rano na trawie?",
+   "answers": [
+    "Rosa",
+    "Mżawka",
+    "Gołoledź",
+    "Szron"
+   ],
+   "correct": 0,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Rynek Pracy",
+   "level": "łatwe",
+   "question": "Jaki dokument pracodawca musi wydać pracownikowi po zakończeniu stosunku pracy?",
+   "answers": [
+    "Umowę zlecenia",
+    "Skierowanie na badania",
+    "Świadectwo pracy",
+    "Zaświadczenie o zarobkach"
+   ],
+   "correct": 2,
+   "added": "2026-12-17"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Marki Samochodów",
+   "level": "bardzo trudne",
+   "question": "Która marka produkowała model Miura?",
+   "answers": [
+    "Maserati",
+    "Lamborghini",
+    "Ferrari",
+    "De Tomaso"
+   ],
+   "correct": 1,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Sztuka Orientu",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się japoński teatr klasyczny, w którym aktorzy noszą rzeźbione maski, a przedstawienia mają powolny, symboliczny charakter?",
+   "answers": [
+    "teatr Noh",
+    "teatr cieni Wayang",
+    "opera pekińska",
+    "teatr Kabuki"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Gwiazdy Muzyki Pop",
+   "level": "trudne",
+   "question": "Jak nazywa się debiutancki album Adele?",
+   "answers": [
+    "21",
+    "25",
+    "30",
+    "19"
+   ],
+   "correct": 3,
+   "added": "2026-12-07"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Góry i Szczyty",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się najwyższy nieaktywny wulkan świata, na granicy Argentyny i Chile?",
+   "answers": [
+    "Aconcagua",
+    "Chimborazo",
+    "Cotopaxi",
+    "Ojos del Salado"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Cuda Świata",
+   "level": "trudne",
+   "question": "Według tradycji który władca kazał zbudować Wiszące Ogrody Babilonu?",
+   "answers": [
+    "Nabuchodonozor II",
+    "Hammurabi",
+    "Aleksander Wielki",
+    "Dariusz I"
+   ],
+   "correct": 0,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Pierogi i Dania Mączne",
+   "level": "łatwe",
+   "question": "Jak nazywa się polskie danie z kwadratowych kawałków makaronu z kapustą i boczkiem?",
+   "answers": [
+    "Kluski śląskie",
+    "Łazanki",
+    "Pyzy",
+    "Kopytka"
+   ],
+   "correct": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Wielkie Gwiazdy Estrady",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się polski piosenkarz i kompozytor, autor \"Dziwny jest ten świat\", uznawany za barda polskiego rocka?",
+   "answers": [
+    "Andrzej Zaucha",
+    "Czesław Niemen",
+    "Krzysztof Krawczyk",
+    "Zbigniew Wodecki"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
  ]
 }
