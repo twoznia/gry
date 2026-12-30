@@ -5298,5 +5298,217 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-30": [
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Style Architektoniczne",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się awangardowy nurt architektoniczny lat 20. XX wieku w Niemczech, związany ze szkołą projektowania założoną przez Waltera Gropiusa w Weimarze?",
+   "answers": [
+    "Bauhaus",
+    "Art Déco",
+    "De Stijl",
+    "Werkbund"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Sprzęt Komputerowy (Hardware)",
+   "level": "łatwe",
+   "question": "Jak nazywa się główny procesor komputera, odpowiedzialny za wykonywanie instrukcji programów?",
+   "answers": [
+    "GPU",
+    "Dysk twardy",
+    "RAM",
+    "CPU"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Słynni Reżyserzy",
+   "level": "średnie",
+   "question": "Kto wyreżyserował film \"Edward Nożycoręki\"?",
+   "answers": [
+    "Steven Spielberg",
+    "Tim Burton",
+    "Chris Columbus",
+    "Robert Zemeckis"
+   ],
+   "correct": 1,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Najdroższe Obrazy Świata",
+   "level": "bardzo trudne",
+   "question": "Za ile sprzedano w 2012 roku pastelową wersję \"Krzyku\" Edvarda Muncha?",
+   "answers": [
+    "Ok. 300 mln dolarów",
+    "Ok. 75 mln dolarów",
+    "Ok. 120 mln dolarów",
+    "Ok. 40 mln dolarów"
+   ],
+   "correct": 2,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Konkurs Eurowizji",
+   "level": "bardzo trudne",
+   "question": "Który kraj zwyciężył w inauguracyjnej edycji konkursu Eurowizji w 1956 roku?",
+   "answers": [
+    "Włochy",
+    "Szwajcaria",
+    "Holandia",
+    "Francja"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Zjawiska Pogodowe",
+   "level": "trudne",
+   "question": "Jak określa się magiczne, świetlne zjawisko na niebie, występujące najczęściej w okolicach biegunów Ziemi?",
+   "answers": [
+    "Ognie świętego Elma",
+    "Zorza polarna",
+    "Słońce poboczne",
+    "Widmo Brockenu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Pustynie, Dżungle i Ekstrema",
+   "level": "trudne",
+   "question": "Która pustynia uznawana jest za najsuchsze miejsce na ziemi?",
+   "answers": [
+    "Wielka Pustynia Piaszczysta",
+    "Atakama",
+    "Sahara",
+    "Namib"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Biochemia i Genetyka",
+   "level": "średnie",
+   "question": "Jak nazywa się trwała zmiana w materiale genetycznym organizmu?",
+   "answers": [
+    "Mutacja",
+    "Replikacja",
+    "Transkrypcja",
+    "Translacja"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Biblia",
+   "level": "trudne",
+   "question": "Jak nazywał się celnik, który wszedł na sykomorę, by zobaczyć Jezusa?",
+   "answers": [
+    "Zacheusz",
+    "Łazarz",
+    "Mateusz",
+    "Nikodem"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Urbanizacja i Osadnictwo",
+   "level": "bardzo trudne",
+   "question": "Kto jest twórcą koncepcji miasta-ogrodu?",
+   "answers": [
+    "Ebenezer Howard",
+    "Le Corbusier",
+    "Ernest Burgess",
+    "Walter Christaller"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Barok",
+   "level": "łatwe",
+   "question": "Jak nazywa się styl w sztuce i literaturze XVII wieku, charakteryzujący się bogactwem formy i kontrastami?",
+   "answers": [
+    "Rokoko",
+    "Klasycyzm",
+    "Renesans",
+    "Barok"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Komiksy i Powieści Graficzne",
+   "level": "łatwe",
+   "question": "Jak ma na imię mały Gal, który walczy z Rzymianami po wypiciu magicznego napoju?",
+   "answers": [
+    "Kajko",
+    "Asteriks",
+    "Panoramiks",
+    "Obeliks"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Leśnictwo i Łowiectwo",
+   "level": "trudne",
+   "question": "Jak nazywa się okres w roku, w którym dozwolone jest polowanie na dany gatunek zwierzyny?",
+   "answers": [
+    "Okres lęgowy",
+    "Okres ochronny",
+    "Okres godowy",
+    "Okres polowań"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Transport Turystyczny",
+   "level": "trudne",
+   "question": "Z jakiej części Zakopanego startuje kolej linowa na Kasprowy Wierch?",
+   "answers": [
+    "Kuźnice",
+    "Gubałówka",
+    "Krupówki",
+    "Cyrhla"
+   ],
+   "correct": 0,
+   "added": "2026-12-29"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dwudziestolecie Międzywojenne",
+   "level": "łatwe",
+   "question": "Ile lat ma główny bohater, Józio, na początku powieści?",
+   "answers": [
+    "20",
+    "15",
+    "40",
+    "30"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  }
  ]
 }
