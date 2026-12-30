@@ -3166,5 +3166,137 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-30": [
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Polskie Legendy",
+   "level": "łatwe",
+   "question": "Jak nazywa się kopiec w Krakowie usypany według legendy dla księcia Kraka?",
+   "answers": [
+    "Kopiec Kościuszki",
+    "Kopiec Krakusa",
+    "Kopiec Piłsudskiego"
+   ],
+   "correct": 1,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Jak nazywa się sportowiec, który zawodowo gra w piłkę nożną?",
+   "answers": [
+    "Kolarz",
+    "Pływak",
+    "Piłkarz"
+   ],
+   "correct": 2,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "średnie",
+   "question": "Jak nazywa się gra planszowa, w której układamy słowa z płytek z literami?",
+   "answers": [
+    "Warcaby",
+    "Chińczyk",
+    "Scrabble"
+   ],
+   "correct": 2,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "średnie",
+   "question": "Jak po angielsku jest \"PIEKARNIK\"?",
+   "answers": [
+    "Fridge",
+    "Cooker",
+    "Oven"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Z czego robi się kaszę jaglaną?",
+   "answers": [
+    "Z prosa",
+    "Z gryki",
+    "Z kukurydzy"
+   ],
+   "correct": 0,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "średnie",
+   "question": "Którą stroną drogi powinien iść pieszy, gdy nie ma chodnika ani pobocza?",
+   "answers": [
+    "Środkiem drogi",
+    "Lewą stroną",
+    "Prawą stroną"
+   ],
+   "correct": 1,
+   "added": "2026-12-10"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Jakie pomarańczowe warzywo bardzo lubią jeść króliki?",
+   "answers": [
+    "Ogórek",
+    "Cebula",
+    "Marchewka"
+   ],
+   "correct": 2,
+   "added": "2026-12-16"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kotki Gabi",
+   "level": "trudne",
+   "question": "Jak brzmi polski tytuł bajki o Gabi i jej kotkach?",
+   "answers": [
+    "Gabi i Magiczny Ogród",
+    "Kocie Przygody Gabi",
+    "Koci Domek Gabi"
+   ],
+   "correct": 2,
+   "added": "2026-12-05"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Co oznacza słowo \"SAND\"?",
+   "answers": [
+    "Woda",
+    "Kamień",
+    "Piasek"
+   ],
+   "correct": 2,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Pieniądze",
+   "level": "łatwe",
+   "question": "Ile złotych mamy, gdy mamy dwie monety po 5 złotych?",
+   "answers": [
+    "7 złotych",
+    "10 złotych",
+    "25 złotych"
+   ],
+   "correct": 1,
+   "added": "2026-12-24"
+  }
  ]
 }
