@@ -3298,5 +3298,137 @@
    "correct": 1,
    "added": "2026-12-24"
   }
+ ],
+ "2026-12-31": [
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "średnie",
+   "question": "Jaki smak ma cukier?",
+   "answers": [
+    "Słony",
+    "Słodki",
+    "Kwaśny"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Świat Peppy",
+   "level": "trudne",
+   "question": "Kim z zawodu jest pan Zebra z bajki o Peppie?",
+   "answers": [
+    "Listonoszem",
+    "Policjantem",
+    "Kucharzem"
+   ],
+   "correct": 0,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Jedzenie",
+   "level": "łatwe",
+   "question": "Jakiego koloru jest marchewka?",
+   "answers": [
+    "Niebieskiego",
+    "Fioletowego",
+    "Pomarańczowego"
+   ],
+   "correct": 2,
+   "added": "2026-12-20"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Którego dnia jest Sylwester?",
+   "answers": [
+    "1 stycznia",
+    "31 grudnia",
+    "24 grudnia"
+   ],
+   "correct": 1,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Pogoda",
+   "level": "średnie",
+   "question": "Jak nazywa się biały lodowy nalot na trawie w mroźny poranek?",
+   "answers": [
+    "Szron",
+    "Mgła",
+    "Grad"
+   ],
+   "correct": 0,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "średnie",
+   "question": "Co oznacza słowo \"SISTER\"?",
+   "answers": [
+    "Brat",
+    "Siostra",
+    "Koleżanka"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "W jakiej zabawie mówimy „Raz, dwa, trzy, Baba Jaga patrzy!”?",
+   "answers": [
+    "W Babę Jagę",
+    "W klasy",
+    "W chowanego"
+   ],
+   "correct": 0,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kraina Lodu",
+   "level": "łatwe",
+   "question": "Kto jest ulepiony ze śniegu i kocha gorące uściski?",
+   "answers": [
+    "Kristoff",
+    "Oken",
+    "Olaf"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Polska i Świat",
+   "subcategory": "Tradycje",
+   "level": "łatwe",
+   "question": "Co robimy w śmigus-dyngus (Lany Poniedziałek)?",
+   "answers": [
+    "Ubieramy choinkę",
+    "Polewamy się wodą",
+    "Dajemy sobie prezenty"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto opiekuje się lasem i jego mieszkańcami?",
+   "answers": [
+    "Leśnik",
+    "Górnik",
+    "Rybak"
+   ],
+   "correct": 0,
+   "added": "2026-12-31"
+  }
  ]
 }
