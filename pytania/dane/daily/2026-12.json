@@ -5510,5 +5510,217 @@
    "correct": 3,
    "added": "2026-12-02"
   }
+ ],
+ "2026-12-31": [
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "bardzo trudne",
+   "question": "W którym kraju zapłacimy walutą o nazwie Forint?",
+   "answers": [
+    "Bułgaria",
+    "Czechy",
+    "Węgry",
+    "Rumunia"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Ekosystemy Wodne",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się jezioro ubogie w substancje odżywcze, o bardzo czystej i przejrzystej wodzie?",
+   "answers": [
+    "Eutroficzne",
+    "Oligotroficzne",
+    "Saprotroficzne",
+    "Dystroficzne"
+   ],
+   "correct": 1,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Polska Królewska i Jagiellońska",
+   "level": "trudne",
+   "question": "Jak nazywała się unia zawarta między Polską a Litwą w 1569 roku?",
+   "answers": [
+    "Unia w Krewie",
+    "Unia Lubelska",
+    "Unia Brzeska",
+    "Unia Horodelska"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Kultowe Seriale TV",
+   "level": "łatwe",
+   "question": "Jak ma na imię syn Homera i Marge Simpsonów?",
+   "answers": [
+    "Moe",
+    "Milhouse",
+    "Ned",
+    "Bart"
+   ],
+   "correct": 3,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Motoryzacja i Transport",
+   "subcategory": "Transport Miejski",
+   "level": "łatwe",
+   "question": "Jak nazywa się wydzielony pas jezdni przeznaczony tylko dla autobusów komunikacji miejskiej?",
+   "answers": [
+    "Torowisko",
+    "Ścieżka rowerowa",
+    "Buspas",
+    "Pobocze"
+   ],
+   "correct": 2,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Sztuka i Architektura",
+   "subcategory": "Impresjonizm",
+   "level": "bardzo trudne",
+   "question": "Który impresjonista, mimo życia we Francji, miał obywatelstwo brytyjskie i malował głównie pejzaże?",
+   "answers": [
+    "Camille Pissarro",
+    "Alfred Sisley",
+    "Armand Guillaumin",
+    "Gustave Caillebotte"
+   ],
+   "correct": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Epoki Literackie i Teoria",
+   "level": "bardzo trudne",
+   "question": "Jak nazywamy gatunek literatury faktu opisujący wspomnienia autora?",
+   "answers": [
+    "Pamiętnik",
+    "Powieść",
+    "Ballada",
+    "Legenda"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Literatura i Język",
+   "subcategory": "Współcześni Pisarze Polscy",
+   "level": "łatwe",
+   "question": "Kto jest autorem powieści „Gnój”, nagrodzonej Nike w 2004 roku?",
+   "answers": [
+    "Andrzej Stasiuk",
+    "Jerzy Pilch",
+    "Dorota Masłowska",
+    "Wojciech Kuczok"
+   ],
+   "correct": 3,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Przyroda i Biologia",
+   "subcategory": "Mykologia - Grzyby",
+   "level": "łatwe",
+   "question": "Który jadalny grzyb rośnie zwykle gromadnie, w kępach na pniach i korzeniach drzew?",
+   "answers": [
+    "Kania",
+    "Prawdziwek",
+    "Maślak",
+    "Opieńka"
+   ],
+   "correct": 3,
+   "added": "2026-12-30"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Literatura Wojny i Okupacji",
+   "level": "trudne",
+   "question": "Kto jest autorką opowiadań \"Medaliony\", opartych na dokumentach zbrodni hitlerowskich?",
+   "answers": [
+    "Hanna Krall",
+    "Zofia Nałkowska",
+    "Gustaw Herling-Grudziński",
+    "Tadeusz Borowski"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Sprzęt Komputerowy (Hardware)",
+   "level": "bardzo trudne",
+   "question": "Ile styków (pinów) ma moduł pamięci DDR4 DIMM w komputerze stacjonarnym?",
+   "answers": [
+    "288",
+    "260",
+    "184",
+    "240"
+   ],
+   "correct": 0,
+   "added": "2026-12-21"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Media i Dziennikarstwo",
+   "level": "trudne",
+   "question": "Jak nazywa się prawo dziennikarza do nieujawniania danych osoby, która w zaufaniu przekazała mu informacje?",
+   "answers": [
+    "tajemnica dziennikarska",
+    "tajemnica zawodowa adwokata",
+    "klauzula poufności",
+    "immunitet dziennikarski"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Wielcy Polacy i Dowódcy",
+   "level": "średnie",
+   "question": "Kto dowodził obroną Jasnej Góry przed Szwedami w 1655 roku?",
+   "answers": [
+    "Stefan Czarniecki",
+    "Jan Zamoyski",
+    "Augustyn Kordecki",
+    "Jeremi Wiśniowiecki"
+   ],
+   "correct": 2,
+   "added": "2026-12-09"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Wybory i Głosowanie",
+   "level": "trudne",
+   "question": "Jaki organ w Polsce stwierdza oficjalnie ważność wyborów parlamentarnych i prezydenckich?",
+   "answers": [
+    "PKW",
+    "Sąd Najwyższy",
+    "Trybunał Konstytucyjny",
+    "Marszałek Sejmu"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Islam",
+   "level": "łatwe",
+   "question": "Jak muzułmanie nazywają Boga?",
+   "answers": [
+    "Budda",
+    "Jahwe",
+    "Allah",
+    "Brahma"
+   ],
+   "correct": 2,
+   "added": "2026-12-30"
+  }
  ]
 }
