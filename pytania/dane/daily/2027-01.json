@@ -1,0 +1,214 @@
+{
+ "2027-01-01": [
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wody Świata - Rzeki, Jeziora, Morza",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się największe jezioro podlodowcowe na Antarktydzie?",
+   "answers": [
+    "Ładoga",
+    "Wostok",
+    "Erie",
+    "Vanda"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Tajemnice Świata",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się zaszyfrowana rzeźba stojąca przed siedzibą CIA w Langley?",
+   "answers": [
+    "Rosetta",
+    "Kryptos",
+    "Enigma",
+    "Codex"
+   ],
+   "correct": 1,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Turystyka",
+   "level": "łatwe",
+   "question": "Jak nazywa się forma turystyki polegająca na aktywnym wypoczynku wymagającym określonych umiejętności, np. wspinaczka czy nurkowanie?",
+   "answers": [
+    "Turystyka masowa",
+    "Turystyka biznesowa",
+    "Turystyka kwalifikowana",
+    "Turystyka tranzytowa"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Renesans",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się utwór Jana Kochanowskiego napisany z perspektywy leśnego demona, krytykujący wady szlachty polskiej?",
+   "answers": [
+    "Szachy",
+    "Zuzanna",
+    "Satyr albo Dziki Mąż",
+    "Proporzec"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Muzyka",
+   "subcategory": "Polska Muzyka Alternatywna",
+   "level": "trudne",
+   "question": "Z jakim kultowym śląskim zespołem był pierwotnie związany Artur Rojek, śpiewając m.in. \"Długość dźwięku samotności\"?",
+   "answers": [
+    "T.Love",
+    "Republika",
+    "Myslovitz",
+    "Hey"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Mitologia Nordycka i Słowiańska",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się wiewiórka przenosząca wiadomości po drzewie Yggdrasil?",
+   "answers": [
+    "Heidrun",
+    "Hraesvelg",
+    "Nidhogg",
+    "Ratatoskr"
+   ],
+   "correct": 3,
+   "added": "2026-12-06"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Media i Dziennikarstwo",
+   "level": "łatwe",
+   "question": "Jak nazywa się główny serwis informacyjny telewizji Polsat?",
+   "answers": [
+    "Wiadomości",
+    "Panorama",
+    "Wydarzenia",
+    "Fakty"
+   ],
+   "correct": 2,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Młoda Polska",
+   "level": "bardzo trudne",
+   "question": "Czego symbolem jest \"czapka z piór\", dla której Jasiek schylił się, gubiąc Złoty Róg?",
+   "answers": [
+    "Dumy narodowej",
+    "Bogactwa",
+    "Prywaty i próżności chłopskiej",
+    "Władzy nad wsią"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Społeczeństwo i Prawo",
+   "subcategory": "Rynek Pracy",
+   "level": "łatwe",
+   "question": "Jaka forma zatrudnienia zapewnia pracownikowi największą ochronę praw i przywileje (np. urlop)?",
+   "answers": [
+    "Umowa o dzieło",
+    "Umowa o pracę",
+    "Kontrakt B2B",
+    "Umowa zlecenie"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Stolice, Państwa i Flagi",
+   "level": "trudne",
+   "question": "Który kraj jako jedyny na świecie posiada flagę, która nie jest prostokątem ani kwadratem?",
+   "answers": [
+    "Szwajcaria",
+    "Nepal",
+    "Bhutan",
+    "Watykan"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Budownictwo Sakralne",
+   "level": "trudne",
+   "question": "Jak nazywa się galeria we wnętrzu kościoła, otwarta na nawę, przeznaczona np. dla chóru?",
+   "answers": [
+    "Kruchta",
+    "Krypta",
+    "Empora",
+    "Absyda"
+   ],
+   "correct": 2,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Oświecenie i Rewolucje",
+   "level": "trudne",
+   "question": "Którego władcę Prus nazywano „filozofem z Sanssouci”?",
+   "answers": [
+    "Wilhelma I",
+    "Fryderyka Wilhelma II",
+    "Fryderyka Wilhelma I",
+    "Fryderyka II Wielkiego"
+   ],
+   "correct": 3,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Kulinaria i Smaki",
+   "subcategory": "Kuchnia Amerykańska",
+   "level": "średnie",
+   "question": "Jak nazywają się smażone kulki z ciasta kukurydzianego, popularne na południu USA?",
+   "answers": [
+    "Corn dogs",
+    "Hushpuppies",
+    "Nachos",
+    "Tater tots"
+   ],
+   "correct": 1,
+   "added": "2026-12-31"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Rolnictwo i Wyżywienie",
+   "level": "trudne",
+   "question": "Jak nazywa się system upraw polegający na jednoczesnej uprawie kilku gatunków roślin na tym samym polu?",
+   "answers": [
+    "Uprawa mieszana",
+    "Ugorowanie",
+    "Monokultura",
+    "Płodozmian"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Wiedza Ogólna i Ciekawostki",
+   "subcategory": "Tajemnice Świata",
+   "level": "łatwe",
+   "question": "Jak nazywa się słynny, wciąż nierozwiązany szyfr amerykańskiego seryjnego mordercy \"Zodiac Killer\" z lat 60./70. XX wieku?",
+   "answers": [
+    "szyfr Cezara",
+    "manuskrypt Voynicha",
+    "szyfr Zodiaka",
+    "kod Enigmy"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
+ ]
+}
