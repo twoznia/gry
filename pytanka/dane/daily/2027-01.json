@@ -1,0 +1,134 @@
+{
+ "2027-01-01": [
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "średnie",
+   "question": "Co powinien zrobić rowerzysta, który chce przejść przez przejście dla pieszych?",
+   "answers": [
+    "Zamknąć oczy",
+    "Jechać szybko",
+    "Zejść i przeprowadzić rower"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Kulinaria",
+   "subcategory": "Smaki",
+   "level": "łatwe",
+   "question": "Jaki smak ma solony śledź?",
+   "answers": [
+    "Słony",
+    "Słodki",
+    "Kwaśny"
+   ],
+   "correct": 0,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Gry",
+   "level": "średnie",
+   "question": "W jakiej grze karcianej nikt nie chce zostać z czarnym Piotrusiem?",
+   "answers": [
+    "Makao",
+    "Wojna",
+    "Piotruś"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza słowo \"ELBOW\"?",
+   "answers": [
+    "Ramię",
+    "Kolano",
+    "Łokieć"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "łatwe",
+   "question": "Do jakiego pojemnika wyrzucamy obierki i resztki warzyw?",
+   "answers": [
+    "Do brązowego",
+    "Do żółtego",
+    "Do niebieskiego"
+   ],
+   "correct": 0,
+   "added": "2026-12-28"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Las",
+   "level": "łatwe",
+   "question": "Na którym drzewie rosną żołędzie?",
+   "answers": [
+    "Na brzozie",
+    "Na sośnie",
+    "Na dębie"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Bluey",
+   "level": "średnie",
+   "question": "Jak ma na imię ciocia Bluey, mama Muffin i Socks?",
+   "answers": [
+    "Calypso",
+    "Trixie",
+    "Chilli"
+   ],
+   "correct": 1,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Ruch drogowy",
+   "level": "średnie",
+   "question": "Co musi zrobić samochód, gdy człowiek wchodzi na pasy?",
+   "answers": [
+    "Zatrzymać się",
+    "Przyśpieszyć",
+    "Trąbić"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "łatwe",
+   "question": "Jak po angielsku jest \"KRÓLIK\"?",
+   "answers": [
+    "Mouse",
+    "Horse",
+    "Rabbit"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Ile osób gra w jednej drużynie piłki nożnej na boisku (seniorzy)?",
+   "answers": [
+    "2",
+    "11",
+    "100"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  }
+ ]
+}
