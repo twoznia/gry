@@ -130,5 +130,137 @@
    "correct": 1,
    "added": "2026-12-02"
   }
+ ],
+ "2027-01-02": [
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na polski",
+   "level": "trudne",
+   "question": "Co oznacza angielskie słowo \"TREASURE\"?",
+   "answers": [
+    "Mapa",
+    "Skarb",
+    "Zamek"
+   ],
+   "correct": 1,
+   "added": "2026-12-24"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "łatwe",
+   "question": "Kto przywozi zamówioną pizzę do domu?",
+   "answers": [
+    "Strażak",
+    "Dostawca",
+    "Rybak"
+   ],
+   "correct": 1,
+   "added": "2027-01-02"
+  },
+  {
+   "category": "Przyroda",
+   "subcategory": "Morze",
+   "level": "średnie",
+   "question": "Jak nazywa się podnoszenie się poziomu wody w morzu, które zdarza się dwa razy na dobę?",
+   "answers": [
+    "Przypływ",
+    "Sztorm",
+    "Odpływ"
+   ],
+   "correct": 0,
+   "added": "2027-01-02"
+  },
+  {
+   "category": "Bezpieczeństwo",
+   "subcategory": "Numery",
+   "level": "średnie",
+   "question": "Jaki numer ma pogotowie ciepłownicze, gdy zimą nie grzeją kaloryfery?",
+   "answers": [
+    "997",
+    "993",
+    "998"
+   ],
+   "correct": 1,
+   "added": "2027-01-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Kraina Lodu",
+   "level": "łatwe",
+   "question": "Co Olaf najbardziej chciałby zobaczyć?",
+   "answers": [
+    "Zimę",
+    "Lato",
+    "Deszcz"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Codzienne Odkrycia",
+   "subcategory": "Higiena",
+   "level": "łatwe",
+   "question": "Co nakładamy na szczoteczkę przed myciem zębów?",
+   "answers": [
+    "Pastę do zębów",
+    "Mydło",
+    "Krem"
+   ],
+   "correct": 0,
+   "added": "2027-01-02"
+  },
+  {
+   "category": "Zawody",
+   "subcategory": "Praca",
+   "level": "średnie",
+   "question": "Kto układa płytki w łazience?",
+   "answers": [
+    "Kowal",
+    "Kominiarz",
+    "Glazurnik"
+   ],
+   "correct": 2,
+   "added": "2027-01-02"
+  },
+  {
+   "category": "Język Angielski",
+   "subcategory": "Przetłumacz na angielski",
+   "level": "łatwe",
+   "question": "Jak jest \"NIEBIESKI\" po angielsku?",
+   "answers": [
+    "Red",
+    "Blue",
+    "Yellow"
+   ],
+   "correct": 1,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Bajki i Legendy",
+   "subcategory": "Strażnicy Przyrody",
+   "level": "średnie",
+   "question": "Do jakiego pojemnika wyrzucamy stare gazety i kartony?",
+   "answers": [
+    "Do zielonego",
+    "Do żółtego",
+    "Do niebieskiego"
+   ],
+   "correct": 2,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Zabawa",
+   "level": "średnie",
+   "question": "Ilu graczy gra w tenisa przeciwko sobie w meczu pojedynczym?",
+   "answers": [
+    "Dwóch",
+    "Jeden",
+    "Dziesięciu"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  }
  ]
 }
