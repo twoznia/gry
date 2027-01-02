@@ -210,5 +210,217 @@
    "correct": 2,
    "added": "2026-12-02"
   }
+ ],
+ "2027-01-02": [
+  {
+   "category": "Muzyka",
+   "subcategory": "Instrumenty Muzyczne",
+   "level": "trudne",
+   "question": "Jak nazywa się tradycyjny dęty instrument australijskich Aborygenów?",
+   "answers": [
+    "Szałamaja",
+    "Didgeridoo",
+    "Fujara",
+    "Duduk"
+   ],
+   "correct": 1,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Komiksy Marvela",
+   "level": "trudne",
+   "question": "Jak brzmi prawdziwe imię i nazwisko Daredevila?",
+   "answers": [
+    "Wade Wilson",
+    "Stephen Strange",
+    "Matt Murdock",
+    "Scott Lang"
+   ],
+   "correct": 2,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Historia Komputerów",
+   "level": "trudne",
+   "question": "Jak nazywał się polski minikomputer z 1972 roku zaprojektowany przez Jacka Karpińskiego?",
+   "answers": [
+    "Elwro 800",
+    "K-202",
+    "XYZ",
+    "Odra 1305"
+   ],
+   "correct": 1,
+   "added": "2026-12-12"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Epoki Literackie i Teoria",
+   "level": "trudne",
+   "question": "Jaka tendencja artystyczna w baroku charakteryzowała się dążeniem do zaskoczenia odbiorcy niezwykłym konceptem i bogactwem formy?",
+   "answers": [
+    "Klasycyzm",
+    "Turpizm",
+    "Sentymentalizm",
+    "Marinizm"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Historia",
+   "subcategory": "Prehistoria i Starożytny Wschód",
+   "level": "łatwe",
+   "question": "Który młody faraon słynie ze słynnej złotej maski grobowej?",
+   "answers": [
+    "Tutanchamon",
+    "Cheops",
+    "Ramzes II",
+    "Echnaton"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Demografia i Ludność",
+   "level": "średnie",
+   "question": "Które państwo od 2023 roku jest najludniejsze na świecie?",
+   "answers": [
+    "USA",
+    "Chiny",
+    "Indonezja",
+    "Indie"
+   ],
+   "correct": 3,
+   "added": "2026-12-14"
+  },
+  {
+   "category": "Sport",
+   "subcategory": "Stadiony i Obiekty",
+   "level": "łatwe",
+   "question": "W którym mieście znajduje się hala widowiskowo-sportowa Spodek?",
+   "answers": [
+    "Katowice",
+    "Kraków",
+    "Gdańsk",
+    "Łódź"
+   ],
+   "correct": 0,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Obrzędy i Zwyczaje Ludowe",
+   "level": "średnie",
+   "question": "Jak nazywa się tradycyjna ozdoba ze słomy i bibuły zawieszana u sufitu chaty?",
+   "answers": [
+    "Pająk",
+    "Gaik",
+    "Kierz",
+    "Palma"
+   ],
+   "correct": 0,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Geografia i Turystyka",
+   "subcategory": "Wyspy i Archipelagi",
+   "level": "łatwe",
+   "question": "Na jakiej włoskiej wyspie wznosi się czynny wulkan Etna?",
+   "answers": [
+    "Na Capri",
+    "Na Korsyce",
+    "Na Sycylii",
+    "Na Sardynii"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Tradycje i Religie",
+   "subcategory": "Religie Afryki i Ameryk",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się afro-kubańska religia synkretyczna, łącząca wierzenia joruba z katolicyzmem, praktykowana głównie na Kubie?",
+   "answers": [
+    "Santeria",
+    "Candomblé",
+    "Umbanda",
+    "Voodoo"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Matura Geografia",
+   "subcategory": "Turystyka",
+   "level": "bardzo trudne",
+   "question": "W której sudeckiej miejscowości można zwiedzać dawną Kopalnię Złota?",
+   "answers": [
+    "Kowary",
+    "Złoty Stok",
+    "Kłodzko",
+    "Wałbrzych"
+   ],
+   "correct": 1,
+   "added": "2027-01-01"
+  },
+  {
+   "category": "Matura Język Polski",
+   "subcategory": "Dwudziestolecie Międzywojenne",
+   "level": "łatwe",
+   "question": "Jak nazywa się mistrz szewski, główny bohater utworu?",
+   "answers": [
+    "Sajetan Tempe",
+    "Robert Scurvy",
+    "Józek",
+    "Gnębon Puczymorda"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Rozrywka i Popkultura",
+   "subcategory": "Słynni Reżyserzy",
+   "level": "łatwe",
+   "question": "Kto wyreżyserował filmy \"Incepcja\", \"Interstellar\" i \"Oppenheimer\"?",
+   "answers": [
+    "Christopher Nolan",
+    "Ridley Scott",
+    "David Fincher",
+    "Denis Villeneuve"
+   ],
+   "correct": 0,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Technologie i IT",
+   "subcategory": "Ewolucja Nośników Danych",
+   "level": "trudne",
+   "question": "Jaka firma (we współpracy z Sony) wprowadziła na rynek pierwszy standard zapisu na płytach CD w 1982 roku?",
+   "answers": [
+    "IBM",
+    "Panasonic",
+    "JVC",
+    "Philips"
+   ],
+   "correct": 3,
+   "added": "2026-12-02"
+  },
+  {
+   "category": "Nauka i Odkrycia",
+   "subcategory": "Biologia i Ciało Człowieka",
+   "level": "bardzo trudne",
+   "question": "Jak nazywa się enzym trawienny wydzielany przez trzustkę, rozkładający tłuszcze?",
+   "answers": [
+    "Amylaza",
+    "Pepsyna",
+    "Lipaza",
+    "Trypsyna"
+   ],
+   "correct": 2,
+   "added": "2026-12-02"
+  }
  ]
 }
